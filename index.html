@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KORIDOR — Türkiye–Rusya pazar araştırması ve iş ortağı eşleştirme</title>
+  <meta name="description" content="KORIDOR, Türkiye ile Rusya arasında ticaret yapmak isteyen şirketler için yapay zekâ destekli pazar araştırması ve iş ortağı eşleştirme platformudur.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ÜST MENÜ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="KORIDOR">
+        <img src="assets/logo.png" alt="KORIDOR" class="brand-logo">
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#top" class="nav-link active" data-i18n="nav.home">Ana Sayfa</a>
+        <a href="#hakkimizda" class="nav-link" data-i18n="nav.about">Hakkımızda</a>
+        <a href="#vizyon" class="nav-link" data-i18n="nav.vision">Vizyonumuz</a>
+        <a href="#hedefler" class="nav-link" data-i18n="nav.goals">Hedeflerimiz</a>
+        <a href="#iletisim" class="nav-link" data-i18n="nav.contact">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="tr">TR</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ru">RU</button>
+        </div>
+        <a href="#iletisim" class="btn btn-outline">
+          <span data-i18n="cta.early">Erken Erişim</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. ANA SAYFA (HERO) -->
+    <section class="hero">
+      <svg class="ribbons" viewBox="0 0 900 420" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="gRed" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#e3262e" stop-opacity="0"/>
+            <stop offset="0.55" stop-color="#e3262e" stop-opacity="0.95"/>
+            <stop offset="1" stop-color="#6b0f1c" stop-opacity="0.15"/>
+          </linearGradient>
+          <linearGradient id="gSilver" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+            <stop offset="0.5" stop-color="#b9c6ee" stop-opacity="0.8"/>
+            <stop offset="1" stop-color="#2d4fb8" stop-opacity="0.35"/>
+          </linearGradient>
+          <linearGradient id="gBlue" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#1238b8" stop-opacity="0"/>
+            <stop offset="0.7" stop-color="#1e4fe0" stop-opacity="0.95"/>
+            <stop offset="1" stop-color="#0c1f6e" stop-opacity="0.4"/>
+          </linearGradient>
+          <filter id="soft"><feGaussianBlur stdDeviation="0.6"/></filter>
+        </defs>
+        <path d="M60,420 C300,300 470,190 690,170 L740,178 C520,210 350,310 190,420 Z" fill="url(#gRed)" filter="url(#soft)"/>
+        <path d="M370,420 C490,350 570,300 610,272 L655,262 C590,315 520,365 470,420 Z" fill="url(#gBlue)" filter="url(#soft)"/>
+        <path d="M585,282 C700,200 790,90 900,20 L900,62 C800,130 710,220 625,272 Z" fill="url(#gSilver)" filter="url(#soft)"/>
+        <path d="M640,268 C730,220 820,190 900,182" stroke="#5f7bd6" stroke-opacity="0.45" stroke-width="1.2" fill="none"/>
+      </svg>
+
+      <div class="container hero-content">
+        <h1 class="hero-title" data-i18n-html="hero.title"><span class="dim">Uluslararası</span> Ticarette<br>Yeni <em>Koridorlar</em></h1>
+        <p class="hero-sub" data-i18n="hero.sub">Yapay zekâ destekli pazar analizi ve akıllı iş ortağı eşleştirmesiyle, Türkiye ile Rusya arasında ticaret yapan şirketleri doğru ortaklarla buluşturuyoruz.</p>
+        <a href="#hakkimizda" class="btn btn-solid">
+          <span data-i18n="hero.cta">Hakkımızda</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="container">
+        <div class="features">
+          <div class="feature">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 3 11l13 7 13-7-13-7Z"/><path d="m3 16 13 7 13-7"/><path d="m3 21 13 7 13-7"/></svg>
+            <div>
+              <h3 data-i18n="feat1.t">Pazar Analizi</h3>
+              <p data-i18n="feat1.d">Hedef pazarda kaynaklı ve derinlemesine içgörü.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13.5 18.5a5 5 0 0 0 7 0l5-5a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M18.5 13.5a5 5 0 0 0-7 0l-5 5a5 5 0 0 0 7 7l1.5-1.5"/></svg>
+            <div>
+              <h3 data-i18n="feat2.t">İş Ortağı Eşleştirme</h3>
+              <p data-i18n="feat2.d">Doğru alıcı, distribütör ve tedarikçilerle bağlantı.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 5 7v8c0 7 4.7 11.6 11 14 6.3-2.4 11-7 11-14V7L16 3Z"/><path d="m11 16 3.5 3.5L21 13"/></svg>
+            <div>
+              <h3 data-i18n="feat3.t">Risk ve Doğrulama</h3>
+              <p data-i18n="feat3.d">Kayıt, sahiplik ve yaptırım kontrolüyle güvenilir karar desteği.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HAKKIMIZDA -->
+    <section class="section" id="hakkimizda">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow" data-i18n="about.eyebrow">Hakkımızda</p>
+          <h2 class="section-title" data-i18n="about.title">Biz Kimiz?</h2>
+        </div>
+        <div class="prose">
+          <p class="lead" data-i18n="about.p1">KORIDOR, Deniz Çakalel ve Dorukcan Tuncer tarafından kurulan, Türkiye ile Rusya arasında ticaret yapmak isteyen şirketler için yapay zekâ destekli bir pazar araştırması ve iş ortağı eşleştirme platformudur.</p>
+          <p data-i18n="about.p2">Yeni bir pazara açılan her şirket aynı sorularla karşılaşır: Talep nerede? Kime satabilirim? Hangi distribütörle çalışmalıyım? Karşımdaki şirkete güvenebilir miyim? KORIDOR bu soruların cevabını tek bir platformda bir araya getirir: pazarı araştırır, potansiyel alıcıları ve iş ortaklarını bulur, bu şirketleri kayıtları, sahiplik yapıları ve risk durumlarıyla birlikte inceler ve kaynaklarıyla birlikte bir pazara giriş raporu sunar. Türkçe, İngilizce ve Rusça.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <h3 class="sub-title" data-i18n="how.title">Nasıl çalışır?</h3>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">01</span>
+            <h4 data-i18n="step1.t">Şirketinizi anlatın</h4>
+            <p data-i18n="step1.d">Ürününüzü, sektörünüzü, kapasitenizi ve hedef müşteri tipinizi girin.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
+            <h4 data-i18n="step2.t">Pazar ve ortaklar bulunur</h4>
+            <p data-i18n="step2.d">Platform pazarı araştırır, potansiyel alıcı ve distribütörleri listeler.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
+            <h4 data-i18n="step3.t">Doğrulanmış raporu alın</h4>
+            <p data-i18n="step3.d">Her şirket kaynağı, tarihi ve risk durumuyla birlikte raporunuzda.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3. VİZYONUMUZ (MİSYON + VİZYON) -->
+    <section class="section section-alt" id="vizyon">
+      <div class="container">
+        <p class="eyebrow" data-i18n="vision.eyebrow">Vizyonumuz</p>
+        <h2 class="section-title" data-i18n="vision.title">Misyon ve Vizyon</h2>
+        <div class="cards-2">
+          <article class="card">
+            <p class="card-label" data-i18n="mission.label">Misyonumuz</p>
+            <p class="card-text" data-i18n="mission.text">Türkiye ile Rusya arasında ticaret yapmak isteyen şirketlerin doğru iş ortağını hızlı, güvenilir ve kurallara uygun biçimde bulmasını sağlamak.</p>
+          </article>
+          <article class="card card-accent">
+            <p class="card-label" data-i18n="visionc.label">Vizyonumuz</p>
+            <p class="card-text" data-i18n="visionc.text">Türkiye–Rusya koridorundan başlayarak, şirketlerin yeni bir pazara açılırken ilk adımı attığı yer olmak.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HEDEFLERİMİZ -->
+    <section class="section" id="hedefler">
+      <div class="container">
+        <p class="eyebrow" data-i18n="goals.eyebrow">Hedeflerimiz</p>
+        <h2 class="section-title" data-i18n="goals.title">Büyük bir pazar, daha dikkatli kararlar</h2>
+        <p class="section-intro" data-i18n="goals.intro">Türkiye ile Rusya arasındaki ticaret 2025'te yaklaşık 48 milyar dolara ulaştı; Türkiye, Rusya'nın en büyük üç ticaret ortağından biri. Ancak bu büyük pazarda iş yapmak her geçen gün daha fazla dikkat gerektiriyor. Yanlış alıcı, güvenilmez bir distribütör ya da riskli bir iş ortağı, bir şirkete hem zaman hem para kaybettirebiliyor.</p>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-value" data-i18n="stat1.v">~48 mlr $</span>
+            <span class="stat-label" data-i18n="stat1.l">2025 Türkiye–Rusya ticaret hacmi</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" data-i18n="stat2.v">3.</span>
+            <span class="stat-label" data-i18n="stat2.l">Türkiye'nin Rusya'nın ticaret ortakları arasındaki sırası (2024)</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" data-i18n="stat3.v">3 dil</span>
+            <span class="stat-label" data-i18n="stat3.l">Türkçe, İngilizce ve Rusça</span>
+          </div>
+        </div>
+        <p class="source-note" data-i18n="stats.source">Kaynak: TÜİK verileri, T.C. Moskova Büyükelçiliği.</p>
+
+        <div class="goals">
+          <article class="goal">
+            <h3 data-i18n="goal1.t">Araştırmayı hızlandırmak</h3>
+            <p data-i18n="goal1.d">Dağınık kaynaklarda haftalar süren pazar ve şirket araştırmasını tek bir platformda topluyoruz.</p>
+          </article>
+          <article class="goal">
+            <h3 data-i18n="goal2.t">Güveni ölçülebilir kılmak</h3>
+            <p data-i18n="goal2.d">Önerdiğimiz her şirketi kaynağı, tarihi, kayıtları ve risk durumuyla birlikte sunuyoruz.</p>
+          </article>
+          <article class="goal">
+            <h3 data-i18n="goal3.t">Engelleri kaldırmak</h3>
+            <p data-i18n="goal3.d">Dil ve iş kültürü farkını Türkçe, İngilizce ve Rusça çalışan araçlarla ortadan kaldırıyoruz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. İLETİŞİM / ERKEN ERİŞİM FORMU -->
+    <section class="section section-alt" id="iletisim">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow" data-i18n="contact.eyebrow">İletişim</p>
+          <h2 class="section-title" data-i18n="contact.title">Erken erişim listesine katılın</h2>
+          <p class="section-intro" data-i18n="contact.text">KORIDOR şu anda geliştirme aşamasında. İlk kullanıcılarımızdan biri olmak ya da bizimle iletişime geçmek için formu doldurun.</p>
+        </div>
+
+        <form name="erken-erisim" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="form" id="contact-form">
+          <input type="hidden" name="form-name" value="erken-erisim">
+          <input type="hidden" name="dil" id="form-lang" value="tr">
+          <p class="hidden-field"><label>Bu alanı boş bırakın: <input name="bot-field"></label></p>
+
+          <label class="field">
+            <span data-i18n="form.name">Ad Soyad</span>
+            <input type="text" name="ad-soyad" required autocomplete="name">
+          </label>
+          <label class="field">
+            <span data-i18n="form.company">Şirket</span>
+            <input type="text" name="sirket" required autocomplete="organization">
+          </label>
+          <label class="field">
+            <span data-i18n="form.email">E-posta</span>
+            <input type="email" name="e-posta" required autocomplete="email">
+          </label>
+          <label class="field">
+            <span data-i18n="form.market">Hangi pazara açılmak istiyorsunuz?</span>
+            <select name="hedef-pazar" required>
+              <option value="rusya" data-i18n="form.opt.ru">Rusya</option>
+              <option value="turkiye" data-i18n="form.opt.tr">Türkiye</option>
+              <option value="karar-verilmedi" data-i18n="form.opt.na">Henüz karar vermedim</option>
+            </select>
+          </label>
+          <label class="field">
+            <span data-i18n="form.message">Mesajınız (isteğe bağlı)</span>
+            <textarea name="mesaj" rows="4"></textarea>
+          </label>
+          <label class="consent">
+            <input type="checkbox" name="onay" required>
+            <span data-i18n-html="form.consent">Kişisel verilerimin <a href="privacy.html">Gizlilik Bildirimi</a> kapsamında işlenmesini kabul ediyorum.</span>
+          </label>
+          <button type="submit" class="btn btn-solid">
+            <span data-i18n="form.submit">Gönder</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="KORIDOR" class="footer-logo">
+        <p data-i18n="footer.tag">Türkiye ile Rusya arasında ticaretin güvenilir koridoru.</p>
+      </div>
+      <div class="footer-meta">
+        <a href="privacy.html" data-i18n="footer.privacy">Gizlilik Bildirimi</a>
+        <p data-i18n="footer.rights">© 2026 KORIDOR. Tüm hakları saklıdır.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

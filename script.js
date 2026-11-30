@@ -1,0 +1,130 @@
+/* KORIDOR — dil seçimi, mobil menü, menü vurgusu ve form gönderimi */
+
+(function () {
+  const SUPPORTED = ["tr", "en", "ru"];
+
+  function storedLang() {
+    try { return localStorage.getItem("koridor-lang"); } catch (e) { return null; }
+  }
+  function storeLang(lang) {
+    try { localStorage.setItem("koridor-lang", lang); } catch (e) { /* tarayıcı izin vermiyorsa sorun değil */ }
+  }
+
+  function pickInitialLang() {
+    const fromUrl = new URLSearchParams(location.search).get("lang");
+    if (SUPPORTED.includes(fromUrl)) return fromUrl;
+    const saved = storedLang();
+    if (SUPPORTED.includes(saved)) return saved;
+    const browser = (navigator.language || "tr").slice(0, 2).toLowerCase();
+    if (browser === "ru") return "ru";
+    if (browser === "tr") return "tr";
+    return "en";
+  }
+
+  function applyLang(lang) {
+    const dict = I18N[lang] || I18N.tr;
+    document.documentElement.lang = lang;
+
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n");
+      if (dict[key] !== undefined) el.textContent = dict[key];
+    });
+    document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n-html");
+      if (dict[key] !== undefined) el.innerHTML = dict[key];
+    });
+
+    const titleKey = document.body.getAttribute("data-title-key") || "meta.title";
+    if (dict[titleKey]) document.title = dict[titleKey];
+    const meta = document.querySelector('meta[name="description"]');
+    if (meta && dict["meta.desc"]) meta.setAttribute("content", dict["meta.desc"]);
+
+    document.querySelectorAll(".lang-switch button").forEach(function (b) {
+      b.classList.toggle("active", b.dataset.lang === lang);
+      b.setAttribute("aria-pressed", b.dataset.lang === lang ? "true" : "false");
+    });
+
+    const formLang = document.getElementById("form-lang");
+    if (formLang) formLang.value = lang;
+
+    storeLang(lang);
+    window.__koridorLang = lang;
+  }
+
+  document.querySelectorAll(".lang-switch button").forEach(function (b) {
+    b.addEventListener("click", function () { applyLang(b.dataset.lang); });
+  });
+  applyLang(pickInitialLang());
+
+  /* Mobil menü */
+  const toggle = document.getElementById("menu-toggle");
+  const nav = document.getElementById("main-nav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      const open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    nav.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () {
+        nav.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+
+  /* Kaydırırken menüde aktif bölümü vurgula */
+  const links = Array.from(document.querySelectorAll(".nav-link"));
+  const sections = links
+    .map(function (l) { return document.querySelector(l.getAttribute("href")); })
+    .filter(Boolean);
+  if ("IntersectionObserver" in window && sections.length) {
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          const id = "#" + entry.target.id;
+          links.forEach(function (l) { l.classList.toggle("active", l.getAttribute("href") === id); });
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+
+  /* Header: kaydırınca arka plan */
+  const header = document.querySelector(".site-header");
+  function onScroll() { if (header) header.classList.toggle("scrolled", window.scrollY > 20); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* Form gönderimi (Netlify Forms) */
+  const form = document.getElementById("contact-form");
+  const status = document.getElementById("form-status");
+  if (form && status) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const dict = I18N[window.__koridorLang] || I18N.tr;
+      const btn = form.querySelector('button[type="submit"]');
+      status.className = "form-status";
+      status.textContent = dict["form.sending"];
+      if (btn) btn.disabled = true;
+
+      fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(new FormData(form)).toString()
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          status.className = "form-status ok";
+          status.textContent = dict["form.success"];
+          form.reset();
+          const formLang = document.getElementById("form-lang");
+          if (formLang) formLang.value = window.__koridorLang;
+        })
+        .catch(function () {
+          status.className = "form-status err";
+          status.textContent = dict["form.error"];
+        })
+        .finally(function () { if (btn) btn.disabled = false; });
+    });
+  }
+})();
