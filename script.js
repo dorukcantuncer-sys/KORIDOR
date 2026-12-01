@@ -172,11 +172,12 @@
     demoBody.appendChild(wrap);
   }
 
-  function row(dl, label, value, flag) {
-    const d = el("div", flag ? "flag" : "");
-    d.appendChild(el("dt", "", label));
-    d.appendChild(el("dd", "", value));
-    dl.appendChild(d);
+  function statusBox(label, item) {
+    const box = el("div", "dbox" + (item.flag ? " flag" : ""));
+    box.appendChild(el("p", "dbox-label", label));
+    box.appendChild(el("p", "dbox-state", item.state));
+    box.appendChild(el("p", "dbox-detail", item.detail));
+    return box;
   }
 
   function renderResults() {
@@ -186,23 +187,31 @@
     demoBody.appendChild(el("p", "demo-results-title", t("demo.results") + " · " + t("demo.s." + demoSector)));
     const grid = el("div", "demo-cards");
     data[demoSector].forEach(function (c) {
-      const review = c.regFlag || c.sancFlag;
+      const review = c.reg.flag || c.sanc.flag;
       const card = el("article", "dcard");
+
       const head = el("header", "dcard-head");
-      const titles = el("div");
-      titles.appendChild(el("h3", "", c.name));
-      titles.appendChild(el("p", "dcard-type", c.type));
-      head.appendChild(titles);
-      head.appendChild(el("span", "dcard-badge", t("demo.badge")));
+      const title = el("h3", "", c.name);
+      title.appendChild(el("span", "dcard-code", " · " + c.code));
+      head.appendChild(title);
+      head.appendChild(el("span", "dcard-status " + (review ? "review" : "ok"), t(review ? "demo.st.review" : "demo.st.ok")));
       card.appendChild(head);
-      const dl = el("dl", "dcard-rows");
-      row(dl, t("demo.f.why"), c.why);
-      row(dl, t("demo.f.reg"), c.reg, c.regFlag);
-      row(dl, t("demo.f.own"), c.own);
-      row(dl, t("demo.f.sanc"), c.sanc, c.sancFlag);
-      row(dl, t("demo.f.src"), t("demo.src") + " · " + c.date);
-      card.appendChild(dl);
-      card.appendChild(el("p", "dcard-status " + (review ? "review" : "ok"), t(review ? "demo.st.review" : "demo.st.ok")));
+
+      const fit = el("div", "dcard-fit");
+      fit.appendChild(el("p", "dcard-label", t("demo.f.fit")));
+      fit.appendChild(el("p", "dcard-why", c.why));
+      fit.appendChild(el("p", "dcard-label", t("demo.f.reach")));
+      const facts = el("ul", "dcard-facts");
+      c.facts.forEach(function (f) { facts.appendChild(el("li", "", f)); });
+      fit.appendChild(facts);
+      card.appendChild(fit);
+
+      const boxes = el("div", "dcard-boxes");
+      boxes.appendChild(statusBox(t("demo.f.reg"), c.reg));
+      boxes.appendChild(statusBox(t("demo.f.sanc"), c.sanc));
+      card.appendChild(boxes);
+
+      card.appendChild(el("p", "dcard-source", t("demo.src") + " · " + c.date));
       grid.appendChild(card);
     });
     demoBody.appendChild(grid);

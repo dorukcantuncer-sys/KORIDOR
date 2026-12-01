@@ -112,14 +112,13 @@ const I18N = {
     "demo.scan.5": "Kaynaklar ve kontrol tarihleri ekleniyor",
     "demo.results": "Örnek sonuç: 3 alıcı adayı",
     "demo.badge": "Temsili örnek veri",
-    "demo.f.why": "Neden aday?",
-    "demo.f.reg": "Kayıt durumu",
-    "demo.f.own": "Sahiplik özeti",
+    "demo.f.fit": "Şirketinize neden uygun?",
+    "demo.f.reach": "Ticari uygunluk ve dağıtım gücü",
+    "demo.f.reg": "Ticaret sicili",
     "demo.f.sanc": "Yaptırım kontrolü",
-    "demo.f.src": "Kaynak ve tarih",
-    "demo.src": "Ticaret sicili ve resmi yaptırım listeleri",
-    "demo.st.ok": "Belirgin risk bulunmadı",
-    "demo.st.review": "Manuel inceleme gerekli",
+    "demo.src": "Kaynak: ticaret sicili ve resmi yaptırım listeleri",
+    "demo.st.ok": "Belirgin risk yok",
+    "demo.st.review": "İnceleme gerekli",
     "demo.cta": "Kendi sektörünüz için erken erişim talep edin",
     "demo.note": "Bu önizleme, geliştirilmekte olan ürünün nasıl çalışacağını göstermek için hazırlanmış kurgusal bir örnektir. Gösterilen şirketler ve kontrol sonuçları gerçek değildir."
   },
@@ -234,14 +233,13 @@ const I18N = {
     "demo.scan.5": "Adding sources and check dates",
     "demo.results": "Sample result: 3 potential buyers",
     "demo.badge": "Representative sample data",
-    "demo.f.why": "Why a candidate?",
-    "demo.f.reg": "Registration status",
-    "demo.f.own": "Ownership summary",
+    "demo.f.fit": "Why it fits your company",
+    "demo.f.reach": "Commercial fit & distribution reach",
+    "demo.f.reg": "Trade registry",
     "demo.f.sanc": "Sanctions check",
-    "demo.f.src": "Source and date",
-    "demo.src": "Trade registry and official sanctions lists",
-    "demo.st.ok": "No significant risk found",
-    "demo.st.review": "Manual review required",
+    "demo.src": "Source: trade registry and official sanctions lists",
+    "demo.st.ok": "No significant risk",
+    "demo.st.review": "Review needed",
     "demo.cta": "Request early access for your sector",
     "demo.note": "This preview is a fictional example showing how the product, which is in development, will work. The companies and check results shown are not real."
   },
@@ -356,14 +354,13 @@ const I18N = {
     "demo.scan.5": "Добавление источников и дат проверки",
     "demo.results": "Пример результата: 3 потенциальных покупателя",
     "demo.badge": "Условные данные",
-    "demo.f.why": "Почему в списке?",
-    "demo.f.reg": "Статус регистрации",
-    "demo.f.own": "Собственники",
+    "demo.f.fit": "Почему подходит вашей компании",
+    "demo.f.reach": "Коммерческое соответствие и охват сбыта",
+    "demo.f.reg": "Торговый реестр",
     "demo.f.sanc": "Санкционная проверка",
-    "demo.f.src": "Источник и дата",
-    "demo.src": "Торговый реестр и официальные санкционные списки",
-    "demo.st.ok": "Явных рисков не выявлено",
-    "demo.st.review": "Требуется ручная проверка",
+    "demo.src": "Источник: торговый реестр и официальные санкционные списки",
+    "demo.st.ok": "Явных рисков нет",
+    "demo.st.review": "Нужна проверка",
     "demo.cta": "Запросить ранний доступ для вашей отрасли",
     "demo.note": "Этот предпросмотр — вымышленный пример, показывающий, как будет работать продукт, который сейчас находится в разработке. Показанные компании и результаты проверок не являются реальными."
   }
@@ -374,106 +371,196 @@ const DEMO_DATA = {
   "tr": {
     "otel": [
       {
-        "name": "Örnek Şirket A",
-        "type": "Otel projeleri için mobilya ithalatçısı · Moskova",
-        "why": "Otel ve konut projelerine sabit mobilya tedarik ediyor.",
-        "reg": "Aktif · 2012'den beri kayıtlı",
-        "regFlag": false,
-        "own": "İki gerçek kişi ortak",
-        "sanc": "Şirket ve ortakları için eşleşme yok",
-        "sancFlag": false,
+        "name": "Moskova Otel Mobilyası İthalatçısı",
+        "code": "Örnek A",
+        "why": "Otel ve konut projelerine sabit mobilya tedarik ediyor; ithal ürünle çalışıyor.",
+        "facts": [
+          "2012'den beri faaliyette",
+          "Kanal: otel zincirleri ve müteahhitler",
+          "Odak: ithal sabit mobilya"
+        ],
+        "reg": {
+          "state": "Aktif",
+          "detail": "Tasfiye veya iflas kaydı yok",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Eşleşme yok",
+          "detail": "Şirket ve sahiplik zinciri tarandı",
+          "flag": false
+        },
         "date": "28.11.2026"
       },
       {
-        "name": "Örnek Şirket B",
-        "type": "Otel yenileme yüklenicisi · Soçi",
-        "why": "Kıyı bölgesindeki otel yenileme projelerinde ana yüklenici.",
-        "reg": "Aktif · 2016'dan beri kayıtlı",
-        "regFlag": false,
-        "own": "Bir holding şirketinin %100 iştiraki",
-        "sanc": "Holding ortaklarından biri için olası isim benzerliği",
-        "sancFlag": true,
+        "name": "Soçi Otel Yenileme Yüklenicisi",
+        "code": "Örnek B",
+        "why": "Kıyı bölgesindeki otel yenileme projelerinde ana yüklenici; mobilya ve dekorasyon alımını doğrudan yapıyor.",
+        "facts": [
+          "2016'dan beri faaliyette",
+          "Kanal: doğrudan proje alımı",
+          "Odak: yenileme projeleri"
+        ],
+        "reg": {
+          "state": "Aktif",
+          "detail": "Tasfiye veya iflas kaydı yok",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Olası eşleşme",
+          "detail": "Holding ortaklarından birinde olası isim benzerliği",
+          "flag": true
+        },
         "date": "27.11.2026"
       },
       {
-        "name": "Örnek Şirket C",
-        "type": "Mobilya distribütörü · Kazan",
-        "why": "Bölgedeki otel ve restoranlara mobilya dağıtıyor.",
-        "reg": "Aktif · 2019'dan beri kayıtlı",
-        "regFlag": false,
-        "own": "Tek ortak, gerçek kişi",
-        "sanc": "Şirket ve ortakları için eşleşme yok",
-        "sancFlag": false,
+        "name": "Kazan Mobilya Distribütörü",
+        "code": "Örnek C",
+        "why": "Bölgedeki otel ve restoranlara mobilya dağıtıyor; yeni tedarikçi arıyor.",
+        "facts": [
+          "2019'dan beri faaliyette",
+          "Kanal: bölgesel bayi ağı",
+          "Odak: HoReCa mobilyası"
+        ],
+        "reg": {
+          "state": "Aktif",
+          "detail": "Tasfiye veya iflas kaydı yok",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Eşleşme yok",
+          "detail": "Şirket ve sahiplik zinciri tarandı",
+          "flag": false
+        },
         "date": "28.11.2026"
       }
     ],
     "ambalaj": [
       {
-        "name": "Örnek Şirket A",
-        "type": "Gıda üreticisi · Krasnodar",
-        "why": "Kendi üretim hattı için oluklu koli ve streç film satın alıyor.",
-        "reg": "Aktif · 2009'dan beri kayıtlı",
-        "regFlag": false,
-        "own": "Üç gerçek kişi ortak",
-        "sanc": "Şirket ve ortakları için eşleşme yok",
-        "sancFlag": false,
+        "name": "Krasnodar Gıda Üreticisi",
+        "code": "Örnek A",
+        "why": "Kendi üretim hattı için düzenli olarak oluklu koli ve streç film satın alıyor.",
+        "facts": [
+          "2009'dan beri faaliyette",
+          "Kanal: doğrudan alım (son kullanıcı)",
+          "Odak: gıda ambalajı"
+        ],
+        "reg": {
+          "state": "Aktif",
+          "detail": "Tasfiye veya iflas kaydı yok",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Eşleşme yok",
+          "detail": "Şirket ve sahiplik zinciri tarandı",
+          "flag": false
+        },
         "date": "29.11.2026"
       },
       {
-        "name": "Örnek Şirket B",
-        "type": "Ambalaj malzemeleri distribütörü · St. Petersburg",
+        "name": "St. Petersburg Ambalaj Distribütörü",
+        "code": "Örnek B",
         "why": "Kuzeybatı bölgesindeki gıda ve kozmetik üreticilerine ambalaj satıyor.",
-        "reg": "Aktif · kayıtlı adres son 12 ayda 3 kez değişti",
-        "regFlag": true,
-        "own": "Tek ortak; aynı zamanda genel müdür",
-        "sanc": "Şirket ve ortakları için eşleşme yok",
-        "sancFlag": false,
+        "facts": [
+          "2017'den beri faaliyette",
+          "Kanal: toptan dağıtım",
+          "Odak: esnek ve kâğıt ambalaj"
+        ],
+        "reg": {
+          "state": "Dikkat",
+          "detail": "Kayıtlı adres 12 ayda 3 kez değişti",
+          "flag": true
+        },
+        "sanc": {
+          "state": "Eşleşme yok",
+          "detail": "Şirket ve sahiplik zinciri tarandı",
+          "flag": false
+        },
         "date": "28.11.2026"
       },
       {
-        "name": "Örnek Şirket C",
-        "type": "Sözleşmeli paketleme ve depolama şirketi · Novosibirsk",
-        "why": "Müşterileri adına ürün paketleme hizmeti veriyor.",
-        "reg": "Aktif · 2014'ten beri kayıtlı",
-        "regFlag": false,
-        "own": "Yabancı bir şirket %51 ortak; sahiplik zinciri izlendi",
-        "sanc": "Şirket ve ortakları için eşleşme yok",
-        "sancFlag": false,
+        "name": "Novosibirsk Paketleme ve Depolama Şirketi",
+        "code": "Örnek C",
+        "why": "Müşterileri adına ürün paketliyor; ambalaj malzemesini toplu alıyor.",
+        "facts": [
+          "2014'ten beri faaliyette",
+          "Kanal: sözleşmeli hizmet",
+          "Odak: Sibirya'da depolama ve paketleme"
+        ],
+        "reg": {
+          "state": "Aktif",
+          "detail": "Tasfiye veya iflas kaydı yok",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Eşleşme yok",
+          "detail": "Yabancı ortak dahil tüm sahiplik zinciri tarandı",
+          "flag": false
+        },
         "date": "27.11.2026"
       }
     ],
     "kimya": [
       {
-        "name": "Örnek Şirket A",
-        "type": "İnşaat malzemeleri distribütörü · Yekaterinburg",
-        "why": "Ural bölgesindeki müteahhitlere su yalıtımı ve yapıştırıcı ürünleri dağıtıyor.",
-        "reg": "Aktif · 2011'den beri kayıtlı",
-        "regFlag": false,
-        "own": "İki gerçek kişi ortak",
-        "sanc": "Şirket ve ortakları için eşleşme yok",
-        "sancFlag": false,
+        "name": "Ural Bölgesi Yapı Distribütörü",
+        "code": "Örnek A",
+        "why": "Müteahhitlere su yalıtımı ve yapıştırıcı ürünleri dağıtıyor; ürün gamını genişletiyor.",
+        "facts": [
+          "2011'den beri faaliyette",
+          "Kanal: müteahhit satışı ve depo",
+          "Odak: yalıtım ve yapıştırıcılar"
+        ],
+        "reg": {
+          "state": "Aktif",
+          "detail": "Tasfiye veya iflas kaydı yok",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Eşleşme yok",
+          "detail": "Şirket ve sahiplik zinciri tarandı",
+          "flag": false
+        },
         "date": "29.11.2026"
       },
       {
-        "name": "Örnek Şirket B",
-        "type": "Konut projesi yüklenicisi · Moskova bölgesi",
+        "name": "Moskova Bölgesi Konut Yüklenicisi",
+        "code": "Örnek B",
         "why": "Toplu konut projelerinde beton katkısı ve harç kullanıyor.",
-        "reg": "Aktif · 2015'ten beri kayıtlı",
-        "regFlag": false,
-        "own": "Bir holding şirketinin iştiraki",
-        "sanc": "Ana şirket yöneticilerinden biri için kısmi isim eşleşmesi",
-        "sancFlag": true,
+        "facts": [
+          "2015'ten beri faaliyette",
+          "Kanal: doğrudan proje alımı",
+          "Odak: beton katkıları ve harç"
+        ],
+        "reg": {
+          "state": "Aktif",
+          "detail": "Tasfiye veya iflas kaydı yok",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Olası eşleşme",
+          "detail": "Ana şirket yöneticilerinden birinde kısmi isim eşleşmesi",
+          "flag": true
+        },
         "date": "28.11.2026"
       },
       {
-        "name": "Örnek Şirket C",
-        "type": "Yapı market zincirine tedarikçi · Nijniy Novgorod",
+        "name": "Nijniy Novgorod Yapı Market Tedarikçisi",
+        "code": "Örnek C",
         "why": "Bölgesel yapı marketlere özel markalı ürün tedarik ediyor.",
-        "reg": "Aktif · 2018'den beri kayıtlı",
-        "regFlag": false,
-        "own": "Tek ortak, gerçek kişi",
-        "sanc": "Şirket ve ortakları için eşleşme yok",
-        "sancFlag": false,
+        "facts": [
+          "2018'den beri faaliyette",
+          "Kanal: perakende zincirleri",
+          "Odak: özel marka (private label)"
+        ],
+        "reg": {
+          "state": "Aktif",
+          "detail": "Tasfiye veya iflas kaydı yok",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Eşleşme yok",
+          "detail": "Şirket ve sahiplik zinciri tarandı",
+          "flag": false
+        },
         "date": "27.11.2026"
       }
     ]
@@ -481,106 +568,196 @@ const DEMO_DATA = {
   "en": {
     "otel": [
       {
-        "name": "Sample Company A",
-        "type": "Furniture importer for hotel projects · Moscow",
-        "why": "Supplies fitted furniture to hotel and residential projects.",
-        "reg": "Active · registered since 2012",
-        "regFlag": false,
-        "own": "Two individual shareholders",
-        "sanc": "No match for the company or its owners",
-        "sancFlag": false,
+        "name": "Moscow Hotel Furniture Importer",
+        "code": "Sample A",
+        "why": "Supplies fitted furniture to hotel and residential projects and works with imported products.",
+        "facts": [
+          "Operating since 2012",
+          "Channel: hotel chains and contractors",
+          "Focus: imported fitted furniture"
+        ],
+        "reg": {
+          "state": "Active",
+          "detail": "No liquidation or bankruptcy record",
+          "flag": false
+        },
+        "sanc": {
+          "state": "No match",
+          "detail": "Company and ownership chain screened",
+          "flag": false
+        },
         "date": "28 Nov 2026"
       },
       {
-        "name": "Sample Company B",
-        "type": "Hotel renovation contractor · Sochi",
-        "why": "Main contractor on coastal hotel renovation projects.",
-        "reg": "Active · registered since 2016",
-        "regFlag": false,
-        "own": "100% subsidiary of a holding company",
-        "sanc": "Possible name similarity for one of the holding's owners",
-        "sancFlag": true,
+        "name": "Sochi Hotel Renovation Contractor",
+        "code": "Sample B",
+        "why": "Main contractor on coastal hotel renovations; buys furniture and fit-out directly.",
+        "facts": [
+          "Operating since 2016",
+          "Channel: direct project purchasing",
+          "Focus: renovation projects"
+        ],
+        "reg": {
+          "state": "Active",
+          "detail": "No liquidation or bankruptcy record",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Possible match",
+          "detail": "Possible name similarity for one of the holding's owners",
+          "flag": true
+        },
         "date": "27 Nov 2026"
       },
       {
-        "name": "Sample Company C",
-        "type": "Furniture distributor · Kazan",
-        "why": "Distributes furniture to hotels and restaurants in the region.",
-        "reg": "Active · registered since 2019",
-        "regFlag": false,
-        "own": "Single owner, an individual",
-        "sanc": "No match for the company or its owners",
-        "sancFlag": false,
+        "name": "Kazan Furniture Distributor",
+        "code": "Sample C",
+        "why": "Distributes furniture to hotels and restaurants in the region and is looking for new suppliers.",
+        "facts": [
+          "Operating since 2019",
+          "Channel: regional dealer network",
+          "Focus: HoReCa furniture"
+        ],
+        "reg": {
+          "state": "Active",
+          "detail": "No liquidation or bankruptcy record",
+          "flag": false
+        },
+        "sanc": {
+          "state": "No match",
+          "detail": "Company and ownership chain screened",
+          "flag": false
+        },
         "date": "28 Nov 2026"
       }
     ],
     "ambalaj": [
       {
-        "name": "Sample Company A",
-        "type": "Food manufacturer · Krasnodar",
-        "why": "Buys corrugated boxes and stretch film for its own production line.",
-        "reg": "Active · registered since 2009",
-        "regFlag": false,
-        "own": "Three individual shareholders",
-        "sanc": "No match for the company or its owners",
-        "sancFlag": false,
+        "name": "Krasnodar Food Manufacturer",
+        "code": "Sample A",
+        "why": "Regularly buys corrugated boxes and stretch film for its own production line.",
+        "facts": [
+          "Operating since 2009",
+          "Channel: direct purchase (end user)",
+          "Focus: food packaging"
+        ],
+        "reg": {
+          "state": "Active",
+          "detail": "No liquidation or bankruptcy record",
+          "flag": false
+        },
+        "sanc": {
+          "state": "No match",
+          "detail": "Company and ownership chain screened",
+          "flag": false
+        },
         "date": "29 Nov 2026"
       },
       {
-        "name": "Sample Company B",
-        "type": "Packaging materials distributor · St Petersburg",
+        "name": "St Petersburg Packaging Distributor",
+        "code": "Sample B",
         "why": "Sells packaging to food and cosmetics producers in the North-West.",
-        "reg": "Active · registered address changed 3 times in the last 12 months",
-        "regFlag": true,
-        "own": "Single owner who is also the general director",
-        "sanc": "No match for the company or its owners",
-        "sancFlag": false,
+        "facts": [
+          "Operating since 2017",
+          "Channel: wholesale distribution",
+          "Focus: flexible and paper packaging"
+        ],
+        "reg": {
+          "state": "Attention",
+          "detail": "Registered address changed 3 times in 12 months",
+          "flag": true
+        },
+        "sanc": {
+          "state": "No match",
+          "detail": "Company and ownership chain screened",
+          "flag": false
+        },
         "date": "28 Nov 2026"
       },
       {
-        "name": "Sample Company C",
-        "type": "Contract packaging and warehousing company · Novosibirsk",
-        "why": "Packs products on behalf of its clients.",
-        "reg": "Active · registered since 2014",
-        "regFlag": false,
-        "own": "A foreign company owns 51%; ownership chain traced",
-        "sanc": "No match for the company or its owners",
-        "sancFlag": false,
+        "name": "Novosibirsk Packing & Warehousing Company",
+        "code": "Sample C",
+        "why": "Packs products on behalf of its clients and buys packaging materials in bulk.",
+        "facts": [
+          "Operating since 2014",
+          "Channel: contract services",
+          "Focus: warehousing and packing in Siberia"
+        ],
+        "reg": {
+          "state": "Active",
+          "detail": "No liquidation or bankruptcy record",
+          "flag": false
+        },
+        "sanc": {
+          "state": "No match",
+          "detail": "Full ownership chain screened, incl. foreign shareholder",
+          "flag": false
+        },
         "date": "27 Nov 2026"
       }
     ],
     "kimya": [
       {
-        "name": "Sample Company A",
-        "type": "Building materials distributor · Yekaterinburg",
-        "why": "Distributes waterproofing and adhesive products to contractors in the Urals.",
-        "reg": "Active · registered since 2011",
-        "regFlag": false,
-        "own": "Two individual shareholders",
-        "sanc": "No match for the company or its owners",
-        "sancFlag": false,
+        "name": "Urals Building Materials Distributor",
+        "code": "Sample A",
+        "why": "Distributes waterproofing and adhesive products to contractors and is expanding its range.",
+        "facts": [
+          "Operating since 2011",
+          "Channel: contractor sales and warehouse",
+          "Focus: waterproofing and adhesives"
+        ],
+        "reg": {
+          "state": "Active",
+          "detail": "No liquidation or bankruptcy record",
+          "flag": false
+        },
+        "sanc": {
+          "state": "No match",
+          "detail": "Company and ownership chain screened",
+          "flag": false
+        },
         "date": "29 Nov 2026"
       },
       {
-        "name": "Sample Company B",
-        "type": "Residential developer · Moscow Region",
+        "name": "Moscow Region Residential Contractor",
+        "code": "Sample B",
         "why": "Uses concrete admixtures and mortars in large housing projects.",
-        "reg": "Active · registered since 2015",
-        "regFlag": false,
-        "own": "Subsidiary of a holding company",
-        "sanc": "Partial name match for one of the parent company's directors",
-        "sancFlag": true,
+        "facts": [
+          "Operating since 2015",
+          "Channel: direct project purchasing",
+          "Focus: concrete admixtures and mortars"
+        ],
+        "reg": {
+          "state": "Active",
+          "detail": "No liquidation or bankruptcy record",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Possible match",
+          "detail": "Partial name match for one of the parent company's directors",
+          "flag": true
+        },
         "date": "28 Nov 2026"
       },
       {
-        "name": "Sample Company C",
-        "type": "Supplier to a DIY store chain · Nizhny Novgorod",
+        "name": "Nizhny Novgorod DIY Retail Supplier",
+        "code": "Sample C",
         "why": "Supplies private-label products to regional DIY stores.",
-        "reg": "Active · registered since 2018",
-        "regFlag": false,
-        "own": "Single owner, an individual",
-        "sanc": "No match for the company or its owners",
-        "sancFlag": false,
+        "facts": [
+          "Operating since 2018",
+          "Channel: retail chains",
+          "Focus: private label"
+        ],
+        "reg": {
+          "state": "Active",
+          "detail": "No liquidation or bankruptcy record",
+          "flag": false
+        },
+        "sanc": {
+          "state": "No match",
+          "detail": "Company and ownership chain screened",
+          "flag": false
+        },
         "date": "27 Nov 2026"
       }
     ]
@@ -588,106 +765,196 @@ const DEMO_DATA = {
   "ru": {
     "otel": [
       {
-        "name": "Условная компания А",
-        "type": "Импортёр мебели для гостиничных проектов · Москва",
-        "why": "Поставляет встроенную мебель для гостиничных и жилых проектов.",
-        "reg": "Действующая · зарегистрирована с 2012 года",
-        "regFlag": false,
-        "own": "Два физических лица",
-        "sanc": "Совпадений по компании и собственникам нет",
-        "sancFlag": false,
+        "name": "Московский импортёр гостиничной мебели",
+        "code": "Пример А",
+        "why": "Поставляет встроенную мебель для гостиничных и жилых проектов, работает с импортной продукцией.",
+        "facts": [
+          "Работает с 2012 года",
+          "Канал: гостиничные сети и подрядчики",
+          "Фокус: импортная встроенная мебель"
+        ],
+        "reg": {
+          "state": "Действующая",
+          "detail": "Нет записей о ликвидации или банкротстве",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Совпадений нет",
+          "detail": "Проверены компания и цепочка владения",
+          "flag": false
+        },
         "date": "28.11.2026"
       },
       {
-        "name": "Условная компания Б",
-        "type": "Подрядчик по реновации гостиниц · Сочи",
-        "why": "Генеральный подрядчик в проектах реновации гостиниц на побережье.",
-        "reg": "Действующая · зарегистрирована с 2016 года",
-        "regFlag": false,
-        "own": "100% дочерняя компания холдинга",
-        "sanc": "Возможное совпадение имени у одного из собственников холдинга",
-        "sancFlag": true,
+        "name": "Сочинский подрядчик по реновации гостиниц",
+        "code": "Пример Б",
+        "why": "Генеральный подрядчик в проектах реновации гостиниц на побережье; закупает мебель и отделку напрямую.",
+        "facts": [
+          "Работает с 2016 года",
+          "Канал: прямые закупки под проекты",
+          "Фокус: реновация"
+        ],
+        "reg": {
+          "state": "Действующая",
+          "detail": "Нет записей о ликвидации или банкротстве",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Возможное совпадение",
+          "detail": "Возможное совпадение имени у одного из собственников холдинга",
+          "flag": true
+        },
         "date": "27.11.2026"
       },
       {
-        "name": "Условная компания В",
-        "type": "Дистрибьютор мебели · Казань",
-        "why": "Поставляет мебель гостиницам и ресторанам региона.",
-        "reg": "Действующая · зарегистрирована с 2019 года",
-        "regFlag": false,
-        "own": "Единственный участник — физическое лицо",
-        "sanc": "Совпадений по компании и собственникам нет",
-        "sancFlag": false,
+        "name": "Казанский дистрибьютор мебели",
+        "code": "Пример В",
+        "why": "Поставляет мебель гостиницам и ресторанам региона и ищет новых поставщиков.",
+        "facts": [
+          "Работает с 2019 года",
+          "Канал: региональная дилерская сеть",
+          "Фокус: мебель для HoReCa"
+        ],
+        "reg": {
+          "state": "Действующая",
+          "detail": "Нет записей о ликвидации или банкротстве",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Совпадений нет",
+          "detail": "Проверены компания и цепочка владения",
+          "flag": false
+        },
         "date": "28.11.2026"
       }
     ],
     "ambalaj": [
       {
-        "name": "Условная компания А",
-        "type": "Производитель продуктов питания · Краснодар",
-        "why": "Закупает гофрокоробы и стретч-плёнку для собственной производственной линии.",
-        "reg": "Действующая · зарегистрирована с 2009 года",
-        "regFlag": false,
-        "own": "Три физических лица",
-        "sanc": "Совпадений по компании и собственникам нет",
-        "sancFlag": false,
+        "name": "Краснодарский производитель продуктов питания",
+        "code": "Пример А",
+        "why": "Регулярно закупает гофрокоробы и стретч-плёнку для собственной производственной линии.",
+        "facts": [
+          "Работает с 2009 года",
+          "Канал: прямые закупки (конечный потребитель)",
+          "Фокус: пищевая упаковка"
+        ],
+        "reg": {
+          "state": "Действующая",
+          "detail": "Нет записей о ликвидации или банкротстве",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Совпадений нет",
+          "detail": "Проверены компания и цепочка владения",
+          "flag": false
+        },
         "date": "29.11.2026"
       },
       {
-        "name": "Условная компания Б",
-        "type": "Дистрибьютор упаковочных материалов · Санкт-Петербург",
+        "name": "Петербургский дистрибьютор упаковки",
+        "code": "Пример Б",
         "why": "Продаёт упаковку производителям продуктов питания и косметики Северо-Запада.",
-        "reg": "Действующая · юридический адрес менялся 3 раза за последние 12 месяцев",
-        "regFlag": true,
-        "own": "Единственный участник, он же генеральный директор",
-        "sanc": "Совпадений по компании и собственникам нет",
-        "sancFlag": false,
+        "facts": [
+          "Работает с 2017 года",
+          "Канал: оптовая дистрибуция",
+          "Фокус: гибкая и бумажная упаковка"
+        ],
+        "reg": {
+          "state": "Внимание",
+          "detail": "Юридический адрес менялся 3 раза за 12 месяцев",
+          "flag": true
+        },
+        "sanc": {
+          "state": "Совпадений нет",
+          "detail": "Проверены компания и цепочка владения",
+          "flag": false
+        },
         "date": "28.11.2026"
       },
       {
-        "name": "Условная компания В",
-        "type": "Компания по контрактной упаковке и хранению · Новосибирск",
-        "why": "Оказывает услуги по упаковке продукции для своих клиентов.",
-        "reg": "Действующая · зарегистрирована с 2014 года",
-        "regFlag": false,
-        "own": "51% принадлежит иностранной компании; цепочка владения прослежена",
-        "sanc": "Совпадений по компании и собственникам нет",
-        "sancFlag": false,
+        "name": "Новосибирская компания по фасовке и хранению",
+        "code": "Пример В",
+        "why": "Упаковывает продукцию для своих клиентов и закупает упаковочные материалы оптом.",
+        "facts": [
+          "Работает с 2014 года",
+          "Канал: контрактные услуги",
+          "Фокус: склад и фасовка в Сибири"
+        ],
+        "reg": {
+          "state": "Действующая",
+          "detail": "Нет записей о ликвидации или банкротстве",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Совпадений нет",
+          "detail": "Проверена вся цепочка владения, включая иностранного участника",
+          "flag": false
+        },
         "date": "27.11.2026"
       }
     ],
     "kimya": [
       {
-        "name": "Условная компания А",
-        "type": "Дистрибьютор стройматериалов · Екатеринбург",
-        "why": "Поставляет гидроизоляцию и клеевые составы подрядчикам Урала.",
-        "reg": "Действующая · зарегистрирована с 2011 года",
-        "regFlag": false,
-        "own": "Два физических лица",
-        "sanc": "Совпадений по компании и собственникам нет",
-        "sancFlag": false,
+        "name": "Уральский дистрибьютор стройматериалов",
+        "code": "Пример А",
+        "why": "Поставляет гидроизоляцию и клеевые составы подрядчикам и расширяет ассортимент.",
+        "facts": [
+          "Работает с 2011 года",
+          "Канал: продажи подрядчикам и склад",
+          "Фокус: гидроизоляция и клеи"
+        ],
+        "reg": {
+          "state": "Действующая",
+          "detail": "Нет записей о ликвидации или банкротстве",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Совпадений нет",
+          "detail": "Проверены компания и цепочка владения",
+          "flag": false
+        },
         "date": "29.11.2026"
       },
       {
-        "name": "Условная компания Б",
-        "type": "Застройщик жилых проектов · Московская область",
+        "name": "Подмосковный застройщик жилья",
+        "code": "Пример Б",
         "why": "Использует добавки для бетона и растворы в проектах массовой жилой застройки.",
-        "reg": "Действующая · зарегистрирована с 2015 года",
-        "regFlag": false,
-        "own": "Дочерняя компания холдинга",
-        "sanc": "Частичное совпадение имени у одного из руководителей материнской компании",
-        "sancFlag": true,
+        "facts": [
+          "Работает с 2015 года",
+          "Канал: прямые закупки под проекты",
+          "Фокус: добавки для бетона и растворы"
+        ],
+        "reg": {
+          "state": "Действующая",
+          "detail": "Нет записей о ликвидации или банкротстве",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Возможное совпадение",
+          "detail": "Частичное совпадение имени у одного из руководителей материнской компании",
+          "flag": true
+        },
         "date": "28.11.2026"
       },
       {
-        "name": "Условная компания В",
-        "type": "Поставщик сети строительных магазинов · Нижний Новгород",
+        "name": "Нижегородский поставщик строительной розницы",
+        "code": "Пример В",
         "why": "Поставляет продукцию под собственной торговой маркой в региональные строительные магазины.",
-        "reg": "Действующая · зарегистрирована с 2018 года",
-        "regFlag": false,
-        "own": "Единственный участник — физическое лицо",
-        "sanc": "Совпадений по компании и собственникам нет",
-        "sancFlag": false,
+        "facts": [
+          "Работает с 2018 года",
+          "Канал: розничные сети",
+          "Фокус: собственная торговая марка"
+        ],
+        "reg": {
+          "state": "Действующая",
+          "detail": "Нет записей о ликвидации или банкротстве",
+          "flag": false
+        },
+        "sanc": {
+          "state": "Совпадений нет",
+          "detail": "Проверены компания и цепочка владения",
+          "flag": false
+        },
         "date": "27.11.2026"
       }
     ]
