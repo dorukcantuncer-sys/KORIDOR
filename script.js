@@ -172,44 +172,50 @@
     demoBody.appendChild(wrap);
   }
 
-  function statusBox(label, item) {
-    const box = el("div", "dbox" + (item.flag ? " flag" : ""));
-    box.appendChild(el("p", "dbox-label", label));
-    box.appendChild(el("p", "dbox-state", item.state));
-    box.appendChild(el("p", "dbox-detail", item.detail));
-    return box;
+  function updateSummary() {
+    const out = document.getElementById("demo-summary");
+    if (!out) return;
+    out.textContent = demoSector
+      ? t("demo.bar.sector") + ": " + t("demo.s." + demoSector) + " · " + t("demo.bar.count")
+      : t("demo.bar.none");
+  }
+
+  function pill(item) {
+    return el("span", "dpill" + (item.flag ? " flag" : ""), item.text);
   }
 
   function renderResults() {
     const data = (typeof DEMO_DATA !== "undefined") && (DEMO_DATA[window.__koridorLang] || DEMO_DATA.tr);
     if (!data || !data[demoSector]) return;
+    const sector = data[demoSector];
     demoBody.replaceChildren();
-    demoBody.appendChild(el("p", "demo-results-title", t("demo.results") + " · " + t("demo.s." + demoSector)));
+
+    const band = el("div", "demo-band");
+    band.appendChild(el("p", "demo-band-label", t("demo.band")));
+    band.appendChild(el("p", "demo-band-text", sector.band));
+    demoBody.appendChild(band);
+
     const grid = el("div", "demo-cards");
-    data[demoSector].forEach(function (c) {
+    sector.companies.forEach(function (c) {
       const review = c.reg.flag || c.sanc.flag;
-      const card = el("article", "dcard");
+      const card = el("article", "dcard" + (review ? " review" : ""));
 
       const head = el("header", "dcard-head");
       const title = el("h3", "", c.name);
       title.appendChild(el("span", "dcard-code", " · " + c.code));
       head.appendChild(title);
-      head.appendChild(el("span", "dcard-status " + (review ? "review" : "ok"), t(review ? "demo.st.review" : "demo.st.ok")));
+      head.appendChild(el("p", "dcard-meta", c.city + " · " + t("demo.founded") + " " + c.year));
       card.appendChild(head);
 
       const fit = el("div", "dcard-fit");
-      fit.appendChild(el("p", "dcard-label", t("demo.f.fit")));
-      fit.appendChild(el("p", "dcard-why", c.why));
-      fit.appendChild(el("p", "dcard-label", t("demo.f.reach")));
-      const facts = el("ul", "dcard-facts");
-      c.facts.forEach(function (f) { facts.appendChild(el("li", "", f)); });
-      fit.appendChild(facts);
+      fit.appendChild(el("p", "dcard-label", t("demo.fit")));
+      fit.appendChild(el("p", "dcard-why", c.fit));
       card.appendChild(fit);
 
-      const boxes = el("div", "dcard-boxes");
-      boxes.appendChild(statusBox(t("demo.f.reg"), c.reg));
-      boxes.appendChild(statusBox(t("demo.f.sanc"), c.sanc));
-      card.appendChild(boxes);
+      const pills = el("div", "dcard-pills");
+      pills.appendChild(pill(c.reg));
+      pills.appendChild(pill(c.sanc));
+      card.appendChild(pills);
 
       card.appendChild(el("p", "dcard-source", t("demo.src") + " · " + c.date));
       grid.appendChild(card);
@@ -221,6 +227,7 @@
     demoSector = sector;
     const run = ++demoRun;
     chips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.sector === sector ? "true" : "false"); });
+    updateSummary();
     if (reduceMotion) { renderResults(); return; }
     demoBody.setAttribute("aria-busy", "true");
     let done = 0;
@@ -238,8 +245,10 @@
   if (demoBody && chips.length) {
     chips.forEach(function (c) { c.addEventListener("click", function () { runDemo(c.dataset.sector); }); });
     document.addEventListener("koridor:lang", function () {
+      updateSummary();
       if (demoSector && !demoBody.hasAttribute("aria-busy")) renderResults();
     });
+    updateSummary();
   }
   if (demoCta) {
     demoCta.addEventListener("click", function () {

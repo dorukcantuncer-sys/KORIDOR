@@ -117,30 +117,43 @@
         <h2 class="section-title" data-i18n="demo.title">Bir sektör seçin, KORIDOR'un nasıl çalışacağını görün</h2>
         <p class="section-intro" data-i18n="demo.intro">Rusya'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Bir sektör seçin; platformun alıcı adaylarını nasıl bulup doğrulayacağını temsili örnek verilerle gösterelim.</p>
 
-        <div class="demo-box">
+        <div class="demo-box app-frame">
+          <div class="app-bar">
+            <span class="app-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <p class="app-summary"><span data-i18n="demo.bar.market">Hedef pazar: Rusya</span><span class="sep" aria-hidden="true">/</span><span id="demo-summary">Sektör seçilmedi</span></p>
+            <span class="demo-badge" data-i18n="demo.badge">Temsili örnek çıktı</span>
+          </div>
+
           <div class="demo-head">
-            <div class="demo-pick">
-              <p class="demo-label" id="demo-pick-label" data-i18n="demo.pick">Sektör seçin</p>
-              <div class="demo-chips" role="group" aria-labelledby="demo-pick-label">
-                <button type="button" class="chip" data-sector="otel" aria-pressed="false" data-i18n="demo.s.otel">Otel mobilyası</button>
-                <button type="button" class="chip" data-sector="ambalaj" aria-pressed="false" data-i18n="demo.s.ambalaj">Endüstriyel ambalaj</button>
-                <button type="button" class="chip" data-sector="kimya" aria-pressed="false" data-i18n="demo.s.kimya">Yapı kimyasalları</button>
-              </div>
+            <p class="demo-label" id="demo-pick-label" data-i18n="demo.pick">Sektör seçin</p>
+            <div class="demo-chips" role="group" aria-labelledby="demo-pick-label">
+              <button type="button" class="chip" data-sector="otel" aria-pressed="false" data-i18n="demo.s.otel">Otel mobilyası</button>
+              <button type="button" class="chip" data-sector="ambalaj" aria-pressed="false" data-i18n="demo.s.ambalaj">Endüstriyel ambalaj</button>
+              <button type="button" class="chip" data-sector="kimya" aria-pressed="false" data-i18n="demo.s.kimya">Yapı kimyasalları</button>
             </div>
-            <span class="demo-badge" data-i18n="demo.badge">Temsili örnek veri</span>
           </div>
 
           <div class="demo-body" id="demo-body" aria-live="polite">
             <p class="demo-empty" data-i18n="demo.empty">Başlamak için yukarıdan bir sektör seçin.</p>
           </div>
 
-          <div class="demo-foot">
-            <a href="#iletisim" class="btn btn-solid" id="demo-cta">
-              <span data-i18n="demo.cta">Kendi sektörünüz için erken erişim talep edin</span>
+          <div class="demo-full">
+            <div class="demo-full-info">
+              <p class="demo-full-title" data-i18n="demo.full.title">Tam KORIDOR raporunda ayrıca yer alacak:</p>
+              <ul class="demo-full-list">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="demo.full.1">Bölgesel pazar büyüklüğü analizi</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="demo.full.2">Dağıtım kanalı haritası</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="demo.full.3">Şirketlerin resmi iletişim bilgileri</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="demo.full.4">Kaynaklı doğrulama ve risk özeti</span></li>
+              </ul>
+            </div>
+            <a href="#iletisim" class="btn btn-solid demo-cta" id="demo-cta">
+              <span data-i18n="demo.cta">Kendi sektörünüz için ilk raporu talep edin</span>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-            <p class="demo-note" data-i18n="demo.note">Bu önizleme, geliştirilmekte olan ürünün nasıl çalışacağını göstermek için hazırlanmış kurgusal bir örnektir. Gösterilen şirketler ve kontrol sonuçları gerçek değildir.</p>
           </div>
+
+          <p class="demo-note" data-i18n="demo.note">Bu önizleme, geliştirilmekte olan ürünün nasıl çalışacağını göstermek için hazırlanmış kurgusal bir örnektir. Gösterilen şirketler ve kontrol sonuçları gerçek değildir.</p>
         </div>
       </div>
     </section>
