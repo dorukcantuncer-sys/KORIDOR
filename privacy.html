@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body data-title-key="privacy.title">
@@ -46,14 +46,42 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="container footer-grid">
       <div class="footer-brand">
         <img src="assets/logo.png" alt="KORIDOR" class="footer-logo">
-        <p data-i18n="footer.tag">Türkiye ile Rusya arasında ticaretin güvenilir koridoru.</p>
+        <p data-i18n="footer.tag">Türkiye'nin ticaret koridorlarında kaynaklı pazar araştırması ve şirket doğrulama.</p>
       </div>
-      <div class="footer-meta">
-        <p data-i18n="footer.rights">© 2026 KORIDOR. Tüm hakları saklıdır.</p>
+      <nav class="footer-col" aria-labelledby="footer-pages">
+        <p class="footer-head" id="footer-pages" data-i18n="footer.pages">Sayfalar</p>
+        <ul class="footer-links">
+            <li><a href="index.html#ana-sayfa" data-i18n="nav.home">Ana Sayfa</a></li>
+            <li><a href="index.html#hakkimizda" data-i18n="nav.about">Hakkımızda</a></li>
+            <li><a href="index.html#vizyonumuz" data-i18n="nav.vision">Vizyonumuz</a></li>
+            <li><a href="index.html#hedeflerimiz" data-i18n="nav.goals">Hedeflerimiz</a></li>
+            <li><a href="index.html#iletisim" data-i18n="nav.contact">İletişim</a></li>
+            <li><a href="privacy.html" data-i18n="footer.privacy">Gizlilik Bildirimi</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-cors">
+        <p class="footer-head" id="footer-cors" data-i18n="footer.corridors">Koridorlar</p>
+        <ul class="footer-links">
+            <li><a href="index.html#koridor-rusya" data-i18n="cor.ru.name">Türkiye ↔ Rusya</a></li>
+            <li><a href="index.html#koridor-azerbaycan" data-i18n="cor.az.name">Türkiye ↔ Azerbaycan</a></li>
+            <li><a href="index.html#sektor-yapi" data-i18n="nav.sectors">Sektörler</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <p class="footer-head" data-i18n="footer.lang">Dil</p>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="tr">TR</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ru">RU</button>
+        </div>
       </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-disclaimer" data-i18n="footer.disclaimer">KORIDOR bir pazar araştırması ve şirket doğrulama hizmetidir; hukuki danışmanlık, finansal aracılık veya lojistik hizmeti sunmaz. Raporlar karar desteği amaçlıdır ve hukuki görüş yerine geçmez.</p>
+      <p class="footer-rights" data-i18n="footer.rights">© 2026 KORIDOR. Tüm hakları saklıdır.</p>
     </div>
   </footer>
 
