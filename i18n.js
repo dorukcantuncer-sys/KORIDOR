@@ -3,8 +3,8 @@
 
 const I18N = {
   tr: {
-    "meta.title": "KORIDOR — Türkiye–Rusya pazar araştırması ve iş ortağı eşleştirme",
-    "meta.desc": "KORIDOR, Türkiye ile Rusya arasında ticaret yapmak isteyen şirketler için yapay zekâ destekli pazar araştırması ve iş ortağı eşleştirme platformudur.",
+    "meta.title": "KORIDOR — Türkiye–Rusya ve Türkiye–Azerbaycan pazar araştırması ve şirket doğrulama",
+    "meta.desc": "KORIDOR, Türkiye'nin Rusya ve Azerbaycan ile ticaretinde doğru iş ortağını arayan şirketler için yapay zekâ destekli pazar araştırması ve şirket doğrulama platformudur.",
 
     "nav.home": "Ana Sayfa",
     "nav.about": "Hakkımızda",
@@ -14,7 +14,7 @@ const I18N = {
     "cta.early": "Erken Erişim",
 
     "hero.title": '<span class="dim">Uluslararası</span> Ticarette<br>Yeni <em>Koridorlar</em>',
-    "hero.sub": "Yapay zekâ destekli pazar analizi ve akıllı iş ortağı eşleştirmesiyle, Türkiye ile Rusya arasında ticaret yapan şirketleri doğru ortaklarla buluşturuyoruz.",
+    "hero.sub": "Yapay zekâ destekli pazar analizi ve akıllı iş ortağı eşleştirmesiyle, Türkiye'nin Rusya ve Azerbaycan ile ticaretinde şirketleri doğru ortaklarla buluşturuyoruz.",
     "hero.cta": "Hakkımızda",
 
     "feat1.t": "Pazar Analizi",
@@ -26,7 +26,7 @@ const I18N = {
 
     "about.eyebrow": "Hakkımızda",
     "about.title": "Biz Kimiz?",
-    "about.p1": "KORIDOR, Deniz Çakalel ve Dorukcan Tuncer tarafından kurulan, Türkiye ile Rusya arasında ticaret yapmak isteyen şirketler için yapay zekâ destekli bir pazar araştırması ve iş ortağı eşleştirme platformudur.",
+    "about.p1": "KORIDOR, Deniz Çakalel ve Dorukcan Tuncer tarafından kurulan, Türkiye'nin Rusya ve Azerbaycan ile ticaretinde doğru iş ortağını arayan şirketler için yapay zekâ destekli bir pazar araştırması ve iş ortağı eşleştirme platformudur.",
     "about.p2": "Yeni bir pazara açılan şirketlerin en kritik soruları ortaktır: Talep nerede, kime satabilirim, doğru iş ortağım kim ve karşımdaki şirkete güvenebilir miyim?",
     "about.p3": "KORIDOR bu soruların yanıtlarını tek bir platformda birleştirir. Hedef pazarları analiz eder, potansiyel alıcı ve distribütörleri belirler; bu şirketleri resmi kayıtları, ortaklık yapıları, yaptırım ve risk durumlarıyla doğrular ve tüm bulguları kaynaklarıyla birlikte, karar almaya hazır bir pazara giriş raporunda sunar. Türkçe, İngilizce ve Rusça.",
 
@@ -41,9 +41,9 @@ const I18N = {
     "vision.eyebrow": "Vizyonumuz",
     "vision.title": "Misyon ve Vizyon",
     "mission.label": "Misyonumuz",
-    "mission.text": "Türkiye ile Rusya arasındaki ticarette şirketlerin doğru iş ortaklarına hızlı, şeffaf ve yürürlükteki mevzuata uygun şekilde ulaşmasını sağlamak.",
+    "mission.text": "Türkiye'nin Rusya ve Azerbaycan ile ticaretinde şirketlerin doğru iş ortaklarına hızlı, şeffaf ve yürürlükteki mevzuata uygun şekilde ulaşmasını sağlamak.",
     "visionc.label": "Vizyonumuz",
-    "visionc.text": "Türkiye ile Rusya arasındaki ticaret koridorundan başlayarak, şirketlerin yeni pazarlara açılırken güvendiği ve ilk adımı attığı küresel referans noktası olmak.",
+    "visionc.text": "Türkiye–Rusya ve Türkiye–Azerbaycan ticaret koridorlarından başlayarak, şirketlerin yeni pazarlara açılırken güvendiği ve ilk adımı attığı küresel referans noktası olmak.",
 
     "goals.eyebrow": "Hedeflerimiz",
     "goals.title": "Büyük bir pazar, daha dikkatli kararlar",
@@ -79,7 +79,7 @@ const I18N = {
     "form.success": "Teşekkürler! Mesajınız bize ulaştı.",
     "form.error": "Bir hata oluştu. Lütfen tekrar deneyin.",
 
-    "footer.tag": "Türkiye ile Rusya arasında ticaretin güvenilir koridoru.",
+    "footer.tag": "Türkiye'nin ticaret koridorlarında kaynaklı pazar araştırması ve şirket doğrulama.",
     "footer.privacy": "Gizlilik Bildirimi",
     "footer.rights": "© 2026 KORIDOR. Tüm hakları saklıdır.",
 
@@ -87,7 +87,7 @@ const I18N = {
     "privacy.updated": "Son güncelleme: 1 Aralık 2026",
     "privacy.intro": "Bu bildirim, KORIDOR web sitesindeki iletişim ve erken erişim formu aracılığıyla paylaştığınız kişisel verilerin nasıl işlendiğini açıklar. KORIDOR şu anda kuruluş aşamasındadır; şirket kurulduğunda bu bildirim güncellenecektir.",
     "privacy.h1": "Hangi verileri topluyoruz?",
-    "privacy.p1": "Ad soyad, şirket adı, e-posta adresi, ilgilendiğiniz pazar, öncelikli ihtiyacınız ve isteğe bağlı olarak yazdığınız mesaj.",
+    "privacy.p1": "Ad soyad, şirket adı, e-posta adresi, ilgilendiğiniz pazar, öncelikli ihtiyacınız, isteğe bağlı olarak sektörünüz ve yazdığınız mesaj.",
     "privacy.h2": "Verilerinizi neden kullanıyoruz?",
     "privacy.p2": "Yalnızca talebinize yanıt vermek, talep ettiğiniz raporu hazırlamak ve sizi KORIDOR'un erken erişim süreci hakkında bilgilendirmek için. Verileriniz satılmaz ve pazarlama amacıyla üçüncü kişilerle paylaşılmaz.",
     "privacy.h3": "Verileriniz nerede saklanıyor?",
@@ -99,7 +99,7 @@ const I18N = {
     /* Ürün önizlemesi */
     "demo.eyebrow": "Ürün Önizlemesi",
     "demo.title": "Bir sektör seçin, KORIDOR'un nasıl çalışacağını görün",
-    "demo.intro": "Rusya'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Bir sektör seçin; platformun alıcı adaylarını nasıl bulup doğrulayacağını temsili örnek verilerle gösterelim.",
+    "demo.intro": "Rusya veya Azerbaycan'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Hedef pazarı ve sektörü seçin; platformun alıcı adaylarını nasıl bulup doğrulayacağını temsili örnek verilerle gösterelim.",
     "demo.bar.market": "Hedef pazar: Rusya",
     "demo.bar.sector": "Sektör",
     "demo.bar.none": "Sektör seçilmedi",
@@ -135,8 +135,8 @@ const I18N = {
     "rep.tab2": "Alıcı ve distribütör kısa listesi",
     "rep.tab3": "Şirket kimliği ve ortaklık yapısı",
     "rep.tab4": "Yaptırım ve ticari risk kontrolü",
-    "rep1.d": "Ürününüz için Rusya'da gerçek bir ithalat talebi olup olmadığını ve hangi bölgelere odaklanmanız gerektiğini verilerle görün.",
-    "rep1.i1": "<strong>Ayna dış ticaret analizi:</strong> TÜİK ve UN Comtrade kayıtlarıyla ürün grubunuzun Rusya'ya ithalat hacmi ve eğilimi",
+    "rep1.d": "Ürününüz için hedef pazarda gerçek bir ithalat talebi olup olmadığını ve hangi bölgelere odaklanmanız gerektiğini verilerle görün.",
+    "rep1.i1": "<strong>Ayna dış ticaret analizi:</strong> TÜİK ve UN Comtrade kayıtlarıyla ürün grubunuzun hedef pazara ithalat hacmi ve eğilimi",
     "rep1.i2": "<strong>Bölgesel talep görünümü:</strong> Alıcı adaylarının yoğunlaştığı bölgeler ve ürününüze uygun dağıtım kanalları (distribütör, toptancı, proje bazlı alıcı)",
     "rep1.i3": "<strong>Rekabet ve konumlandırma özeti:</strong> Pazara hangi ülkelerden ve ne tür tedarikçilerin ürün sağladığı, öne çıkan giriş fırsatları",
     "rep2.d": "Rastgele rehber listeleriyle vakit kaybetmeyin; ürün grubunuzla örtüşen, kaydı aktif şirketlerle doğrudan temasa geçin.",
@@ -155,17 +155,17 @@ const I18N = {
 
     /* Kimler için, Neden KORIDOR, SSS, pilot program */
     "who.eyebrow": "Kimler İçin?",
-    "who.title": "Türkiye ile Rusya arasındaki ticarette doğru ortağı arayan şirketler için",
+    "who.title": "Türkiye'nin Rusya ve Azerbaycan ile ticaretinde doğru ortağı arayan şirketler için",
     "who.pain": "Zorluk",
     "who.out": "KORIDOR ile",
     "who1.t": "Üreticiler ve ihracatçılar",
-    "who1.p": "Rusya'da kime satacağını bilmiyor ya da karşısındaki şirkete güvenip güvenemeyeceğinden emin değil.",
+    "who1.p": "Hedef pazarda kime satacağını bilmiyor ya da karşısındaki şirkete güvenip güvenemeyeceğinden emin değil.",
     "who1.o": "Ürün gamına uygun, kaydı aktif alıcı ve distribütör kısa listesi; her aday için sicil ve yaptırım kontrolü.",
     "who2.t": "İhracat ve iş geliştirme ekipleri",
     "who2.p": "Yeni bir pazara girmek ya da mevcut bir Rus ortakla devam etmek için yönetime kaynaklı kanıt sunması gerekiyor.",
     "who2.o": "Yönetici özeti ve kaynaklı şirket kartlarıyla, ekip içinde paylaşılabilir bir pazara giriş ve doğrulama raporu.",
     "who3.t": "Dış ticaret danışmanları",
-    "who3.p": "Birden fazla müşterisi için Rusya pazarını araştırıyor; dağınık kaynakları ve Rusça sicilleri tek tek taramak zaman alıyor.",
+    "who3.p": "Birden fazla müşterisi için Rusya veya Azerbaycan pazarını araştırıyor; dağınık kaynakları ve yabancı dildeki sicilleri tek tek taramak zaman alıyor.",
     "who3.o": "Türkçe, İngilizce ve Rusça hazırlanan, her bulgusu kaynak bağlantılı ve müşterisine sunulabilir raporlar.",
     "why.eyebrow": "Neden KORIDOR?",
     "why.title": "Dağınık araştırma yerine kaynaklı tek bir rapor",
@@ -182,7 +182,7 @@ const I18N = {
     "faq.eyebrow": "Sık Sorulan Sorular",
     "faq.title": "Merak edilenler",
     "faq1.q": "Bilgiler nereden geliyor?",
-    "faq1.a": "Şirket bilgileri resmi ticaret sicillerinden (Rusya için EGRUL), yaptırım bilgileri AB, Birleşik Krallık (OFSI), ABD (OFAC) ve BM listelerinden gelir. Pazar ve talep analizi için ayna dış ticaret verisi kullanırız: Rusya'nın ithalatını, ihracatçı ülkelerin kayıtlarından (TÜİK, UN Comtrade) okuruz. Raporda her bilginin kaynağı ve kontrol tarihi yer alır.",
+    "faq1.a": "Şirket bilgileri resmi ticaret sicillerinden (Rusya için EGRUL, Azerbaycan için resmi tüzel kişi sicili), yaptırım bilgileri AB, Birleşik Krallık (OFSI), ABD (OFAC) ve BM listelerinden gelir. Pazar analizi için ayna dış ticaret verisi kullanırız: Rusya'nın ithalatını ihracatçı ülkelerin kayıtlarından (TÜİK, UN Comtrade) okur, Azerbaycan için TÜİK verisini Azerbaycan'ın resmi istatistikleriyle karşılaştırırız. Raporda her bilginin kaynağı ve kontrol tarihi yer alır.",
     "faq2.q": "Yaptırım listesinde olan ya da ortaklık yapısı gizli şirketleri nasıl ele alıyorsunuz?",
     "faq2.a": "Gizlemeden işaretleriz. Yaptırım listelerinde olası eşleşmesi olan şirketler “manuel inceleme gerekli” notuyla açıkça gösterilir. Ortaklık bilgisi kamuya açık kayıtlarda görünmeyen şirketleri de ayrı bir dikkat işareti olarak belirtiriz.",
     "faq3.q": "KORIDOR neleri yapmaz?",
@@ -191,9 +191,9 @@ const I18N = {
     "faq4.a": "Formu doldurduktan sonra başvurunuzu inceler, ürününüzü ve hedefinizi netleştirmek için sizinle e-postayla iletişime geçeriz. Ön raporu ekibimiz, her bilginin kaynağını belirterek hazırlar ve sizinle paylaşır. Teslim süresini başvurunuzu inceledikten sonra bildiririz.",
     "faq5.q": "Paylaştığım bilgiler nasıl kullanılıyor?",
     "faq5.a": "Formda paylaştığınız bilgileri yalnızca sizinle iletişim kurmak ve talep ettiğiniz raporu hazırlamak için kullanırız. Ayrıntılar <a href=\"privacy.html\">Gizlilik Bildirimi</a>'nde yer alır.",
-    "pilot.badge": "Pilot program",
-    "pilot.title": "10 şirkete ücretsiz ön rapor",
-    "pilot.text": "Erken erişim programı kapsamında başvurular sektör uyumu ve ihracata hazırlık durumuna göre değerlendirilir; seçilen ilk 10 şirket için ilk ön raporu ekibimiz ücretsiz hazırlar. Ön rapor herhangi bir satın alma yükümlülüğü doğurmaz ve sizden ödeme bilgisi istenmez.",
+    "pilot.badge": "Erken erişim programı",
+    "pilot.title": "Sınırlı sayıda kuruma özel ön inceleme raporu",
+    "pilot.text": "Başvurular sektör uyumu ve ihracata hazırlık durumuna göre değerlendirilir. Seçilen kurumlar için ilk ön inceleme raporunu ekibimiz ücret talep etmeden hazırlar. Rapor herhangi bir ticari taahhüt veya satın alma yükümlülüğü doğurmaz ve sizden ödeme bilgisi istenmez.",
 
     /* Yardım şeridi, yönetici özeti, kapsam sınırları, footer */
     "help.eyebrow": "Nereden başlamalı?",
@@ -254,15 +254,87 @@ const I18N = {
     "sum.cta": "Kendi sektörünüz için ilk ön raporu talep edin",
     "sum.close": "Kapat",
     "scope.title": "Kapsam sınırlarımız",
-    "scope.text": "KORIDOR, yaptırım listelerindeki şirketlerle ticaret yolu arayan veya yaptırımları aşmaya yönelik danışmanlık bekleyen talepleri kabul etmez. Yalnızca yürürlükteki mevzuata uygun ve şeffaf ticaret yapmayı amaçlayan şirketlerle çalışırız.",
+    "scope.text": "KORIDOR; yaptırım listelerindeki şirketlerle ticaret yolu arayan, yaptırımları aşmaya yönelik danışmanlık bekleyen veya ürünlerin üçüncü ülkelere yeniden ihracatını amaçlayan talepleri kabul etmez. Askerî ve çift kullanımlı ürünler de kapsamımız dışındadır. Yalnızca yürürlükteki mevzuata uygun ve şeffaf ticaret yapmayı amaçlayan şirketlerle çalışırız.",
     "footer.pages": "Sayfalar",
     "footer.lang": "Dil",
-    "footer.disclaimer": "KORIDOR bir pazar araştırması ve şirket doğrulama hizmetidir; hukuki danışmanlık, finansal aracılık veya lojistik hizmeti sunmaz. Raporlar karar desteği amaçlıdır ve hukuki görüş yerine geçmez."
+    "footer.disclaimer": "KORIDOR bir pazar araştırması ve şirket doğrulama hizmetidir; hukuki danışmanlık, finansal aracılık veya lojistik hizmeti sunmaz. Raporlar karar desteği amaçlıdır ve hukuki görüş yerine geçmez.",
+    "demo.market": "Hedef pazar",
+    "demo.mk.ru": "Rusya",
+    "demo.mk.az": "Azerbaycan",
+    "demo.bar.market.ru": "Hedef pazar: Rusya",
+    "demo.bar.market.az": "Hedef pazar: Azerbaycan",
+    "demo.scan.1.ru": "Rusya'daki alıcı adayları taranıyor",
+    "demo.scan.1.az": "Azerbaycan'daki alıcı adayları taranıyor",
+    "nav.sectors": "Sektörler",
+    "nav.corridors": "Koridorlar",
+    "mega.s.eyebrow": "Sektörler",
+    "mega.s.title": "Sektörünüz için giriş dosyası",
+    "mega.s.text": "Her sektör için hedef pazardaki tipik dağıtım kanallarını ve pazara girişte kontrol edilmesi gereken başlıkları özetledik.",
+    "mega.s.note": "Askerî ve çift kullanımlı ürünler kapsamımız dışındadır.",
+    "mega.c.eyebrow": "Koridorlar",
+    "mega.c.title": "İki ayrı hedef pazar, tek yöntem",
+    "mega.c.text": "Her koridoru kendi pazar dinamikleri, veri kaynakları ve uyum gereklilikleriyle ayrı ayrı ele alıyoruz.",
+    "cor.ru.name": "Türkiye ↔ Rusya",
+    "cor.az.name": "Türkiye ↔ Azerbaycan",
+    "cor.ru.short": "Ayna veriyle pazar analizi, EGRUL sicil ve yaptırım kontrolü",
+    "cor.az.short": "Bakü merkezli pazar analizi, sicil ve son kullanıcı kontrolü",
+    "cor.open": "Görünümü açın",
+    "cor.eyebrow": "Koridorlar",
+    "cor.l1": "Pazar dinamikleri",
+    "cor.l3": "Doğrulama ve uyum",
+    "cor.ru.l2": "Ayna veri yaklaşımı",
+    "cor.az.l2": "Çift taraflı veri karşılaştırması",
+    "cor.ru.intro": "Rusya, Türkiye'nin en büyük ticaret ortaklarından biri ve birçok sektörde Türk üreticileri için köklü bir pazardır. 2022'den bu yana veri erişimi, şirket şeffaflığı ve uyum gereklilikleri değişti; doğru ortağı bulmak artık daha dikkatli bir araştırma gerektiriyor.",
+    "cor.ru.t1": "İthal ürünler Rusya'da çoğunlukla distribütörler, zincir perakende ve proje bazlı alımlar üzerinden pazara ulaşır. Talep merkezleri sektöre göre değişir; Moskova ve Sankt-Peterburg dışındaki bölgeler de ayrı ayrı incelenmelidir.",
+    "cor.ru.t2": "Rusya 2022'den bu yana ayrıntılı gümrük istatistiklerini yayımlamıyor. Bu nedenle Rusya'nın ithalatını, ihracatçı ülkelerin kendi kayıtlarından (TÜİK ve UN Comtrade) okuyoruz. Raporda her rakamın kaynağı ve dönemi belirtilir.",
+    "cor.ru.t3": "Rusya'da 2022'den bu yana bazı şirketler ortaklık bilgilerini kamuya kapatabiliyor. Her adayı EGRUL kaydı, ortaklık yapısı ve AB, Birleşik Krallık, ABD ve BM yaptırım listelerine göre kontrol ediyor; bilgi eksikse bunu açıkça işaretliyoruz.",
+    "cor.az.intro": "Azerbaycan, Türkiye'nin en yakın bölgesel ticaret ortaklarından biridir. Dil ve kültür yakınlığı, güçlü ikili ilişkiler ve Tercihli Ticaret Anlaşması, Azerbaycan'ı Türk şirketleri için kendi başına önemli bir hedef pazar yapar.",
+    "cor.az.t1": "Ticari faaliyet Bakü ve Sumgayıt başta olmak üzere büyük şehirlerde yoğunlaşır. Sektöre göre inşaat ve altyapı projeleri, perakende ve gıda dağıtımı öne çıkan kanallardır; alımlar çoğunlukla ithalatçı distribütörler ve proje yüklenicileri üzerinden yapılır.",
+    "cor.az.t2": "Türkiye–Azerbaycan ticaretini iki taraftan okuyoruz: TÜİK'in ihracat kayıtlarını Azerbaycan'ın resmi dış ticaret istatistikleri ve UN Comtrade verileriyle karşılaştırıyoruz. Kaynaklar arasındaki farkları raporda açıkça gösteriyoruz.",
+    "cor.az.t3": "Adayları Azerbaycan'ın resmi tüzel kişi kayıtları, ortaklık bilgisi ve uluslararası yaptırım listelerine göre kontrol ediyoruz. Yalnızca son kullanıcısı Azerbaycan'da olan ticaret ilişkileri için çalışıyoruz; üçüncü ülkelere yeniden ihracat amaçlı talepleri kabul etmiyoruz.",
+    "cor.ru.cta": "Rusya için ilk ön raporu talep edin",
+    "cor.az.cta": "Azerbaycan için ilk ön raporu talep edin",
+    "cor.other": "Diğer koridor",
+    "sf.eyebrow": "KORIDOR Sektör Giriş Dosyası",
+    "sf.intro": "{s} alanında alıcı, distribütör veya iş ortağı arayan şirketler için ilk kontrol listesi. Hedef pazarı seçin.",
+    "sf.l1": "Tipik dağıtım kanalları",
+    "sf.l2": "Pazara girişte kontrol başlıkları",
+    "sf.l3": "Kapsam notu",
+    "sf.cta": "{s} için ilk ön raporu talep edin",
+    "sf.note": "Bu dosya genel bilgilendirme amaçlıdır ve hukuki görüş değildir. Kesin gereklilikler ürünün GTİP koduna göre değişir; resmi kaynaklardan ve hukuk danışmanınızdan teyit edilmelidir.",
+    "sf.toaz": "Azerbaycan dosyasını görüntüleyin",
+    "sf.others": "Diğer sektörler",
+    "sf.scope.default": "Askerî ve çift kullanımlı ürünler ile yaptırım listelerindeki şirketlerle yapılacak işlemler kapsamımız dışındadır.",
+    "sf.ru.c1": "Ticaret sicili (EGRUL) kaydı, faaliyet durumu ve kamuya açık ortaklık bilgisi",
+    "sf.ru.c2": "AB, Birleşik Krallık, ABD ve BM yaptırım listeleri taraması ve %50 sahiplik kuralı kontrolü",
+    "sf.ru.c3": "Talep analizi için ayna dış ticaret verisi (TÜİK, UN Comtrade)",
+    "sf.az.c1": "Resmi tüzel kişi sicili kaydı, faaliyet durumu ve ortaklık bilgisi",
+    "sf.az.c2": "AB, Birleşik Krallık, ABD ve BM yaptırım listeleri taraması",
+    "sf.az.c3": "Son kullanıcının Azerbaycan'da olduğunun teyidi; üçüncü ülkelere yeniden ihracat amaçlı talepler kapsam dışıdır",
+    "sf.az.c4": "Azerbaycan, Avrasya Ekonomik Birliği üyesi değildir: standart ve uygunluk gereklilikleri EAC'den ayrı olarak teyit edilmelidir",
+    "sf.az.c5": "Türkiye–Azerbaycan Tercihli Ticaret Anlaşması kapsamında ürününüze tarife avantajı olup olmadığı ve menşe belgesi gereklilikleri",
+    "form.opt.az": "Azerbaycan",
+    "form.sector": "Sektörünüz (isteğe bağlı)",
+    "form.sector.ph": "Seçin",
+    "form.sector.diger": "Diğer",
+    "footer.corridors": "Koridorlar",
+    "sec.yapi": "Yapı Malzemeleri & Kimyasalları",
+    "sec.mobilya": "Mobilya & İç Mekân",
+    "sec.gida": "Gıda & Tarım Ürünleri",
+    "sec.ambalaj": "Endüstriyel Ambalaj",
+    "sec.tekstil": "Tekstil & Hazır Giyim",
+    "sec.makine": "Makine & Endüstriyel Ekipman",
+    "sec.otomotiv": "Otomotiv Yedek Parça",
+    "sec.kozmetik": "Kozmetik & Kişisel Bakım",
+    "sec.plastik": "Plastik & Kauçuk",
+    "sec.medikal": "Medikal & Sağlık Ekipmanları",
+    "sec.hijyen": "Temizlik & Hijyen Ürünleri",
+    "sec.yazilim": "B2B Yazılım & Dijital Hizmetler"
   },
 
   en: {
-    "meta.title": "KORIDOR — Türkiye–Russia market research and partner matching",
-    "meta.desc": "KORIDOR is an AI-powered market research and business partner matching platform for companies that want to trade between Türkiye and Russia.",
+    "meta.title": "KORIDOR — Türkiye–Russia and Türkiye–Azerbaijan market research and company verification",
+    "meta.desc": "KORIDOR is an AI-powered market research and company verification platform for companies looking for the right partner in Türkiye's trade with Russia and Azerbaijan.",
 
     "nav.home": "Home",
     "nav.about": "About Us",
@@ -272,7 +344,7 @@ const I18N = {
     "cta.early": "Early Access",
 
     "hero.title": '<span class="dim">International</span> Trade,<br>New <em>Corridors</em>',
-    "hero.sub": "With AI-powered market analysis and smart partner matching, we connect companies trading between Türkiye and Russia with the right partners.",
+    "hero.sub": "With AI-powered market analysis and smart partner matching, we connect companies with the right partners in Türkiye's trade with Russia and Azerbaijan.",
     "hero.cta": "About Us",
 
     "feat1.t": "Market Analysis",
@@ -284,7 +356,7 @@ const I18N = {
 
     "about.eyebrow": "About Us",
     "about.title": "Who We Are",
-    "about.p1": "KORIDOR is an AI-powered market research and business partner matching platform for companies that want to trade between Türkiye and Russia, founded by Deniz Çakalel and Dorukcan Tuncer.",
+    "about.p1": "KORIDOR is an AI-powered market research and business partner matching platform for companies looking for the right partner in Türkiye's trade with Russia and Azerbaijan, founded by Deniz Çakalel and Dorukcan Tuncer.",
     "about.p2": "Companies entering a new market share the same critical questions: Where is the demand? Who can I sell to? Who is the right partner? Can I trust the company on the other side?",
     "about.p3": "KORIDOR brings the answers together on a single platform. It analyses target markets, identifies potential buyers and distributors, verifies these companies against official records, ownership structures, sanctions and risk status, and presents every finding with its source in a decision-ready market-entry report. In Turkish, English and Russian.",
 
@@ -299,9 +371,9 @@ const I18N = {
     "vision.eyebrow": "Our Vision",
     "vision.title": "Mission & Vision",
     "mission.label": "Our Mission",
-    "mission.text": "To help companies trading between Türkiye and Russia reach the right partners quickly, transparently and in line with applicable regulations.",
+    "mission.text": "To help companies in Türkiye's trade with Russia and Azerbaijan reach the right partners quickly, transparently and in line with applicable regulations.",
     "visionc.label": "Our Vision",
-    "visionc.text": "Starting with the Türkiye–Russia trade corridor, to become the global reference point that companies trust and take their first step with when entering new markets.",
+    "visionc.text": "Starting with the Türkiye–Russia and Türkiye–Azerbaijan trade corridors, to become the global reference point that companies trust and take their first step with when entering new markets.",
 
     "goals.eyebrow": "Our Goals",
     "goals.title": "A large market that demands careful decisions",
@@ -337,7 +409,7 @@ const I18N = {
     "form.success": "Thank you! Your message has been received.",
     "form.error": "Something went wrong. Please try again.",
 
-    "footer.tag": "The trusted corridor for trade between Türkiye and Russia.",
+    "footer.tag": "Sourced market research and company verification across Türkiye's trade corridors.",
     "footer.privacy": "Privacy Notice",
     "footer.rights": "© 2026 KORIDOR. All rights reserved.",
 
@@ -345,7 +417,7 @@ const I18N = {
     "privacy.updated": "Last updated: 1 December 2026",
     "privacy.intro": "This notice explains how we process the personal data you share through the contact and early access form on the KORIDOR website. KORIDOR is currently being established; this notice will be updated once the company is incorporated.",
     "privacy.h1": "What data do we collect?",
-    "privacy.p1": "Your full name, company name, email address, the market you are interested in, your main need and, optionally, your message.",
+    "privacy.p1": "Your full name, company name, email address, the market you are interested in, your main need and, optionally, your sector and your message.",
     "privacy.h2": "Why do we use your data?",
     "privacy.p2": "Only to respond to your request, to prepare the report you request and to keep you informed about KORIDOR's early access programme. Your data is never sold or shared with third parties for marketing.",
     "privacy.h3": "Where is your data stored?",
@@ -357,7 +429,7 @@ const I18N = {
     /* Ürün önizlemesi */
     "demo.eyebrow": "Product Preview",
     "demo.title": "Pick a sector and see how KORIDOR will work",
-    "demo.intro": "Imagine you are a Turkish manufacturer looking for buyers in Russia. Pick a sector and we will show, with representative sample data, how the platform will find and verify potential buyers.",
+    "demo.intro": "Imagine you are a Turkish manufacturer looking for buyers in Russia or Azerbaijan. Pick a target market and a sector, and we will show, with representative sample data, how the platform will find and verify potential buyers.",
     "demo.bar.market": "Target market: Russia",
     "demo.bar.sector": "Sector",
     "demo.bar.none": "No sector selected",
@@ -393,8 +465,8 @@ const I18N = {
     "rep.tab2": "Buyer & distributor shortlist",
     "rep.tab3": "Company identity & ownership",
     "rep.tab4": "Sanctions & commercial risk check",
-    "rep1.d": "See with data whether there is real import demand for your product in Russia and which regions to focus on.",
-    "rep1.i1": "<strong>Mirror trade analysis:</strong> Import volume and trend of your product group in Russia, based on TÜİK and UN Comtrade records",
+    "rep1.d": "See with data whether there is real import demand for your product in the target market and which regions to focus on.",
+    "rep1.i1": "<strong>Mirror trade analysis:</strong> Import volume and trend of your product group in the target market, based on TÜİK and UN Comtrade records",
     "rep1.i2": "<strong>Regional demand view:</strong> Regions where buyer candidates are concentrated and suitable distribution channels (distributors, wholesalers, project buyers)",
     "rep1.i3": "<strong>Competition & positioning summary:</strong> Which countries and types of suppliers serve the market, and the main entry opportunities",
     "rep2.d": "Don't waste time on random directory lists; contact actively registered companies that match your product group directly.",
@@ -413,17 +485,17 @@ const I18N = {
 
     /* Kimler için, Neden KORIDOR, SSS, pilot program */
     "who.eyebrow": "Who It's For",
-    "who.title": "For companies looking for the right partner in trade between Türkiye and Russia",
+    "who.title": "For companies looking for the right partner in Türkiye's trade with Russia and Azerbaijan",
     "who.pain": "Challenge",
     "who.out": "With KORIDOR",
     "who1.t": "Manufacturers and exporters",
-    "who1.p": "They don't know who to sell to in Russia, or whether they can trust the company on the other side.",
+    "who1.p": "They don't know who to sell to in the target market, or whether they can trust the company on the other side.",
     "who1.o": "A shortlist of actively registered buyers and distributors that fit their range, with registry and sanctions checks for each candidate.",
     "who2.t": "Export and business development teams",
     "who2.p": "They need sourced evidence for management before entering a new market or continuing with an existing Russian partner.",
     "who2.o": "A market-entry and verification report with an executive summary and sourced company cards, easy to share internally.",
     "who3.t": "Foreign trade consultants",
-    "who3.p": "They research the Russian market for several clients, and going through scattered sources and Russian-language registries one by one takes time.",
+    "who3.p": "They research the Russian or Azerbaijani market for several clients, and going through scattered sources and foreign-language registries one by one takes time.",
     "who3.o": "Reports in Turkish, English and Russian, with a source link for every finding, ready to present to their clients.",
     "why.eyebrow": "Why KORIDOR?",
     "why.title": "One sourced report instead of scattered research",
@@ -440,7 +512,7 @@ const I18N = {
     "faq.eyebrow": "FAQ",
     "faq.title": "Frequently asked questions",
     "faq1.q": "Where does the information come from?",
-    "faq1.a": "Company data comes from official trade registries (EGRUL for Russia), and sanctions data from the EU, UK (OFSI), US (OFAC) and UN lists. For market and demand analysis we use mirror trade data: we read Russia's imports from the records of exporting countries (TÜİK, UN Comtrade). The report states the source and check date of every piece of information.",
+    "faq1.a": "Company data comes from official trade registries (EGRUL for Russia, the official register of legal entities for Azerbaijan), and sanctions data from the EU, UK (OFSI), US (OFAC) and UN lists. For market analysis we use mirror trade data: we read Russia's imports from the records of exporting countries (TÜİK, UN Comtrade), and for Azerbaijan we compare TÜİK data with Azerbaijan's official statistics. The report states the source and check date of every piece of information.",
     "faq2.q": "How do you handle sanctioned companies or companies with hidden ownership?",
     "faq2.a": "We flag them instead of hiding them. Companies with a possible sanctions-list match are clearly marked “manual review required”. Companies whose ownership does not appear in public records are also flagged separately as a warning sign.",
     "faq3.q": "What does KORIDOR not do?",
@@ -449,9 +521,9 @@ const I18N = {
     "faq4.a": "After you fill in the form, we review your application and contact you by email to clarify your product and goals. Our team then prepares the preliminary report, citing the source of every piece of information, and shares it with you. We will tell you the delivery time after reviewing your application.",
     "faq5.q": "How is the information I share used?",
     "faq5.a": "We use the information you share in the form only to contact you and to prepare the report you request. Details are in our <a href=\"privacy.html\">Privacy Notice</a>.",
-    "pilot.badge": "Pilot programme",
-    "pilot.title": "A free preliminary report for 10 companies",
-    "pilot.text": "As part of the early access programme, applications are assessed on sector fit and export readiness; our team prepares the first preliminary report free of charge for the first 10 selected companies. It creates no purchase obligation and we will not ask for payment details.",
+    "pilot.badge": "Early access programme",
+    "pilot.title": "Pre-assessment report for a limited number of organisations",
+    "pilot.text": "Applications are reviewed for sector fit and export readiness. For selected organisations, our team prepares the first pre-assessment report free of charge. The report creates no commercial commitment or purchase obligation, and we do not ask for payment details.",
 
     /* Yardım şeridi, yönetici özeti, kapsam sınırları, footer */
     "help.eyebrow": "Where to start",
@@ -512,15 +584,87 @@ const I18N = {
     "sum.cta": "Request the first preliminary report for your sector",
     "sum.close": "Close",
     "scope.title": "Our scope limits",
-    "scope.text": "KORIDOR does not accept requests seeking ways to trade with sanctioned companies or advice on circumventing sanctions. We only work with companies that aim to trade transparently and in line with applicable regulations.",
+    "scope.text": "KORIDOR does not accept requests seeking ways to trade with sanctioned companies, advice on circumventing sanctions, or the re-export of goods to third countries. Military and dual-use goods are also outside our scope. We only work with companies that aim to trade transparently and in line with applicable regulations.",
     "footer.pages": "Pages",
     "footer.lang": "Language",
-    "footer.disclaimer": "KORIDOR is a market research and company verification service; it does not provide legal advice, financial intermediation or logistics services. Reports support decisions and are not a substitute for legal advice."
+    "footer.disclaimer": "KORIDOR is a market research and company verification service; it does not provide legal advice, financial intermediation or logistics services. Reports support decisions and are not a substitute for legal advice.",
+    "demo.market": "Target market",
+    "demo.mk.ru": "Russia",
+    "demo.mk.az": "Azerbaijan",
+    "demo.bar.market.ru": "Target market: Russia",
+    "demo.bar.market.az": "Target market: Azerbaijan",
+    "demo.scan.1.ru": "Searching for potential buyers in Russia",
+    "demo.scan.1.az": "Searching for potential buyers in Azerbaijan",
+    "nav.sectors": "Industries",
+    "nav.corridors": "Corridors",
+    "mega.s.eyebrow": "Industries",
+    "mega.s.title": "An entry file for your industry",
+    "mega.s.text": "For each industry we summarise the typical distribution channels in the target market and the points to check before entering it.",
+    "mega.s.note": "Military and dual-use goods are outside our scope.",
+    "mega.c.eyebrow": "Corridors",
+    "mega.c.title": "Two separate target markets, one method",
+    "mega.c.text": "We treat each corridor on its own terms: its market dynamics, data sources and compliance requirements.",
+    "cor.ru.name": "Türkiye ↔ Russia",
+    "cor.az.name": "Türkiye ↔ Azerbaijan",
+    "cor.ru.short": "Mirror-data market analysis, EGRUL registry and sanctions checks",
+    "cor.az.short": "Baku-focused market analysis, registry and end-user checks",
+    "cor.open": "Open the overview",
+    "cor.eyebrow": "Corridors",
+    "cor.l1": "Market dynamics",
+    "cor.l3": "Verification and compliance",
+    "cor.ru.l2": "Mirror-data approach",
+    "cor.az.l2": "Two-sided data comparison",
+    "cor.ru.intro": "Russia is one of Türkiye's largest trading partners and a long-established market for Turkish manufacturers in many sectors. Since 2022, data access, corporate transparency and compliance requirements have changed; finding the right partner now calls for more careful research.",
+    "cor.ru.t1": "In Russia, imported goods mostly reach the market through distributors, retail chains and project-based purchasing. Demand centres vary by sector; regions beyond Moscow and Saint Petersburg should be assessed separately.",
+    "cor.ru.t2": "Since 2022, Russia has not published detailed customs statistics. We therefore read Russia's imports from the exporting countries' own records (TÜİK and UN Comtrade). The report states the source and period of every figure.",
+    "cor.ru.t3": "Since 2022, some Russian companies can hide their shareholder information from the public. We check every candidate against its EGRUL record, ownership structure and the EU, UK, US and UN sanctions lists, and we flag missing information openly.",
+    "cor.az.intro": "Azerbaijan is one of Türkiye's closest regional trading partners. Linguistic and cultural proximity, strong bilateral ties and a Preferential Trade Agreement make Azerbaijan an important target market in its own right for Turkish companies.",
+    "cor.az.t1": "Business activity is concentrated in the major cities, above all Baku and Sumgayit. Depending on the sector, construction and infrastructure projects, retail and food distribution are prominent channels; purchasing mostly runs through importer-distributors and project contractors.",
+    "cor.az.t2": "We read Türkiye–Azerbaijan trade from both sides: we compare TÜİK export records with Azerbaijan's official foreign-trade statistics and UN Comtrade data, and show any differences between the sources openly in the report.",
+    "cor.az.t3": "We check candidates against Azerbaijan's official register of legal entities, ownership information and international sanctions lists. We only work on trade relationships whose end user is in Azerbaijan and do not accept requests aimed at re-exporting goods to third countries.",
+    "cor.ru.cta": "Request your first pre-report for Russia",
+    "cor.az.cta": "Request your first pre-report for Azerbaijan",
+    "cor.other": "Other corridor",
+    "sf.eyebrow": "KORIDOR Industry Entry File",
+    "sf.intro": "A first checklist for companies looking for buyers, distributors or partners in {s}. Choose a target market.",
+    "sf.l1": "Typical distribution channels",
+    "sf.l2": "Points to check before market entry",
+    "sf.l3": "Scope note",
+    "sf.cta": "Request your first pre-report for {s}",
+    "sf.note": "This file is for general information and is not legal advice. Exact requirements depend on the product's HS code and should be confirmed with official sources and your legal adviser.",
+    "sf.toaz": "View the Azerbaijan file",
+    "sf.others": "Other industries",
+    "sf.scope.default": "Military and dual-use goods, and transactions with sanctioned companies, are outside our scope.",
+    "sf.ru.c1": "Trade registry (EGRUL) record, operating status and publicly available ownership information",
+    "sf.ru.c2": "Screening against EU, UK, US and UN sanctions lists and checking the 50% ownership rule",
+    "sf.ru.c3": "Mirror trade data for demand analysis (TÜİK, UN Comtrade)",
+    "sf.az.c1": "Official register of legal entities record, operating status and ownership information",
+    "sf.az.c2": "Screening against EU, UK, US and UN sanctions lists",
+    "sf.az.c3": "Confirming that the end user is in Azerbaijan; requests aimed at re-export to third countries are out of scope",
+    "sf.az.c4": "Azerbaijan is not a member of the Eurasian Economic Union: standards and conformity requirements must be confirmed separately from EAC",
+    "sf.az.c5": "Whether your product benefits from tariff preferences under the Türkiye–Azerbaijan Preferential Trade Agreement, and certificate of origin requirements",
+    "form.opt.az": "Azerbaijan",
+    "form.sector": "Your industry (optional)",
+    "form.sector.ph": "Select",
+    "form.sector.diger": "Other",
+    "footer.corridors": "Corridors",
+    "sec.yapi": "Building Materials & Chemicals",
+    "sec.mobilya": "Furniture & Interiors",
+    "sec.gida": "Food & Agricultural Products",
+    "sec.ambalaj": "Industrial Packaging",
+    "sec.tekstil": "Textiles & Apparel",
+    "sec.makine": "Machinery & Industrial Equipment",
+    "sec.otomotiv": "Automotive Spare Parts",
+    "sec.kozmetik": "Cosmetics & Personal Care",
+    "sec.plastik": "Plastics & Rubber",
+    "sec.medikal": "Medical & Healthcare Equipment",
+    "sec.hijyen": "Cleaning & Hygiene Products",
+    "sec.yazilim": "B2B Software & Digital Services"
   },
 
   ru: {
-    "meta.title": "KORIDOR — исследование рынков и подбор партнёров: Турция–Россия",
-    "meta.desc": "KORIDOR — платформа на основе искусственного интеллекта для исследования рынков и подбора деловых партнёров для компаний, торгующих между Турцией и Россией.",
+    "meta.title": "KORIDOR — исследование рынков и проверка компаний: Турция–Россия и Турция–Азербайджан",
+    "meta.desc": "KORIDOR — платформа на основе ИИ для исследования рынков и проверки компаний, которые ищут надёжного партнёра в торговле Турции с Россией и Азербайджаном.",
 
     "nav.home": "Главная",
     "nav.about": "О нас",
@@ -530,7 +674,7 @@ const I18N = {
     "cta.early": "Ранний доступ",
 
     "hero.title": '<span class="dim">Новые</span> <em>коридоры</em><br>в международной торговле',
-    "hero.sub": "С помощью анализа рынка на основе ИИ и интеллектуального подбора партнёров мы помогаем компаниям, торгующим между Турцией и Россией, находить правильных партнёров.",
+    "hero.sub": "С помощью анализа рынка на основе ИИ и интеллектуального подбора партнёров мы помогаем компаниям находить правильных партнёров в торговле Турции с Россией и Азербайджаном.",
     "hero.cta": "О нас",
 
     "feat1.t": "Анализ рынка",
@@ -542,7 +686,7 @@ const I18N = {
 
     "about.eyebrow": "О нас",
     "about.title": "Кто мы",
-    "about.p1": "KORIDOR — платформа на основе искусственного интеллекта для исследования рынков и подбора деловых партнёров для компаний, которые хотят вести торговлю между Турцией и Россией. Основатели — Дениз Чакалел и Доруджан Тунджер.",
+    "about.p1": "KORIDOR — платформа на основе искусственного интеллекта для исследования рынков и подбора деловых партнёров для компаний, которые ищут надёжного партнёра в торговле Турции с Россией и Азербайджаном. Основатели — Дениз Чакалел и Доруджан Тунджер.",
     "about.p2": "У компаний, выходящих на новый рынок, одни и те же ключевые вопросы: где спрос, кому продавать, кто правильный партнёр и можно ли доверять компании на другой стороне?",
     "about.p3": "KORIDOR объединяет ответы на эти вопросы на одной платформе. Он анализирует целевые рынки, находит потенциальных покупателей и дистрибьюторов, проверяет эти компании по официальным реестрам, структуре собственности, санкционному статусу и рискам и представляет все выводы со ссылками на источники в готовом для принятия решений отчёте о выходе на рынок. На турецком, английском и русском языках.",
 
@@ -557,9 +701,9 @@ const I18N = {
     "vision.eyebrow": "Наше видение",
     "vision.title": "Миссия и видение",
     "mission.label": "Наша миссия",
-    "mission.text": "Помогать компаниям в торговле между Турцией и Россией находить правильных деловых партнёров быстро, прозрачно и в соответствии с действующим законодательством.",
+    "mission.text": "Помогать компаниям в торговле Турции с Россией и Азербайджаном находить правильных деловых партнёров быстро, прозрачно и в соответствии с действующим законодательством.",
     "visionc.label": "Наше видение",
-    "visionc.text": "Начав с торгового коридора между Турцией и Россией, стать глобальным ориентиром, которому доверяют компании и с которого они начинают выход на новые рынки.",
+    "visionc.text": "Начав с торговых коридоров Турция–Россия и Турция–Азербайджан, стать глобальным ориентиром, которому доверяют компании и с которого они начинают выход на новые рынки.",
 
     "goals.eyebrow": "Наши цели",
     "goals.title": "Большой рынок, требующий взвешенных решений",
@@ -595,7 +739,7 @@ const I18N = {
     "form.success": "Спасибо! Ваше сообщение получено.",
     "form.error": "Произошла ошибка. Пожалуйста, попробуйте ещё раз.",
 
-    "footer.tag": "Надёжный коридор для торговли между Турцией и Россией.",
+    "footer.tag": "Исследование рынков с указанием источников и проверка компаний в торговых коридорах Турции.",
     "footer.privacy": "Политика конфиденциальности",
     "footer.rights": "© 2026 KORIDOR. Все права защищены.",
 
@@ -603,7 +747,7 @@ const I18N = {
     "privacy.updated": "Последнее обновление: 1 декабря 2026 г.",
     "privacy.intro": "В настоящем уведомлении описано, как мы обрабатываем персональные данные, которые вы передаёте через форму обратной связи и раннего доступа на сайте KORIDOR. KORIDOR находится в процессе создания; уведомление будет обновлено после регистрации компании.",
     "privacy.h1": "Какие данные мы собираем?",
-    "privacy.p1": "Имя и фамилию, название компании, адрес электронной почты, интересующий вас рынок, вашу главную задачу и, по желанию, ваше сообщение.",
+    "privacy.p1": "Имя и фамилию, название компании, адрес электронной почты, интересующий вас рынок, вашу главную задачу, а также, по желанию, вашу отрасль и сообщение.",
     "privacy.h2": "Зачем мы используем ваши данные?",
     "privacy.p2": "Только для ответа на ваш запрос, подготовки запрошенного отчёта и информирования о программе раннего доступа KORIDOR. Ваши данные не продаются и не передаются третьим лицам в маркетинговых целях.",
     "privacy.h3": "Где хранятся ваши данные?",
@@ -615,7 +759,7 @@ const I18N = {
     /* Ürün önizlemesi */
     "demo.eyebrow": "Предпросмотр продукта",
     "demo.title": "Выберите отрасль и посмотрите, как будет работать KORIDOR",
-    "demo.intro": "Представьте, что вы турецкий производитель и ищете покупателей в России. Выберите отрасль, и мы на условных данных покажем, как платформа будет находить и проверять потенциальных покупателей.",
+    "demo.intro": "Представьте, что вы турецкий производитель и ищете покупателей в России или Азербайджане. Выберите целевой рынок и отрасль, и мы на условных данных покажем, как платформа будет находить и проверять потенциальных покупателей.",
     "demo.bar.market": "Целевой рынок: Россия",
     "demo.bar.sector": "Отрасль",
     "demo.bar.none": "Отрасль не выбрана",
@@ -651,8 +795,8 @@ const I18N = {
     "rep.tab2": "Шорт-лист покупателей и дистрибьюторов",
     "rep.tab3": "Профиль компании и собственники",
     "rep.tab4": "Санкционные и коммерческие риски",
-    "rep1.d": "Узнайте на основе данных, есть ли в России реальный импортный спрос на ваш товар и на каких регионах стоит сосредоточиться.",
-    "rep1.i1": "<strong>Зеркальный анализ внешней торговли:</strong> объём и динамика импорта вашей товарной группы в Россию по данным TÜİK и UN Comtrade",
+    "rep1.d": "Узнайте на основе данных, есть ли на целевом рынке реальный импортный спрос на ваш товар и на каких регионах стоит сосредоточиться.",
+    "rep1.i1": "<strong>Зеркальный анализ внешней торговли:</strong> объём и динамика импорта вашей товарной группы на целевой рынок по данным TÜİK и UN Comtrade",
     "rep1.i2": "<strong>Региональный обзор спроса:</strong> регионы, где сосредоточены кандидаты в покупатели, и подходящие каналы сбыта (дистрибьюторы, оптовики, покупатели под проекты)",
     "rep1.i3": "<strong>Обзор конкуренции и позиционирования:</strong> из каких стран и какие поставщики работают на рынке, основные возможности для выхода",
     "rep2.d": "Не тратьте время на случайные справочники: связывайтесь напрямую с действующими компаниями, которые соответствуют вашей товарной группе.",
@@ -671,17 +815,17 @@ const I18N = {
 
     /* Kimler için, Neden KORIDOR, SSS, pilot program */
     "who.eyebrow": "Для кого",
-    "who.title": "Для компаний, которые ищут надёжного партнёра в торговле между Турцией и Россией",
+    "who.title": "Для компаний, которые ищут надёжного партнёра в торговле Турции с Россией и Азербайджаном",
     "who.pain": "Задача",
     "who.out": "С KORIDOR",
     "who1.t": "Производители и экспортёры",
-    "who1.p": "Не знают, кому продавать в России, или не уверены, можно ли доверять контрагенту.",
+    "who1.p": "Не знают, кому продавать на целевом рынке, или не уверены, можно ли доверять контрагенту.",
     "who1.o": "Шорт-лист действующих покупателей и дистрибьюторов под их ассортимент с проверкой по реестру и санкционным спискам для каждого кандидата.",
     "who2.t": "Экспортные отделы и отделы развития бизнеса",
     "who2.p": "Чтобы выйти на новый рынок или продолжить работу с российским партнёром, им нужно представить руководству подтверждённые данные.",
     "who2.o": "Отчёт о выходе на рынок и проверке контрагентов с резюме для руководства и карточками компаний со ссылками на источники — удобно передать внутри команды.",
     "who3.t": "Консультанты по внешней торговле",
-    "who3.p": "Изучают российский рынок для нескольких клиентов, а проверка разрозненных источников и русскоязычных реестров по отдельности отнимает время.",
+    "who3.p": "Изучают рынок России или Азербайджана для нескольких клиентов, а проверка разрозненных источников и иноязычных реестров по отдельности отнимает время.",
     "who3.o": "Отчёты на турецком, английском и русском языках, где у каждого вывода есть ссылка на источник, — готовы для представления клиентам.",
     "why.eyebrow": "Почему KORIDOR?",
     "why.title": "Один отчёт с источниками вместо разрозненного поиска",
@@ -698,7 +842,7 @@ const I18N = {
     "faq.eyebrow": "Вопросы и ответы",
     "faq.title": "Частые вопросы",
     "faq1.q": "Откуда берётся информация?",
-    "faq1.a": "Данные о компаниях — из официальных торговых реестров (для России — ЕГРЮЛ), санкционные данные — из списков ЕС, Великобритании (OFSI), США (OFAC) и ООН. Для анализа рынка и спроса мы используем зеркальную торговую статистику: импорт России оцениваем по данным стран-экспортёров (TÜİK, UN Comtrade). В отчёте для каждой информации указаны источник и дата проверки.",
+    "faq1.a": "Данные о компаниях — из официальных реестров (для России — ЕГРЮЛ, для Азербайджана — официальный реестр юридических лиц), санкционные данные — из списков ЕС, Великобритании (OFSI), США (OFAC) и ООН. Для анализа рынка мы используем зеркальную статистику: импорт России оцениваем по данным стран-экспортёров (TÜİK, UN Comtrade), а для Азербайджана сопоставляем данные TÜİK с официальной статистикой Азербайджана. В отчёте для каждой информации указаны источник и дата проверки.",
     "faq2.q": "Как вы работаете с компаниями из санкционных списков или со скрытыми собственниками?",
     "faq2.a": "Мы отмечаем их, а не скрываем. Компании с возможным совпадением в санкционных списках чётко помечаются как «требуется ручная проверка». Компании, сведения о собственниках которых отсутствуют в открытых реестрах, также отмечаются отдельно как тревожный сигнал.",
     "faq3.q": "Чего KORIDOR не делает?",
@@ -707,9 +851,9 @@ const I18N = {
     "faq4.a": "После заполнения формы мы рассматриваем вашу заявку и связываемся с вами по электронной почте, чтобы уточнить товар и задачи. Затем наша команда готовит предварительный отчёт с указанием источника каждой информации и передаёт его вам. Срок подготовки мы сообщим после рассмотрения заявки.",
     "faq5.q": "Как используются данные, которые я оставляю?",
     "faq5.a": "Данные из формы мы используем только для связи с вами и подготовки запрошенного отчёта. Подробнее — в <a href=\"privacy.html\">Уведомлении о конфиденциальности</a>.",
-    "pilot.badge": "Пилотная программа",
-    "pilot.title": "Бесплатный предварительный отчёт для 10 компаний",
-    "pilot.text": "В рамках программы раннего доступа заявки оцениваются по соответствию отрасли и готовности к экспорту; для первых 10 отобранных компаний наша команда бесплатно подготовит первый предварительный отчёт. Это не создаёт обязательств по покупке, и мы не запрашиваем платёжные данные.",
+    "pilot.badge": "Программа раннего доступа",
+    "pilot.title": "Предварительный аналитический отчёт для ограниченного числа компаний",
+    "pilot.text": "Заявки оцениваются по соответствию отрасли и готовности к экспорту. Для отобранных компаний наша команда бесплатно подготовит первый предварительный аналитический отчёт. Отчёт не создаёт коммерческих обязательств или обязательств по покупке, и мы не запрашиваем платёжные данные.",
 
     /* Yardım şeridi, yönetici özeti, kapsam sınırları, footer */
     "help.eyebrow": "С чего начать",
@@ -770,10 +914,82 @@ const I18N = {
     "sum.cta": "Запросить первый предварительный отчёт для вашей отрасли",
     "sum.close": "Закрыть",
     "scope.title": "Границы нашей работы",
-    "scope.text": "KORIDOR не принимает запросы, связанные с поиском способов торговли с компаниями из санкционных списков или с консультациями по обходу санкций. Мы работаем только с компаниями, которые стремятся вести торговлю прозрачно и в соответствии с действующим законодательством.",
+    "scope.text": "KORIDOR не принимает запросы, связанные с поиском способов торговли с компаниями из санкционных списков, с консультациями по обходу санкций или с реэкспортом товаров в третьи страны. Товары военного и двойного назначения также не входят в нашу работу. Мы работаем только с компаниями, которые стремятся вести торговлю прозрачно и в соответствии с действующим законодательством.",
     "footer.pages": "Страницы",
     "footer.lang": "Язык",
-    "footer.disclaimer": "KORIDOR — сервис исследования рынка и проверки компаний; мы не оказываем юридических консультаций, не выступаем финансовым посредником и не предоставляем логистических услуг. Отчёты служат для поддержки решений и не заменяют юридическое заключение."
+    "footer.disclaimer": "KORIDOR — сервис исследования рынка и проверки компаний; мы не оказываем юридических консультаций, не выступаем финансовым посредником и не предоставляем логистических услуг. Отчёты служат для поддержки решений и не заменяют юридическое заключение.",
+    "demo.market": "Целевой рынок",
+    "demo.mk.ru": "Россия",
+    "demo.mk.az": "Азербайджан",
+    "demo.bar.market.ru": "Целевой рынок: Россия",
+    "demo.bar.market.az": "Целевой рынок: Азербайджан",
+    "demo.scan.1.ru": "Поиск потенциальных покупателей в России",
+    "demo.scan.1.az": "Поиск потенциальных покупателей в Азербайджане",
+    "nav.sectors": "Отрасли",
+    "nav.corridors": "Коридоры",
+    "mega.s.eyebrow": "Отрасли",
+    "mega.s.title": "Досье выхода на рынок для вашей отрасли",
+    "mega.s.text": "Для каждой отрасли мы кратко описали типичные каналы сбыта на целевом рынке и вопросы, которые нужно проверить перед выходом на него.",
+    "mega.s.note": "Товары военного и двойного назначения не входят в нашу работу.",
+    "mega.c.eyebrow": "Коридоры",
+    "mega.c.title": "Два отдельных целевых рынка, один метод",
+    "mega.c.text": "Каждый коридор мы рассматриваем отдельно: с его рыночной динамикой, источниками данных и требованиями комплаенса.",
+    "cor.ru.name": "Турция ↔ Россия",
+    "cor.az.name": "Турция ↔ Азербайджан",
+    "cor.ru.short": "Анализ рынка по зеркальным данным, проверка по ЕГРЮЛ и санкционным спискам",
+    "cor.az.short": "Анализ рынка с фокусом на Баку, проверка по реестру и конечному пользователю",
+    "cor.open": "Открыть обзор",
+    "cor.eyebrow": "Коридоры",
+    "cor.l1": "Рыночная динамика",
+    "cor.l3": "Проверка и комплаенс",
+    "cor.ru.l2": "Зеркальные данные",
+    "cor.az.l2": "Сопоставление данных двух сторон",
+    "cor.ru.intro": "Россия — один из крупнейших торговых партнёров Турции и давно освоенный рынок для турецких производителей во многих отраслях. С 2022 года изменились доступ к данным, прозрачность компаний и требования комплаенса, поэтому поиск правильного партнёра теперь требует более тщательного исследования.",
+    "cor.ru.t1": "В России импортные товары попадают на рынок в основном через дистрибьюторов, розничные сети и проектные закупки. Центры спроса различаются по отраслям; регионы за пределами Москвы и Санкт-Петербурга стоит оценивать отдельно.",
+    "cor.ru.t2": "С 2022 года Россия не публикует детальную таможенную статистику. Поэтому импорт России мы оцениваем по собственным данным стран-экспортёров (TÜİK и UN Comtrade). В отчёте для каждой цифры указаны источник и период.",
+    "cor.ru.t3": "С 2022 года часть российских компаний может скрывать сведения об участниках. Мы проверяем каждого кандидата по записи в ЕГРЮЛ, структуре собственности и санкционным спискам ЕС, Великобритании, США и ООН, а отсутствие сведений открыто отмечаем.",
+    "cor.az.intro": "Азербайджан — один из ближайших региональных торговых партнёров Турции. Языковая и культурная близость, прочные двусторонние связи и Соглашение о преференциальной торговле делают Азербайджан самостоятельным и важным целевым рынком для турецких компаний.",
+    "cor.az.t1": "Деловая активность сосредоточена в крупных городах, прежде всего в Баку и Сумгайыте. В зависимости от отрасли основными каналами являются строительные и инфраструктурные проекты, розничная торговля и дистрибуция продуктов питания; закупки в основном идут через импортёров-дистрибьюторов и проектных подрядчиков.",
+    "cor.az.t2": "Торговлю Турции и Азербайджана мы рассматриваем с двух сторон: сопоставляем экспортные данные TÜİK с официальной внешнеторговой статистикой Азербайджана и данными UN Comtrade, а расхождения между источниками открыто показываем в отчёте.",
+    "cor.az.t3": "Мы проверяем кандидатов по официальному реестру юридических лиц Азербайджана, сведениям о собственниках и международным санкционным спискам. Мы работаем только с торговыми отношениями, конечный пользователь которых находится в Азербайджане, и не принимаем запросы, направленные на реэкспорт товаров в третьи страны.",
+    "cor.ru.cta": "Запросить первый предварительный отчёт по России",
+    "cor.az.cta": "Запросить первый предварительный отчёт по Азербайджану",
+    "cor.other": "Другой коридор",
+    "sf.eyebrow": "Отраслевое досье KORIDOR",
+    "sf.intro": "Первый чек-лист для компаний, которые ищут покупателей, дистрибьюторов или партнёров в отрасли «{s}». Выберите целевой рынок.",
+    "sf.l1": "Типичные каналы сбыта",
+    "sf.l2": "Что проверить перед выходом на рынок",
+    "sf.l3": "Границы работы",
+    "sf.cta": "Запросить первый предварительный отчёт по отрасли «{s}»",
+    "sf.note": "Это досье носит общий информационный характер и не является юридической консультацией. Точные требования зависят от кода товара по ТН ВЭД и должны подтверждаться по официальным источникам и у вашего юриста.",
+    "sf.toaz": "Открыть досье по Азербайджану",
+    "sf.others": "Другие отрасли",
+    "sf.scope.default": "Товары военного и двойного назначения, а также сделки с компаниями из санкционных списков не входят в нашу работу.",
+    "sf.ru.c1": "Запись в ЕГРЮЛ, статус деятельности и общедоступные сведения о собственниках",
+    "sf.ru.c2": "Проверка по санкционным спискам ЕС, Великобритании, США и ООН и по правилу 50% владения",
+    "sf.ru.c3": "Зеркальные внешнеторговые данные для анализа спроса (TÜİK, UN Comtrade)",
+    "sf.az.c1": "Запись в официальном реестре юридических лиц, статус деятельности и сведения о собственниках",
+    "sf.az.c2": "Проверка по санкционным спискам ЕС, Великобритании, США и ООН",
+    "sf.az.c3": "Подтверждение того, что конечный пользователь находится в Азербайджане; запросы, направленные на реэкспорт в третьи страны, не принимаются",
+    "sf.az.c4": "Азербайджан не входит в Евразийский экономический союз: требования к стандартам и соответствию нужно подтверждать отдельно от ЕАС",
+    "sf.az.c5": "Есть ли для вашего товара тарифные преференции по Соглашению о преференциальной торговле между Турцией и Азербайджаном, и требования к сертификату происхождения",
+    "form.opt.az": "Азербайджан",
+    "form.sector": "Ваша отрасль (необязательно)",
+    "form.sector.ph": "Выберите",
+    "form.sector.diger": "Другое",
+    "footer.corridors": "Коридоры",
+    "sec.yapi": "Стройматериалы и строительная химия",
+    "sec.mobilya": "Мебель и интерьер",
+    "sec.gida": "Продукты питания и агропродукция",
+    "sec.ambalaj": "Промышленная упаковка",
+    "sec.tekstil": "Текстиль и одежда",
+    "sec.makine": "Машины и промышленное оборудование",
+    "sec.otomotiv": "Автозапчасти",
+    "sec.kozmetik": "Косметика и средства ухода",
+    "sec.plastik": "Пластмассы и резина",
+    "sec.medikal": "Медицинское оборудование",
+    "sec.hijyen": "Бытовая химия и гигиена",
+    "sec.yazilim": "B2B-программы и цифровые услуги"
   }
 };
 
@@ -1258,6 +1474,987 @@ const DEMO_DATA = {
             "flag": false
           },
           "date": "27.11.2026"
+        }
+      ]
+    }
+  }
+};
+
+/* Sektör giriş dosyaları (genel bilgilendirme; hukuki görüş değildir) */
+const SECTOR_LIST = ["yapi", "mobilya", "gida", "ambalaj", "tekstil", "makine", "otomotiv", "kozmetik", "plastik", "medikal", "hijyen", "yazilim"];
+const SECTORS = {
+  "tr": {
+    "yapi": {
+      "ch": [
+        "Yapı market zincirleri ve bölgesel yapı malzemesi distribütörleri",
+        "Müteahhitler ve proje bazlı tedarik (konut, ticari yapı, altyapı)",
+        "Uygulama firmaları ve teknik bayi ağları"
+      ],
+      "chk": [
+        "Teknik föy ve güvenlik bilgi formlarının (SDS) hedef pazar diline uygunluğu",
+        "Kimyasal içerikli ürünlerde tehlikeli madde taşıma ve etiketleme gereklilikleri"
+      ],
+      "ru": "Ürün koduna göre EAC/GOST R uygunluk belgesi ve yangın güvenliği belgelendirmesi gerekip gerekmediği",
+      "az": "Büyük ölçekli projelerde ihale koşulları ve yerel temsil gerekliliklerinin kontrolü",
+      "ex": "Askerî veya çift kullanımlı amaçlara yönelik kontrollü kimyasallar ve öncül maddeler kapsam dışıdır."
+    },
+    "mobilya": {
+      "ch": [
+        "Mobilya ve ev dekorasyonu perakende zincirleri",
+        "Otel, ofis ve konut projelerine tedarik yapan iç mimarlık ve proje firmaları",
+        "Bölgesel bayi ve showroom ağları"
+      ],
+      "chk": [
+        "Malzeme beyanları (ahşap, kumaş, sünger) ve yanmazlık test raporları",
+        "Montaj, garanti ve satış sonrası hizmet beklentilerinin netleştirilmesi"
+      ],
+      "ru": "EAC mobilya güvenliği teknik düzenlemesi kapsamında uygunluk belgesi",
+      "az": "Proje bazlı satışlarda teslim ve montaj sorumluluklarının sözleşmede netleştirilmesi"
+    },
+    "gida": {
+      "ch": [
+        "Ulusal ve bölgesel süpermarket zincirleri",
+        "Gıda ithalatçıları ve toptan dağıtım şirketleri",
+        "HoReCa (otel, restoran, catering) tedarikçileri"
+      ],
+      "chk": [
+        "Raf ömrü, soğuk zincir ve hedef pazar diline uygun etiketleme gereklilikleri",
+        "Helal, organik vb. sertifika taleplerinin alıcı bazında doğrulanması"
+      ],
+      "ru": "Rosselkhoznadzor veteriner ve bitki sağlığı gereklilikleri, üretici tesis onayı ve EAC gıda güvenliği belgeleri",
+      "az": "Azerbaycan Gıda Güvenliği Ajansı (AQTA) kayıt ve belgelendirme gereklilikleri"
+    },
+    "ambalaj": {
+      "ch": [
+        "Gıda, kimya ve tüketim ürünü üreticilerine doğrudan satış",
+        "Ambalaj distribütörleri ve toptancıları",
+        "Fason dolum ve paketleme firmaları"
+      ],
+      "chk": [
+        "Gıdayla temas eden ambalajda malzeme uygunluğu ve migrasyon test raporları",
+        "Özel ölçü, baskı ve minimum sipariş beklentilerinin netleştirilmesi"
+      ],
+      "ru": "EAC ambalaj güvenliği teknik düzenlemesi kapsamında uygunluk beyanı",
+      "az": "Gıda ambalajında AQTA gereklilikleri ve alıcının sertifika talepleri"
+    },
+    "tekstil": {
+      "ch": [
+        "Giyim perakende zincirleri ve markalar",
+        "Toptancılar ve çok markalı mağaza ağları",
+        "Kurumsal iş kıyafeti tedarik ihaleleri"
+      ],
+      "chk": [
+        "Lif içeriği, bakım etiketi ve hedef pazar diline uygun etiketleme",
+        "Marka ve tasarım haklarının (lisans, fikri mülkiyet) netleştirilmesi"
+      ],
+      "ru": "Hafif sanayi ürünlerinde EAC uygunluğu ve “Çestnıy Znak” zorunlu ürün etiketleme sistemi",
+      "az": "Gümrük sınıflandırması (GTİP) ve menşe belgesi gereklilikleri",
+      "ex": "Askerî veya kolluk birimlerine yönelik koruyucu teçhizat ve üniformalar kapsam dışıdır."
+    },
+    "makine": {
+      "ch": [
+        "Sektörel ekipman distribütörleri ve yetkili bayiler",
+        "Fabrika yatırımlarına proje bazlı doğrudan satış",
+        "Servis, yedek parça ve bakım ortakları"
+      ],
+      "chk": [
+        "Son kullanıcının ve kullanım amacının yazılı olarak teyidi",
+        "Ürünün ihracat kontrol ve çift kullanım listelerine göre sınıflandırılması"
+      ],
+      "ru": "EAC makine ve ekipman güvenliği teknik düzenlemesi kapsamında uygunluk",
+      "az": "Kurulum, servis ve yedek parça desteğinin yerel ortakla nasıl sağlanacağı",
+      "ex": "Ortak Yüksek Öncelikli Liste (CHPL) kapsamındaki ürünler (ör. CNC ve takım tezgâhları) ile çift kullanımlı ekipmanlar kapsam dışıdır."
+    },
+    "otomotiv": {
+      "ch": [
+        "Yedek parça distribütörleri ve toptancıları",
+        "Bağımsız servis ve tamirhane zincirleri",
+        "Filo işletmeleri ve ticari araç servisleri"
+      ],
+      "chk": [
+        "Orijinal ve eşdeğer parça tanımları ile marka kullanım haklarının netleştirilmesi",
+        "Ürünün ihracat kontrol listelerine göre sınıflandırılması"
+      ],
+      "ru": "EAC tekerlekli araç güvenliği teknik düzenlemesi kapsamında parça uygunluğu",
+      "az": "Distribütörlük sözleşmelerinde bölge ve münhasırlık koşulları",
+      "ex": "Ortak Yüksek Öncelikli Liste (CHPL) kapsamındaki parçalar (ör. rulmanlar) ve askerî araçlara yönelik ürünler kapsam dışıdır."
+    },
+    "kozmetik": {
+      "ch": [
+        "Kozmetik ve kişisel bakım perakende zincirleri",
+        "Eczane ve dermokozmetik distribütörleri",
+        "Pazaryerleri ve e-ticaret satıcıları"
+      ],
+      "chk": [
+        "İçerik listesi (INCI) ve hedef pazar diline uygun etiketleme",
+        "Ürün bilgi dosyası ve güvenlik değerlendirmesi belgeleri"
+      ],
+      "ru": "EAC parfümeri ve kozmetik teknik düzenlemesi kapsamında beyan veya devlet tescili; bazı ürünlerde “Çestnıy Znak” etiketlemesi",
+      "az": "Kozmetik ürünlerde ulusal kayıt ve uygunluk gereklilikleri"
+    },
+    "plastik": {
+      "ch": [
+        "İnşaat, tarım ve otomotiv tedarik zincirindeki endüstriyel alıcılar",
+        "Plastik ve kauçuk ürün distribütörleri",
+        "Proje bazlı tedarik (boru, profil, membran vb.)"
+      ],
+      "chk": [
+        "Hammadde ve katkı maddesi beyanları ile teknik şartname uyumu",
+        "Gıdayla temas eden ürünlerde migrasyon test raporları"
+      ],
+      "ru": "Ürün grubuna göre EAC uygunluğu; lastiklerde “Çestnıy Znak” etiketlemesi",
+      "az": "Teknik şartname ve standart uyumunun alıcıyla ürün bazında teyidi"
+    },
+    "medikal": {
+      "ch": [
+        "Medikal ürün distribütörleri",
+        "Özel hastane ve klinik zincirleri",
+        "Kamu ihaleleri (yerel ortak ve ruhsat gereklilikleriyle)"
+      ],
+      "chk": [
+        "Ürün sınıfına göre kayıt süresi ve maliyetinin planlanması",
+        "Yetkili temsilci ve satış sonrası teknik servis yükümlülükleri"
+      ],
+      "ru": "Roszdravnadzor tıbbi cihaz kaydı gerekliliği",
+      "az": "Sağlık otoritesi nezdinde ürün kaydı ve ithalat izni gereklilikleri"
+    },
+    "hijyen": {
+      "ch": [
+        "Süpermarket ve indirim marketi zincirleri",
+        "Kurumsal temizlik ve tesis yönetimi tedarikçileri",
+        "Özel etiket (private label) üretim talepleri"
+      ],
+      "chk": [
+        "Güvenlik bilgi formu (SDS), tehlike etiketleri ve hedef pazar diline uygun ambalaj bilgisi",
+        "Dezenfektan ve biyosidal ürünlerde ayrı kayıt gereklilikleri"
+      ],
+      "ru": "Ürün grubuna göre EAC uygunluğu ve devlet hijyen tescili (SGR) gerekliliği",
+      "az": "Biyosidal ve kimyasal içerikli ürünlerde ulusal kayıt gereklilikleri"
+    },
+    "yazilim": {
+      "ch": [
+        "Yerel sistem entegratörleri ve çözüm ortakları",
+        "Kurumsal müşterilere doğrudan satış",
+        "Abonelik (SaaS) ve bayi modelleri"
+      ],
+      "chk": [
+        "Verilerin nerede tutulacağı ve yerel veri koruma gereklilikleri",
+        "Şifreleme içeren yazılımlarda ihracat kontrol sınıflandırması"
+      ],
+      "az": "Kamu kurumlarına satışta ihale ve veri yerelleştirme koşulları",
+      "only": "az",
+      "na": "Bu sektör Türkiye ↔ Rusya koridorunda sunulmaz: Rusya'daki kuruluşlara yazılım ve BT hizmeti sağlanması AB ve ABD kısıtlamalarına tabidir. KORIDOR bu sektörde yalnızca Türkiye ↔ Azerbaycan koridorunda çalışır."
+    }
+  },
+  "en": {
+    "yapi": {
+      "ch": [
+        "DIY and home-improvement chains and regional building-materials distributors",
+        "Contractors and project-based procurement (residential, commercial, infrastructure)",
+        "Applicators and technical dealer networks"
+      ],
+      "chk": [
+        "Technical data sheets and safety data sheets (SDS) in the target-market language",
+        "Dangerous-goods transport and labelling requirements for chemical products"
+      ],
+      "ru": "Whether an EAC/GOST R conformity document and fire-safety certification are required for the product code",
+      "az": "Tender conditions and local representation requirements for large projects",
+      "ex": "Controlled chemicals and precursors intended for military or dual-use purposes are out of scope."
+    },
+    "mobilya": {
+      "ch": [
+        "Furniture and home-décor retail chains",
+        "Interior design and project firms supplying hotel, office and residential projects",
+        "Regional dealer and showroom networks"
+      ],
+      "chk": [
+        "Material declarations (wood, fabric, foam) and flammability test reports",
+        "Clarifying installation, warranty and after-sales expectations"
+      ],
+      "ru": "Conformity under the EAC technical regulation on furniture safety",
+      "az": "Clarifying delivery and installation responsibilities in project contracts"
+    },
+    "gida": {
+      "ch": [
+        "National and regional supermarket chains",
+        "Food importers and wholesale distributors",
+        "HoReCa (hotel, restaurant, catering) suppliers"
+      ],
+      "chk": [
+        "Shelf life, cold chain and labelling in the target-market language",
+        "Verifying halal, organic and other certification requests buyer by buyer"
+      ],
+      "ru": "Rosselkhoznadzor veterinary and phytosanitary requirements, producer facility approval and EAC food-safety documents",
+      "az": "Registration and certification requirements of the Azerbaijan Food Safety Agency (AQTA)"
+    },
+    "ambalaj": {
+      "ch": [
+        "Direct sales to food, chemical and consumer-goods manufacturers",
+        "Packaging distributors and wholesalers",
+        "Contract filling and packing companies"
+      ],
+      "chk": [
+        "Material compliance and migration test reports for food-contact packaging",
+        "Clarifying custom sizes, printing and minimum order expectations"
+      ],
+      "ru": "Declaration of conformity under the EAC technical regulation on packaging safety",
+      "az": "AQTA requirements for food packaging and buyers' certification requests"
+    },
+    "tekstil": {
+      "ch": [
+        "Apparel retail chains and brands",
+        "Wholesalers and multi-brand store networks",
+        "Corporate workwear procurement tenders"
+      ],
+      "chk": [
+        "Fibre content, care labels and labelling in the target-market language",
+        "Clarifying brand and design rights (licences, intellectual property)"
+      ],
+      "ru": "EAC conformity for light-industry products and the mandatory “Chestny Znak” product labelling system",
+      "az": "Customs classification (HS code) and certificate of origin requirements",
+      "ex": "Protective gear and uniforms for military or law-enforcement users are out of scope."
+    },
+    "makine": {
+      "ch": [
+        "Sector equipment distributors and authorised dealers",
+        "Project-based direct sales to factory investments",
+        "Service, spare-parts and maintenance partners"
+      ],
+      "chk": [
+        "Written confirmation of the end user and end use",
+        "Classifying the product against export-control and dual-use lists"
+      ],
+      "ru": "Conformity under the EAC technical regulation on machinery and equipment safety",
+      "az": "How installation, service and spare-parts support will be provided with a local partner",
+      "ex": "Items on the Common High Priority List (CHPL), such as CNC and other machine tools, and dual-use equipment are out of scope."
+    },
+    "otomotiv": {
+      "ch": [
+        "Spare-parts distributors and wholesalers",
+        "Independent service and repair chains",
+        "Fleet operators and commercial-vehicle services"
+      ],
+      "chk": [
+        "Clarifying OEM and equivalent part definitions and trademark rights",
+        "Classifying the product against export-control lists"
+      ],
+      "ru": "Component conformity under the EAC technical regulation on wheeled vehicle safety",
+      "az": "Territory and exclusivity terms in distribution agreements",
+      "ex": "Parts on the Common High Priority List (CHPL), such as bearings, and products for military vehicles are out of scope."
+    },
+    "kozmetik": {
+      "ch": [
+        "Cosmetics and personal-care retail chains",
+        "Pharmacy and dermocosmetics distributors",
+        "Marketplaces and e-commerce sellers"
+      ],
+      "chk": [
+        "Ingredient list (INCI) and labelling in the target-market language",
+        "Product information file and safety assessment documents"
+      ],
+      "ru": "Declaration or state registration under the EAC technical regulation on perfumery and cosmetics; “Chestny Znak” labelling for some products",
+      "az": "National registration and conformity requirements for cosmetics"
+    },
+    "plastik": {
+      "ch": [
+        "Industrial buyers in construction, agriculture and automotive supply chains",
+        "Plastic and rubber product distributors",
+        "Project-based supply (pipes, profiles, membranes, etc.)"
+      ],
+      "chk": [
+        "Raw-material and additive declarations and compliance with technical specifications",
+        "Migration test reports for food-contact products"
+      ],
+      "ru": "EAC conformity depending on the product group; “Chestny Znak” labelling for tyres",
+      "az": "Confirming technical specifications and standards with the buyer product by product"
+    },
+    "medikal": {
+      "ch": [
+        "Medical product distributors",
+        "Private hospital and clinic chains",
+        "Public tenders (with local partner and licensing requirements)"
+      ],
+      "chk": [
+        "Planning registration time and cost by device class",
+        "Authorised representative and after-sales technical service obligations"
+      ],
+      "ru": "Roszdravnadzor medical device registration requirement",
+      "az": "Product registration and import permit requirements with the health authority"
+    },
+    "hijyen": {
+      "ch": [
+        "Supermarket and discount chains",
+        "Corporate cleaning and facility-management suppliers",
+        "Private-label manufacturing requests"
+      ],
+      "chk": [
+        "Safety data sheet (SDS), hazard labels and packaging information in the target-market language",
+        "Separate registration requirements for disinfectants and biocides"
+      ],
+      "ru": "EAC conformity depending on the product group and state hygiene registration (SGR) requirement",
+      "az": "National registration requirements for biocidal and chemical products"
+    },
+    "yazilim": {
+      "ch": [
+        "Local system integrators and solution partners",
+        "Direct sales to corporate clients",
+        "Subscription (SaaS) and reseller models"
+      ],
+      "chk": [
+        "Where data will be stored and local data-protection requirements",
+        "Export-control classification for software that includes encryption"
+      ],
+      "az": "Tender and data-localisation conditions when selling to public bodies",
+      "only": "az",
+      "na": "This sector is not offered in the Türkiye ↔ Russia corridor: providing software and IT services to entities in Russia is subject to EU and US restrictions. KORIDOR works in this sector only in the Türkiye ↔ Azerbaijan corridor."
+    }
+  },
+  "ru": {
+    "yapi": {
+      "ch": [
+        "Сети DIY и региональные дистрибьюторы стройматериалов",
+        "Подрядчики и проектные закупки (жильё, коммерческая недвижимость, инфраструктура)",
+        "Монтажные компании и сети технических дилеров"
+      ],
+      "chk": [
+        "Технические описания и паспорта безопасности (SDS) на языке целевого рынка",
+        "Требования к перевозке и маркировке опасных грузов для химической продукции"
+      ],
+      "ru": "Требуется ли для кода товара документ о соответствии ЕАС/ГОСТ Р и сертификация пожарной безопасности",
+      "az": "Тендерные условия и требования к местному представительству в крупных проектах",
+      "ex": "Контролируемые химические вещества и прекурсоры военного или двойного назначения не входят в нашу работу."
+    },
+    "mobilya": {
+      "ch": [
+        "Сети розничной торговли мебелью и товарами для дома",
+        "Дизайнерские и проектные компании, комплектующие гостиничные, офисные и жилые объекты",
+        "Региональные дилерские сети и шоурумы"
+      ],
+      "chk": [
+        "Декларации о материалах (дерево, ткань, поролон) и протоколы испытаний на горючесть",
+        "Согласование ожиданий по монтажу, гарантии и сервису"
+      ],
+      "ru": "Подтверждение соответствия техническому регламенту ЕАС о безопасности мебельной продукции",
+      "az": "Распределение ответственности за поставку и монтаж в проектных договорах"
+    },
+    "gida": {
+      "ch": [
+        "Федеральные и региональные сети супермаркетов",
+        "Импортёры продуктов питания и оптовые дистрибьюторы",
+        "Поставщики HoReCa (гостиницы, рестораны, кейтеринг)"
+      ],
+      "chk": [
+        "Срок годности, холодовая цепь и маркировка на языке целевого рынка",
+        "Проверка запросов на сертификаты халяль, органик и др. для каждого покупателя"
+      ],
+      "ru": "Ветеринарные и фитосанитарные требования Россельхознадзора, аттестация предприятия-производителя и документы ЕАС о безопасности пищевой продукции",
+      "az": "Требования Агентства продовольственной безопасности Азербайджана (AQTA) к регистрации и сертификации"
+    },
+    "ambalaj": {
+      "ch": [
+        "Прямые продажи производителям продуктов питания, химии и потребительских товаров",
+        "Дистрибьюторы и оптовики упаковки",
+        "Компании по контрактному розливу и фасовке"
+      ],
+      "chk": [
+        "Соответствие материалов и протоколы миграционных испытаний для упаковки, контактирующей с пищей",
+        "Согласование нестандартных размеров, печати и минимальной партии"
+      ],
+      "ru": "Декларация о соответствии техническому регламенту ЕАС о безопасности упаковки",
+      "az": "Требования AQTA к пищевой упаковке и запросы покупателей на сертификаты"
+    },
+    "tekstil": {
+      "ch": [
+        "Сети розничной торговли одеждой и бренды",
+        "Оптовики и мультибрендовые магазины",
+        "Тендеры на корпоративную спецодежду"
+      ],
+      "chk": [
+        "Состав волокон, ярлыки по уходу и маркировка на языке целевого рынка",
+        "Согласование прав на бренд и дизайн (лицензии, интеллектуальная собственность)"
+      ],
+      "ru": "Соответствие ЕАС для продукции лёгкой промышленности и обязательная маркировка «Честный знак»",
+      "az": "Таможенная классификация (код ТН ВЭД) и требования к сертификату происхождения",
+      "ex": "Защитное снаряжение и форма для военных и силовых структур не входят в нашу работу."
+    },
+    "makine": {
+      "ch": [
+        "Отраслевые дистрибьюторы оборудования и официальные дилеры",
+        "Прямые проектные продажи под инвестиции в производство",
+        "Партнёры по сервису, запчастям и обслуживанию"
+      ],
+      "chk": [
+        "Письменное подтверждение конечного пользователя и конечного использования",
+        "Классификация товара по спискам экспортного контроля и товаров двойного назначения"
+      ],
+      "ru": "Подтверждение соответствия техническому регламенту ЕАС о безопасности машин и оборудования",
+      "az": "Как будут обеспечены монтаж, сервис и поставка запчастей вместе с местным партнёром",
+      "ex": "Товары из Общего списка высокоприоритетных товаров (CHPL), например станки с ЧПУ и другие металлообрабатывающие станки, а также оборудование двойного назначения не входят в нашу работу."
+    },
+    "otomotiv": {
+      "ch": [
+        "Дистрибьюторы и оптовики автозапчастей",
+        "Независимые сети автосервисов",
+        "Автопарки и сервисы коммерческого транспорта"
+      ],
+      "chk": [
+        "Определение оригинальных и аналоговых запчастей и прав на товарные знаки",
+        "Классификация товара по спискам экспортного контроля"
+      ],
+      "ru": "Соответствие компонентов техническому регламенту ЕАС о безопасности колёсных транспортных средств",
+      "az": "Условия о территории и эксклюзивности в дистрибьюторских договорах",
+      "ex": "Запчасти из Общего списка высокоприоритетных товаров (CHPL), например подшипники, и продукция для военной техники не входят в нашу работу."
+    },
+    "kozmetik": {
+      "ch": [
+        "Сети магазинов косметики и средств ухода",
+        "Аптечные дистрибьюторы и дистрибьюторы дермокосметики",
+        "Маркетплейсы и интернет-продавцы"
+      ],
+      "chk": [
+        "Состав (INCI) и маркировка на языке целевого рынка",
+        "Информационное досье продукта и документы об оценке безопасности"
+      ],
+      "ru": "Декларирование или государственная регистрация по техническому регламенту ЕАС о парфюмерно-косметической продукции; маркировка «Честный знак» для части товаров",
+      "az": "Национальные требования к регистрации и соответствию косметики"
+    },
+    "plastik": {
+      "ch": [
+        "Промышленные покупатели в строительстве, сельском хозяйстве и автокомпонентах",
+        "Дистрибьюторы изделий из пластмасс и резины",
+        "Проектные поставки (трубы, профили, мембраны и др.)"
+      ],
+      "chk": [
+        "Декларации о сырье и добавках и соответствие техническим условиям",
+        "Протоколы миграционных испытаний для изделий, контактирующих с пищей"
+      ],
+      "ru": "Соответствие ЕАС в зависимости от товарной группы; маркировка шин «Честный знак»",
+      "az": "Подтверждение технических условий и стандартов с покупателем по каждому товару"
+    },
+    "medikal": {
+      "ch": [
+        "Дистрибьюторы медицинской продукции",
+        "Сети частных больниц и клиник",
+        "Государственные закупки (с местным партнёром и требованиями к регистрации)"
+      ],
+      "chk": [
+        "Планирование сроков и стоимости регистрации в зависимости от класса изделия",
+        "Обязательства уполномоченного представителя и сервисного обслуживания"
+      ],
+      "ru": "Требование о регистрации медицинских изделий в Росздравнадзоре",
+      "az": "Требования органа здравоохранения к регистрации продукции и разрешению на ввоз"
+    },
+    "hijyen": {
+      "ch": [
+        "Сети супермаркетов и дискаунтеров",
+        "Поставщики для клининговых и управляющих компаний",
+        "Запросы на производство под собственной маркой (СТМ)"
+      ],
+      "chk": [
+        "Паспорт безопасности (SDS), знаки опасности и информация на упаковке на языке целевого рынка",
+        "Отдельные требования к регистрации дезинфицирующих и биоцидных средств"
+      ],
+      "ru": "Соответствие ЕАС в зависимости от товарной группы и требование о государственной регистрации (СГР)",
+      "az": "Национальные требования к регистрации биоцидной и химической продукции"
+    },
+    "yazilim": {
+      "ch": [
+        "Местные системные интеграторы и партнёры по решениям",
+        "Прямые продажи корпоративным клиентам",
+        "Подписка (SaaS) и модели с реселлерами"
+      ],
+      "chk": [
+        "Где будут храниться данные и местные требования к защите данных",
+        "Классификация ПО с шифрованием по правилам экспортного контроля"
+      ],
+      "az": "Тендерные условия и требования к локализации данных при продажах госорганам",
+      "only": "az",
+      "na": "В коридоре Турция ↔ Россия этот сектор не предлагается: предоставление программного обеспечения и ИТ-услуг организациям в России ограничено правилами ЕС и США. В этом секторе KORIDOR работает только в коридоре Турция ↔ Азербайджан."
+    }
+  }
+};
+
+/* Ürün önizlemesi, Azerbaycan pazarı (kurgusal şirketler; gerçek değildir) */
+const DEMO_DATA_AZ = {
+  "tr": {
+    "otel": {
+      "band": "Örnek taramada adaylar Bakü ve Sumgayıt'ta yoğunlaşıyor; öne çıkan kanallar otel ve konut projeleri, iç mimarlık firmaları ve HoReCa dağıtımı.",
+      "companies": [
+        {
+          "name": "Bakü Otel Projeleri Yüklenicisi",
+          "code": "Örnek A",
+          "city": "Bakü",
+          "year": 2014,
+          "fit": "Bakü'deki otel ve karma kullanımlı projelerde iç mekân uygulamalarını üstleniyor; sabit mobilya alımını proje bazında doğrudan yapıyor.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Bakü Mobilya ve Dekorasyon İthalatçısı",
+          "code": "Örnek B",
+          "city": "Bakü",
+          "year": 2010,
+          "fit": "Otel ve restoranlara ithal mobilya ve dekorasyon ürünleri tedarik ediyor; Türk üreticilerle çalışmaya açık bir dağıtım ortağı adayı.",
+          "reg": {
+            "text": "Sicil: Ortaklık bilgisi eksik",
+            "flag": true
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Sumgayıt HoReCa Tedarikçisi",
+          "code": "Örnek C",
+          "city": "Sumgayıt",
+          "year": 2018,
+          "fit": "Bölgedeki otel, kafe ve restoranlara mobilya ve ekipman dağıtıyor ve yeni tedarikçi arıyor.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        }
+      ]
+    },
+    "ambalaj": {
+      "band": "Örnek taramada adaylar Sumgayıt ve Bakü'de yoğunlaşıyor; öne çıkan kanallar gıda ve içecek üreticilerine doğrudan satış, ambalaj toptancıları ve temizlik ürünü üreticileri.",
+      "companies": [
+        {
+          "name": "Sumgayıt Gıda Üreticisi",
+          "code": "Örnek A",
+          "city": "Sumgayıt",
+          "year": 2013,
+          "fit": "Süt ürünleri ve içecekler için düzenli olarak gıdaya uygun ambalaj satın alıyor; doğrudan üretici alıcısı.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Bakü Ambalaj Toptancısı",
+          "code": "Örnek B",
+          "city": "Bakü",
+          "year": 2009,
+          "fit": "Bölgedeki küçük ve orta ölçekli üreticilere karton ve plastik ambalaj dağıtıyor; geniş ürün gamı için toptan kanal.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Üst grup incelemesi gerekli",
+            "flag": true
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Sumgayıt Temizlik Ürünleri Üreticisi",
+          "code": "Örnek C",
+          "city": "Sumgayıt",
+          "year": 2017,
+          "fit": "Deterjan ve temizlik ürünleri için bidon ve varil ambalaj kullanıyor; endüstriyel ambalaj için düzenli alıcı.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        }
+      ]
+    },
+    "kimya": {
+      "band": "Örnek taramada adaylar Bakü ve Sumgayıt'ta yoğunlaşıyor; öne çıkan kanallar konut ve altyapı projeleri, yapı market zincirleri ve uygulama firmaları.",
+      "companies": [
+        {
+          "name": "Bakü Yapı Malzemeleri Distribütörü",
+          "code": "Örnek A",
+          "city": "Bakü",
+          "year": 2011,
+          "fit": "Yapı marketlere ve uygulama firmalarına yalıtım ve su yalıtım ürünleri dağıtıyor; yapı kimyasalları için bölgesel dağıtım ortağı adayı.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Bakü Konut Projeleri Müteahhidi",
+          "code": "Örnek B",
+          "city": "Bakü",
+          "year": 2015,
+          "fit": "Konut projelerinde yapıştırıcı, derz dolgu ve su yalıtım malzemelerini proje bazında doğrudan satın alıyor.",
+          "reg": {
+            "text": "Sicil: Ortaklık bilgisi eksik",
+            "flag": true
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Sumgayıt Yalıtım Uygulama Firması",
+          "code": "Örnek C",
+          "city": "Sumgayıt",
+          "year": 2020,
+          "fit": "Endüstriyel tesis ve konutlarda yalıtım uygulamaları yapıyor; düzenli malzeme alımı için yeni tedarikçi arıyor.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        }
+      ]
+    }
+  },
+  "en": {
+    "otel": {
+      "band": "In this sample, candidates are concentrated in Baku and Sumgayit; the main channels are hotel and residential projects, interior design firms and HoReCa distribution.",
+      "companies": [
+        {
+          "name": "Baku hotel projects contractor",
+          "code": "Sample A",
+          "city": "Baku",
+          "year": 2014,
+          "fit": "Handles interior fit-out on hotel and mixed-use projects in Baku and buys built-in furniture directly for each project.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Baku furniture & décor importer",
+          "code": "Sample B",
+          "city": "Baku",
+          "year": 2010,
+          "fit": "Supplies imported furniture and décor to hotels and restaurants; a distribution partner candidate open to working with Turkish manufacturers.",
+          "reg": {
+            "text": "Registry: Ownership data incomplete",
+            "flag": true
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Sumgayit HoReCa supplier",
+          "code": "Sample C",
+          "city": "Sumgayit",
+          "year": 2018,
+          "fit": "Distributes furniture and equipment to hotels, cafés and restaurants in the region and is looking for new suppliers.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        }
+      ]
+    },
+    "ambalaj": {
+      "band": "In this sample, candidates are concentrated in Sumgayit and Baku; the main channels are direct sales to food and beverage producers, packaging wholesalers and cleaning-product manufacturers.",
+      "companies": [
+        {
+          "name": "Sumgayit food producer",
+          "code": "Sample A",
+          "city": "Sumgayit",
+          "year": 2013,
+          "fit": "Regularly buys food-grade packaging for dairy products and beverages; a direct manufacturer buyer.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Baku packaging wholesaler",
+          "code": "Sample B",
+          "city": "Baku",
+          "year": 2009,
+          "fit": "Distributes cardboard and plastic packaging to small and medium-sized producers in the region; a wholesale channel for a broad range.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Parent group review needed",
+            "flag": true
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Sumgayit cleaning-products manufacturer",
+          "code": "Sample C",
+          "city": "Sumgayit",
+          "year": 2017,
+          "fit": "Uses canisters and drums for detergents and cleaning products; a regular buyer of industrial packaging.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        }
+      ]
+    },
+    "kimya": {
+      "band": "In this sample, candidates are concentrated in Baku and Sumgayit; the main channels are residential and infrastructure projects, DIY chains and applicators.",
+      "companies": [
+        {
+          "name": "Baku building-materials distributor",
+          "code": "Sample A",
+          "city": "Baku",
+          "year": 2011,
+          "fit": "Distributes insulation and waterproofing products to DIY stores and applicators; a regional distribution partner candidate for construction chemicals.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Baku residential projects contractor",
+          "code": "Sample B",
+          "city": "Baku",
+          "year": 2015,
+          "fit": "Buys adhesives, grouts and waterproofing materials directly for each residential project.",
+          "reg": {
+            "text": "Registry: Ownership data incomplete",
+            "flag": true
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Sumgayit insulation applicator",
+          "code": "Sample C",
+          "city": "Sumgayit",
+          "year": 2020,
+          "fit": "Carries out insulation work in industrial facilities and housing and is looking for a new supplier for regular purchases.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        }
+      ]
+    }
+  },
+  "ru": {
+    "otel": {
+      "band": "В этом примере кандидаты сосредоточены в Баку и Сумгайыте; основные каналы — гостиничные и жилые проекты, дизайнерские компании и дистрибуция HoReCa.",
+      "companies": [
+        {
+          "name": "Бакинский подрядчик гостиничных проектов",
+          "code": "Пример А",
+          "city": "Баку",
+          "year": 2014,
+          "fit": "Выполняет внутреннюю отделку в гостиничных и многофункциональных проектах в Баку и закупает встроенную мебель напрямую под каждый проект.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Бакинский импортёр мебели и декора",
+          "code": "Пример Б",
+          "city": "Баку",
+          "year": 2010,
+          "fit": "Поставляет импортную мебель и декор гостиницам и ресторанам; кандидат в дистрибьюторы, открытый к работе с турецкими производителями.",
+          "reg": {
+            "text": "Реестр: неполные сведения о собственниках",
+            "flag": true
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Сумгайытский поставщик HoReCa",
+          "code": "Пример В",
+          "city": "Сумгайыт",
+          "year": 2018,
+          "fit": "Поставляет мебель и оборудование гостиницам, кафе и ресторанам региона и ищет новых поставщиков.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        }
+      ]
+    },
+    "ambalaj": {
+      "band": "В этом примере кандидаты находятся в Сумгайыте и Баку; основные каналы — прямые продажи производителям продуктов питания и напитков, оптовики упаковки и производители бытовой химии.",
+      "companies": [
+        {
+          "name": "Сумгайытский производитель продуктов питания",
+          "code": "Пример А",
+          "city": "Сумгайыт",
+          "year": 2013,
+          "fit": "Регулярно закупает пищевую упаковку для молочной продукции и напитков; прямой покупатель-производитель.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Бакинский оптовик упаковки",
+          "code": "Пример Б",
+          "city": "Баку",
+          "year": 2009,
+          "fit": "Поставляет картонную и пластиковую упаковку малым и средним производителям региона; оптовый канал для широкого ассортимента.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Нужна проверка материнской группы",
+            "flag": true
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Сумгайытский производитель бытовой химии",
+          "code": "Пример В",
+          "city": "Сумгайыт",
+          "year": 2017,
+          "fit": "Использует канистры и бочки для моющих и чистящих средств; постоянный покупатель промышленной упаковки.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        }
+      ]
+    },
+    "kimya": {
+      "band": "В этом примере кандидаты находятся в Баку и Сумгайыте; основные каналы — жилые и инфраструктурные проекты, сети DIY и монтажные компании.",
+      "companies": [
+        {
+          "name": "Бакинский дистрибьютор стройматериалов",
+          "code": "Пример А",
+          "city": "Баку",
+          "year": 2011,
+          "fit": "Поставляет тепло- и гидроизоляционные материалы в строительные магазины и монтажным компаниям; кандидат в региональные дистрибьюторы строительной химии.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Бакинский застройщик жилых проектов",
+          "code": "Пример Б",
+          "city": "Баку",
+          "year": 2015,
+          "fit": "Закупает клеи, затирки и гидроизоляционные материалы напрямую под каждый жилой проект.",
+          "reg": {
+            "text": "Реестр: неполные сведения о собственниках",
+            "flag": true
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Сумгайытская компания по изоляционным работам",
+          "code": "Пример В",
+          "city": "Сумгайыт",
+          "year": 2020,
+          "fit": "Выполняет изоляционные работы на промышленных объектах и в жилье и ищет нового поставщика для регулярных закупок.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "28.11.2026"
         }
       ]
     }

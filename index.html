@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KORIDOR — Türkiye–Rusya pazar araştırması ve iş ortağı eşleştirme</title>
-  <meta name="description" content="KORIDOR, Türkiye ile Rusya arasında ticaret yapmak isteyen şirketler için yapay zekâ destekli pazar araştırması ve iş ortağı eşleştirme platformudur.">
+  <title>KORIDOR — Türkiye–Rusya ve Türkiye–Azerbaycan pazar araştırması ve şirket doğrulama</title>
+  <meta name="description" content="KORIDOR, Türkiye'nin Rusya ve Azerbaycan ile ticaretinde doğru iş ortağını arayan şirketler için yapay zekâ destekli pazar araştırması ve şirket doğrulama platformudur.">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +23,49 @@
 
       <nav class="main-nav" id="main-nav">
         <a href="#ana-sayfa" class="nav-link" data-i18n="nav.home">Ana Sayfa</a>
+        <div class="nav-drop">
+          <button type="button" class="nav-link nav-trigger" aria-expanded="false" aria-controls="menu-sektorler" data-pages="sektor"><span data-i18n="nav.sectors">Sektörler</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <div class="mega" id="menu-sektorler" hidden>
+            <div class="container mega-inner">
+              <div class="mega-intro">
+                <p class="mega-eyebrow" data-i18n="mega.s.eyebrow">Sektörler</p>
+                <p class="mega-title" data-i18n="mega.s.title">Sektörünüz için giriş dosyası</p>
+                <p class="mega-text" data-i18n="mega.s.text">Her sektör için hedef pazardaki tipik dağıtım kanallarını ve pazara girişte kontrol edilmesi gereken başlıkları özetledik.</p>
+                <p class="mega-note" data-i18n="mega.s.note">Askerî ve çift kullanımlı ürünler kapsamımız dışındadır.</p>
+              </div>
+              <ul class="mega-grid">
+              <li><a href="#sektor-yapi" class="mega-link" data-i18n="sec.yapi">Yapı Malzemeleri & Kimyasalları</a></li>
+              <li><a href="#sektor-mobilya" class="mega-link" data-i18n="sec.mobilya">Mobilya & İç Mekân</a></li>
+              <li><a href="#sektor-gida" class="mega-link" data-i18n="sec.gida">Gıda & Tarım Ürünleri</a></li>
+              <li><a href="#sektor-ambalaj" class="mega-link" data-i18n="sec.ambalaj">Endüstriyel Ambalaj</a></li>
+              <li><a href="#sektor-tekstil" class="mega-link" data-i18n="sec.tekstil">Tekstil & Hazır Giyim</a></li>
+              <li><a href="#sektor-makine" class="mega-link" data-i18n="sec.makine">Makine & Endüstriyel Ekipman</a></li>
+              <li><a href="#sektor-otomotiv" class="mega-link" data-i18n="sec.otomotiv">Otomotiv Yedek Parça</a></li>
+              <li><a href="#sektor-kozmetik" class="mega-link" data-i18n="sec.kozmetik">Kozmetik & Kişisel Bakım</a></li>
+              <li><a href="#sektor-plastik" class="mega-link" data-i18n="sec.plastik">Plastik & Kauçuk</a></li>
+              <li><a href="#sektor-medikal" class="mega-link" data-i18n="sec.medikal">Medikal & Sağlık Ekipmanları</a></li>
+              <li><a href="#sektor-hijyen" class="mega-link" data-i18n="sec.hijyen">Temizlik & Hijyen Ürünleri</a></li>
+              <li><a href="#sektor-yazilim" class="mega-link" data-i18n="sec.yazilim">B2B Yazılım & Dijital Hizmetler</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="nav-drop">
+          <button type="button" class="nav-link nav-trigger" aria-expanded="false" aria-controls="menu-koridorlar" data-pages="koridor-rusya koridor-azerbaycan"><span data-i18n="nav.corridors">Koridorlar</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <div class="mega" id="menu-koridorlar" hidden>
+            <div class="container mega-inner">
+              <div class="mega-intro">
+                <p class="mega-eyebrow" data-i18n="mega.c.eyebrow">Koridorlar</p>
+                <p class="mega-title" data-i18n="mega.c.title">İki ayrı hedef pazar, tek yöntem</p>
+                <p class="mega-text" data-i18n="mega.c.text">Her koridoru kendi pazar dinamikleri, veri kaynakları ve uyum gereklilikleriyle ayrı ayrı ele alıyoruz.</p>
+              </div>
+              <ul class="mega-cors">
+                <li><a href="#koridor-rusya" class="mega-cor"><span class="mega-cor-name" data-i18n="cor.ru.name">Türkiye ↔ Rusya</span><span class="mega-cor-short" data-i18n="cor.ru.short">Ayna veriyle pazar analizi, EGRUL sicil ve yaptırım kontrolü</span><span class="mega-cor-open"><span data-i18n="cor.open">Görünümü açın</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                <li><a href="#koridor-azerbaycan" class="mega-cor"><span class="mega-cor-name" data-i18n="cor.az.name">Türkiye ↔ Azerbaycan</span><span class="mega-cor-short" data-i18n="cor.az.short">Bakü merkezli pazar analizi, sicil ve son kullanıcı kontrolü</span><span class="mega-cor-open"><span data-i18n="cor.open">Görünümü açın</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
         <a href="#hakkimizda" class="nav-link" data-i18n="nav.about">Hakkımızda</a>
         <a href="#vizyonumuz" class="nav-link" data-i18n="nav.vision">Vizyonumuz</a>
         <a href="#hedeflerimiz" class="nav-link" data-i18n="nav.goals">Hedeflerimiz</a>
@@ -79,7 +122,7 @@
 
       <div class="container hero-content">
         <h1 class="hero-title" data-i18n-html="hero.title"><span class="dim">Uluslararası</span> Ticarette<br>Yeni <em>Koridorlar</em></h1>
-        <p class="hero-sub" data-i18n="hero.sub">Yapay zekâ destekli pazar analizi ve akıllı iş ortağı eşleştirmesiyle, Türkiye ile Rusya arasında ticaret yapan şirketleri doğru ortaklarla buluşturuyoruz.</p>
+        <p class="hero-sub" data-i18n="hero.sub">Yapay zekâ destekli pazar analizi ve akıllı iş ortağı eşleştirmesiyle, Türkiye'nin Rusya ve Azerbaycan ile ticaretinde şirketleri doğru ortaklarla buluşturuyoruz.</p>
         <a href="#hakkimizda" class="btn btn-solid">
           <span data-i18n="hero.cta">Hakkımızda</span>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -122,15 +165,23 @@
             <h2 class="section-title" data-i18n="demo.title">Bir sektör seçin, KORIDOR'un nasıl çalışacağını görün</h2>
           </div>
           <div class="ed-right">
-            <p class="section-intro" data-i18n="demo.intro">Rusya'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Bir sektör seçin; platformun alıcı adaylarını nasıl bulup doğrulayacağını temsili örnek verilerle gösterelim.</p>
+            <p class="section-intro" data-i18n="demo.intro">Rusya veya Azerbaycan'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Hedef pazarı ve sektörü seçin; platformun alıcı adaylarını nasıl bulup doğrulayacağını temsili örnek verilerle gösterelim.</p>
           </div>
         </div>
 
         <div class="demo-box app-frame">
           <div class="app-bar">
             <span class="app-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <p class="app-summary"><span data-i18n="demo.bar.market">Hedef pazar: Rusya</span><span class="sep" aria-hidden="true">/</span><span id="demo-summary">Sektör seçilmedi</span></p>
+            <p class="app-summary"><span id="demo-market">Hedef pazar: Rusya</span><span class="sep" aria-hidden="true">/</span><span id="demo-summary">Sektör seçilmedi</span></p>
             <span class="demo-badge" data-i18n="demo.badge">Temsili örnek çıktı</span>
+          </div>
+
+          <div class="demo-head demo-head-market">
+            <p class="demo-label" id="demo-market-label" data-i18n="demo.market">Hedef pazar</p>
+            <div class="demo-chips demo-markets" role="group" aria-labelledby="demo-market-label">
+              <button type="button" class="chip" data-market="ru" aria-pressed="true" data-i18n="demo.mk.ru">Rusya</button>
+              <button type="button" class="chip" data-market="az" aria-pressed="false" data-i18n="demo.mk.az">Azerbaycan</button>
+            </div>
           </div>
 
           <div class="demo-head">
@@ -195,6 +246,137 @@
             <p data-i18n="help3.d">Bir KORIDOR raporunun ilk sayfasının nasıl kurgulandığını görün.</p>
             <span class="help-action"><span data-i18n="help3.a">Örneği incele</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    </div>
+
+    <div class="page" id="sektor" data-page="sektor">
+
+    <section class="section dossier" id="sektor-dosyasi">
+      <div class="container">
+        <div class="two-col ed-head">
+          <div class="ed-left">
+            <p class="eyebrow" data-i18n="sf.eyebrow">KORIDOR Sektör Giriş Dosyası</p>
+            <h2 class="section-title" id="sf-title">Yapı Malzemeleri & Kimyasalları</h2>
+          </div>
+          <div class="ed-right">
+            <p class="section-intro" id="sf-intro"></p>
+            <div class="demo-chips sf-markets" role="group" aria-label="Hedef pazar">
+              <button type="button" class="chip" data-market="ru" aria-pressed="true" data-i18n="demo.mk.ru">Rusya</button>
+              <button type="button" class="chip" data-market="az" aria-pressed="false" data-i18n="demo.mk.az">Azerbaycan</button>
+            </div>
+          </div>
+        </div>
+        <div id="sf-available">
+          <div class="two-col dossier-row">
+            <div class="ed-left"><p class="dossier-label"><span class="dossier-num">01</span><span data-i18n="sf.l1">Tipik dağıtım kanalları</span></p></div>
+            <ul class="dossier-list" id="sf-channels"></ul>
+          </div>
+          <div class="two-col dossier-row">
+            <div class="ed-left"><p class="dossier-label"><span class="dossier-num">02</span><span data-i18n="sf.l2">Pazara girişte kontrol başlıkları</span></p></div>
+            <ul class="dossier-list dossier-checks" id="sf-checks"></ul>
+          </div>
+        </div>
+        <div class="two-col dossier-row">
+          <div class="ed-left"><p class="dossier-label"><span class="dossier-num" id="sf-scope-num">03</span><span data-i18n="sf.l3">Kapsam notu</span></p></div>
+          <div>
+            <p class="dossier-text accent-line" id="sf-scope"></p>
+            <p class="dossier-na" id="sf-na" hidden></p>
+            <button type="button" class="btn btn-outline sf-toaz" id="sf-toaz" hidden><span data-i18n="sf.toaz">Azerbaycan dosyasını görüntüleyin</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="two-col dossier-actions">
+          <div></div>
+          <div class="dossier-cta">
+            <a href="#iletisim" class="btn btn-solid" id="sf-cta"><span id="sf-cta-text"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <p class="dossier-note" data-i18n="sf.note">Bu dosya genel bilgilendirme amaçlıdır ve hukuki görüş değildir. Kesin gereklilikler ürünün GTİP koduna göre değişir; resmi kaynaklardan ve hukuk danışmanınızdan teyit edilmelidir.</p>
+          </div>
+        </div>
+        <nav class="dossier-others" aria-labelledby="sf-others-title">
+          <p class="dossier-others-title" id="sf-others-title" data-i18n="sf.others">Diğer sektörler</p>
+          <ul id="sf-others"></ul>
+        </nav>
+      </div>
+    </section>
+
+    </div>
+
+    <div class="page" id="koridor-rusya" data-page="koridor-rusya">
+
+    <section class="section corridor" id="koridor-rusya-gorunum">
+      <div class="container">
+        <div class="two-col ed-head">
+          <div class="ed-left">
+            <p class="eyebrow" data-i18n="cor.eyebrow">Koridorlar</p>
+            <h2 class="section-title" data-i18n="cor.ru.name">Türkiye ↔ Rusya</h2>
+          </div>
+          <div class="ed-right">
+            <p class="section-intro" data-i18n="cor.ru.intro">Rusya, Türkiye'nin en büyük ticaret ortaklarından biri ve birçok sektörde Türk üreticileri için köklü bir pazardır. 2022'den bu yana veri erişimi, şirket şeffaflığı ve uyum gereklilikleri değişti; doğru ortağı bulmak artık daha dikkatli bir araştırma gerektiriyor.</p>
+          </div>
+        </div>
+        <div class="two-col dossier-row">
+          <div class="ed-left"><p class="dossier-label"><span class="dossier-num">01</span><span data-i18n="cor.l1">Pazar dinamikleri</span></p></div>
+          <p class="dossier-text" data-i18n="cor.ru.t1">İthal ürünler Rusya'da çoğunlukla distribütörler, zincir perakende ve proje bazlı alımlar üzerinden pazara ulaşır. Talep merkezleri sektöre göre değişir; Moskova ve Sankt-Peterburg dışındaki bölgeler de ayrı ayrı incelenmelidir.</p>
+        </div>
+        <div class="two-col dossier-row">
+          <div class="ed-left"><p class="dossier-label"><span class="dossier-num">02</span><span data-i18n="cor.ru.l2">Ayna veri yaklaşımı</span></p></div>
+          <p class="dossier-text" data-i18n="cor.ru.t2">Rusya 2022'den bu yana ayrıntılı gümrük istatistiklerini yayımlamıyor. Bu nedenle Rusya'nın ithalatını, ihracatçı ülkelerin kendi kayıtlarından (TÜİK ve UN Comtrade) okuyoruz. Raporda her rakamın kaynağı ve dönemi belirtilir.</p>
+        </div>
+        <div class="two-col dossier-row">
+          <div class="ed-left"><p class="dossier-label"><span class="dossier-num">03</span><span data-i18n="cor.l3">Doğrulama ve uyum</span></p></div>
+          <p class="dossier-text accent-line" data-i18n="cor.ru.t3">Rusya'da 2022'den bu yana bazı şirketler ortaklık bilgilerini kamuya kapatabiliyor. Her adayı EGRUL kaydı, ortaklık yapısı ve AB, Birleşik Krallık, ABD ve BM yaptırım listelerine göre kontrol ediyor; bilgi eksikse bunu açıkça işaretliyoruz.</p>
+        </div>
+        <div class="two-col dossier-actions">
+          <div></div>
+          <div class="dossier-cta">
+            <a href="#iletisim" class="btn btn-solid corridor-cta" data-market="rusya">
+              <span data-i18n="cor.ru.cta">Rusya için ilk ön raporu talep edin</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#koridor-azerbaycan" class="dossier-other"><span data-i18n="cor.other">Diğer koridor</span>: <span data-i18n="cor.az.name">Türkiye ↔ Azerbaycan</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    </div>
+
+    <div class="page" id="koridor-azerbaycan" data-page="koridor-azerbaycan">
+
+    <section class="section corridor" id="koridor-azerbaycan-gorunum">
+      <div class="container">
+        <div class="two-col ed-head">
+          <div class="ed-left">
+            <p class="eyebrow" data-i18n="cor.eyebrow">Koridorlar</p>
+            <h2 class="section-title" data-i18n="cor.az.name">Türkiye ↔ Azerbaycan</h2>
+          </div>
+          <div class="ed-right">
+            <p class="section-intro" data-i18n="cor.az.intro">Azerbaycan, Türkiye'nin en yakın bölgesel ticaret ortaklarından biridir. Dil ve kültür yakınlığı, güçlü ikili ilişkiler ve Tercihli Ticaret Anlaşması, Azerbaycan'ı Türk şirketleri için kendi başına önemli bir hedef pazar yapar.</p>
+          </div>
+        </div>
+        <div class="two-col dossier-row">
+          <div class="ed-left"><p class="dossier-label"><span class="dossier-num">01</span><span data-i18n="cor.l1">Pazar dinamikleri</span></p></div>
+          <p class="dossier-text" data-i18n="cor.az.t1">Ticari faaliyet Bakü ve Sumgayıt başta olmak üzere büyük şehirlerde yoğunlaşır. Sektöre göre inşaat ve altyapı projeleri, perakende ve gıda dağıtımı öne çıkan kanallardır; alımlar çoğunlukla ithalatçı distribütörler ve proje yüklenicileri üzerinden yapılır.</p>
+        </div>
+        <div class="two-col dossier-row">
+          <div class="ed-left"><p class="dossier-label"><span class="dossier-num">02</span><span data-i18n="cor.az.l2">Çift taraflı veri karşılaştırması</span></p></div>
+          <p class="dossier-text" data-i18n="cor.az.t2">Türkiye–Azerbaycan ticaretini iki taraftan okuyoruz: TÜİK'in ihracat kayıtlarını Azerbaycan'ın resmi dış ticaret istatistikleri ve UN Comtrade verileriyle karşılaştırıyoruz. Kaynaklar arasındaki farkları raporda açıkça gösteriyoruz.</p>
+        </div>
+        <div class="two-col dossier-row">
+          <div class="ed-left"><p class="dossier-label"><span class="dossier-num">03</span><span data-i18n="cor.l3">Doğrulama ve uyum</span></p></div>
+          <p class="dossier-text accent-line" data-i18n="cor.az.t3">Adayları Azerbaycan'ın resmi tüzel kişi kayıtları, ortaklık bilgisi ve uluslararası yaptırım listelerine göre kontrol ediyoruz. Yalnızca son kullanıcısı Azerbaycan'da olan ticaret ilişkileri için çalışıyoruz; üçüncü ülkelere yeniden ihracat amaçlı talepleri kabul etmiyoruz.</p>
+        </div>
+        <div class="two-col dossier-actions">
+          <div></div>
+          <div class="dossier-cta">
+            <a href="#iletisim" class="btn btn-solid corridor-cta" data-market="azerbaycan">
+              <span data-i18n="cor.az.cta">Azerbaycan için ilk ön raporu talep edin</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#koridor-rusya" class="dossier-other"><span data-i18n="cor.other">Diğer koridor</span>: <span data-i18n="cor.ru.name">Türkiye ↔ Rusya</span></a>
+          </div>
         </div>
       </div>
     </section>
@@ -457,7 +639,7 @@
             <p class="statement-label" data-i18n="mission.label">Misyonumuz</p>
           </div>
           <blockquote class="accent-line">
-            <p class="statement-text" data-i18n="mission.text">Türkiye ile Rusya arasındaki ticarette şirketlerin doğru iş ortaklarına hızlı, şeffaf ve yürürlükteki mevzuata uygun şekilde ulaşmasını sağlamak.</p>
+            <p class="statement-text" data-i18n="mission.text">Türkiye'nin Rusya ve Azerbaycan ile ticaretinde şirketlerin doğru iş ortaklarına hızlı, şeffaf ve yürürlükteki mevzuata uygun şekilde ulaşmasını sağlamak.</p>
           </blockquote>
         </div>
         <div class="two-col statement">
@@ -465,7 +647,7 @@
             <p class="statement-label" data-i18n="visionc.label">Vizyonumuz</p>
           </div>
           <blockquote class="accent-line">
-            <p class="statement-text" data-i18n="visionc.text">Türkiye ile Rusya arasındaki ticaret koridorundan başlayarak, şirketlerin yeni pazarlara açılırken güvendiği ve ilk adımı attığı küresel referans noktası olmak.</p>
+            <p class="statement-text" data-i18n="visionc.text">Türkiye–Rusya ve Türkiye–Azerbaycan ticaret koridorlarından başlayarak, şirketlerin yeni pazarlara açılırken güvendiği ve ilk adımı attığı küresel referans noktası olmak.</p>
           </blockquote>
         </div>
       </div>
@@ -543,13 +725,13 @@
         <div class="two-col contact-grid">
           <div class="contact-side">
             <aside class="pilot" aria-labelledby="pilot-title">
-                        <span class="pilot-badge" data-i18n="pilot.badge">Pilot program</span>
-                        <p class="pilot-title" id="pilot-title" data-i18n="pilot.title">İlk 10 şirkete ücretsiz ön rapor</p>
-                        <p class="pilot-text" data-i18n="pilot.text">Erken erişim programı kapsamında, başvuran ilk 10 şirket için ilk ön raporu ekibimiz ücretsiz hazırlar. Ön rapor herhangi bir satın alma yükümlülüğü doğurmaz ve sizden ödeme bilgisi istenmez.</p>
-                      </aside>
+              <span class="pilot-badge" data-i18n="pilot.badge">Erken erişim programı</span>
+              <p class="pilot-title" id="pilot-title" data-i18n="pilot.title">Sınırlı sayıda kuruma özel ön inceleme raporu</p>
+              <p class="pilot-text" data-i18n="pilot.text">Başvurular sektör uyumu ve ihracata hazırlık durumuna göre değerlendirilir. Seçilen kurumlar için ilk ön inceleme raporunu ekibimiz ücret talep etmeden hazırlar. Rapor herhangi bir ticari taahhüt veya satın alma yükümlülüğü doğurmaz ve sizden ödeme bilgisi istenmez.</p>
+            </aside>
             <aside class="scope accent-line" aria-labelledby="scope-title">
               <p class="scope-title" id="scope-title" data-i18n="scope.title">Kapsam sınırlarımız</p>
-              <p class="scope-text" data-i18n="scope.text">KORIDOR, yaptırım listelerindeki şirketlerle ticaret yolu arayan veya yaptırımları aşmaya yönelik danışmanlık bekleyen talepleri kabul etmez. Yalnızca yürürlükteki mevzuata uygun ve şeffaf ticaret yapmayı amaçlayan şirketlerle çalışırız.</p>
+              <p class="scope-text" data-i18n="scope.text">KORIDOR; yaptırım listelerindeki şirketlerle ticaret yolu arayan, yaptırımları aşmaya yönelik danışmanlık bekleyen veya ürünlerin üçüncü ülkelere yeniden ihracatını amaçlayan talepleri kabul etmez. Askerî ve çift kullanımlı ürünler de kapsamımız dışındadır. Yalnızca yürürlükteki mevzuata uygun ve şeffaf ticaret yapmayı amaçlayan şirketlerle çalışırız.</p>
             </aside>
             <div class="faq-block" id="sss">
               <p class="eyebrow" data-i18n="faq.eyebrow">Sık Sorulan Sorular</p>
@@ -599,8 +781,9 @@
               </label>
               <label class="field">
                 <span data-i18n="form.market">Hangi pazara açılmak istiyorsunuz?</span>
-                <select name="hedef-pazar" required>
+                <select name="hedef-pazar" id="form-market" required>
                   <option value="rusya" data-i18n="form.opt.ru">Rusya</option>
+                  <option value="azerbaycan" data-i18n="form.opt.az">Azerbaycan</option>
                   <option value="turkiye" data-i18n="form.opt.tr">Türkiye</option>
                   <option value="karar-verilmedi" data-i18n="form.opt.na">Henüz karar vermedim</option>
                 </select>
@@ -612,6 +795,25 @@
                   <option value="yeni-alici" data-i18n="form.need.alici">Yeni alıcı veya distribütör adayları bulmak</option>
                   <option value="sirket-dogrulama" data-i18n="form.need.dogrulama">Görüştüğüm bir şirketi doğrulamak (sicil, ortaklık, yaptırım)</option>
                   <option value="pazar-arastirmasi" data-i18n="form.need.pazar">Pazar araştırması yapmak</option>
+                </select>
+              </label>
+              <label class="field">
+                <span data-i18n="form.sector">Sektörünüz (isteğe bağlı)</span>
+                <select name="sektor" id="form-sector-select">
+                  <option value="" selected data-i18n="form.sector.ph">Seçin</option>
+                  <option value="yapi" data-i18n="sec.yapi">Yapı Malzemeleri & Kimyasalları</option>
+                  <option value="mobilya" data-i18n="sec.mobilya">Mobilya & İç Mekân</option>
+                  <option value="gida" data-i18n="sec.gida">Gıda & Tarım Ürünleri</option>
+                  <option value="ambalaj" data-i18n="sec.ambalaj">Endüstriyel Ambalaj</option>
+                  <option value="tekstil" data-i18n="sec.tekstil">Tekstil & Hazır Giyim</option>
+                  <option value="makine" data-i18n="sec.makine">Makine & Endüstriyel Ekipman</option>
+                  <option value="otomotiv" data-i18n="sec.otomotiv">Otomotiv Yedek Parça</option>
+                  <option value="kozmetik" data-i18n="sec.kozmetik">Kozmetik & Kişisel Bakım</option>
+                  <option value="plastik" data-i18n="sec.plastik">Plastik & Kauçuk</option>
+                  <option value="medikal" data-i18n="sec.medikal">Medikal & Sağlık Ekipmanları</option>
+                  <option value="hijyen" data-i18n="sec.hijyen">Temizlik & Hijyen Ürünleri</option>
+                  <option value="yazilim" data-i18n="sec.yazilim">B2B Yazılım & Dijital Hizmetler</option>
+                  <option value="diger" data-i18n="form.sector.diger">Diğer</option>
                 </select>
               </label>
               <label class="field">
@@ -641,7 +843,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <img src="assets/logo.png" alt="KORIDOR" class="footer-logo">
-        <p data-i18n="footer.tag">Türkiye ile Rusya arasında ticaretin güvenilir koridoru.</p>
+        <p data-i18n="footer.tag">Türkiye'nin ticaret koridorlarında kaynaklı pazar araştırması ve şirket doğrulama.</p>
       </div>
       <nav class="footer-col" aria-labelledby="footer-pages">
         <p class="footer-head" id="footer-pages" data-i18n="footer.pages">Sayfalar</p>
@@ -652,6 +854,14 @@
             <li><a href="#hedeflerimiz" data-i18n="nav.goals">Hedeflerimiz</a></li>
             <li><a href="#iletisim" data-i18n="nav.contact">İletişim</a></li>
             <li><a href="privacy.html" data-i18n="footer.privacy">Gizlilik Bildirimi</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-cors">
+        <p class="footer-head" id="footer-cors" data-i18n="footer.corridors">Koridorlar</p>
+        <ul class="footer-links">
+            <li><a href="#koridor-rusya" data-i18n="cor.ru.name">Türkiye ↔ Rusya</a></li>
+            <li><a href="#koridor-azerbaycan" data-i18n="cor.az.name">Türkiye ↔ Azerbaycan</a></li>
+            <li><a href="#sektor-yapi" data-i18n="nav.sectors">Sektörler</a></li>
         </ul>
       </nav>
       <div class="footer-col">
