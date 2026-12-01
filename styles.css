@@ -259,11 +259,17 @@ img { display: block; max-width: 100%; }
 .rep-tab:focus-visible { outline: 2px solid #8ea6ec; outline-offset: 2px; }
 .rep-num { font-size: 12px; font-weight: 600; letter-spacing: .08em; color: var(--text-faint); }
 .rep-tab[aria-selected="true"] .rep-num { color: var(--red); }
-.rep-panel { padding: 36px 40px; }
+.rep-content { display: flex; flex-direction: column; }
+.rep-panel { padding: 36px 40px 28px; flex: 1; }
+.rep-list li strong { color: #fff; font-weight: 600; }
+.rep-format { margin: 0 40px 32px; padding: 13px 16px 13px 42px; position: relative; font-size: 13px; color: var(--text-dim); line-height: 1.5; border-top: 1px solid rgba(255,255,255,0.08); border-radius: 0; }
+.rep-format::before { content: ""; position: absolute; left: 14px; top: 15px; width: 12px; height: 15px; border: 1.5px solid var(--text-faint); border-radius: 2px; }
+.rep-format::after { content: ""; position: absolute; left: 17px; top: 20px; width: 6px; height: 5px; border-top: 1.5px solid var(--text-faint); border-bottom: 1.5px solid var(--text-faint); }
+.rep-format strong { color: #dfe4f2; font-weight: 600; }
 .rep-desc { font-size: 19px; font-weight: 300; color: #fff; line-height: 1.5; margin-bottom: 24px; max-width: 620px; }
 .rep-list { list-style: none; display: grid; gap: 12px; }
-.rep-list li { position: relative; padding: 14px 16px 14px 44px; font-size: 15px; color: #dfe4f2; border: 1px solid rgba(255,255,255,0.07); border-radius: 10px; background: rgba(255,255,255,0.025); }
-.rep-list li::before { content: ""; position: absolute; left: 18px; top: 50%; width: 10px; height: 6px; margin-top: -5px; border: solid #7fe0a8; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+.rep-list li { position: relative; padding: 14px 16px 14px 44px; font-size: 15px; line-height: 1.55; color: var(--text-dim); border: 1px solid rgba(255,255,255,0.07); border-radius: 10px; background: rgba(255,255,255,0.025); }
+.rep-list li::before { content: ""; position: absolute; left: 18px; top: 21px; width: 10px; height: 6px; border: solid #7fe0a8; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
 
 /* ---------- SSS ---------- */
 .faq { display: grid; gap: 10px; }
@@ -285,6 +291,7 @@ img { display: block; max-width: 100%; }
   .rep-tabs { display: grid; grid-template-columns: 1fr 1fr; border-right: 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
   .rep-tab { padding: 12px; font-size: 14px; gap: 10px; }
   .rep-panel { padding: 26px 22px; }
+  .rep-format { margin: 0 22px 24px; }
 }
 
 /* ---------- Form ---------- */
