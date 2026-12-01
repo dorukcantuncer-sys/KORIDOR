@@ -110,6 +110,15 @@
       </div>
     </section>
 
+    <!-- RESMİ KAYNAK ŞERİDİ -->
+    <section class="sources" aria-labelledby="src-label">
+      <div class="container sources-inner">
+        <p class="sources-label" id="src-label" data-i18n="src.label">Raporlarda kullanılan resmi kaynaklar</p>
+        <ul class="sources-list"><li data-i18n="src.1">TÜİK</li><li data-i18n="src.2">UN Comtrade</li><li data-i18n="src.3">Resmi ticaret sicilleri (EGRUL dahil)</li><li data-i18n="src.4">AB yaptırım listesi</li><li data-i18n="src.5">UK OFSI</li><li data-i18n="src.6">US OFAC</li><li data-i18n="src.7">BM Güvenlik Konseyi yaptırım listesi</li></ul>
+        <p class="sources-note" data-i18n="src.note">Bağımsız kamu kaynaklarıdır; KORIDOR bu kurumlarla bağlantılı değildir ve onlar tarafından onaylanmamıştır.</p>
+      </div>
+    </section>
+
     <!-- 2. ÜRÜN ÖNİZLEMESİ (temsili örnek veri) -->
     <section class="section demo" id="onizleme">
       <div class="container">
@@ -166,18 +175,39 @@
         <div class="who-grid">
           <article class="who-card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V9l5 3V9l5 3V5h6v15H4Z"/><path d="M8 16h2M13 16h2"/></svg>
-            <h3 data-i18n="who1.t">Rusya'ya ihracat yapmak isteyen üreticiler</h3>
-            <p data-i18n="who1.d">Rusya'da alıcı, distribütör veya proje ortağı arayan ve karşı tarafı tanımadan sözleşme imzalamak istemeyen Türk üreticileri.</p>
+            <h3 data-i18n="who1.t">Üreticiler ve ihracatçılar</h3>
+            <div class="who-row who-pain">
+              <p class="who-tag" data-i18n="who.pain">Zorluk</p>
+              <p data-i18n="who1.p">Rusya'da kime satacağını bilmiyor ya da karşısındaki şirkete güvenip güvenemeyeceğinden emin değil.</p>
+            </div>
+            <div class="who-row who-out">
+              <p class="who-tag" data-i18n="who.out">KORIDOR ile</p>
+              <p data-i18n="who1.o">Ürün gamına uygun, kaydı aktif alıcı ve distribütör kısa listesi; her aday için sicil ve yaptırım kontrolü.</p>
+            </div>
           </article>
           <article class="who-card">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6.5V12c0 4.6 3.3 7.9 8 9 4.7-1.1 8-4.4 8-9V6.5L12 3Z"/><path d="m8.5 12 2.5 2.5L15.5 10"/></svg>
-            <h3 data-i18n="who2.t">Mevcut Rus ortağını doğrulamak isteyenler</h3>
-            <p data-i18n="who2.d">Hâlihazırda bir Rus şirketiyle çalışan ve yeni bir siparişten önce kayıt, sahiplik ve yaptırım durumunu kaynaklarıyla görmek isteyen şirketler.</p>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="m7 14 4-4 3 3 5-6"/></svg>
+            <h3 data-i18n="who2.t">İhracat ve iş geliştirme ekipleri</h3>
+            <div class="who-row who-pain">
+              <p class="who-tag" data-i18n="who.pain">Zorluk</p>
+              <p data-i18n="who2.p">Yeni bir pazara girmek ya da mevcut bir Rus ortakla devam etmek için yönetime kaynaklı kanıt sunması gerekiyor.</p>
+            </div>
+            <div class="who-row who-out">
+              <p class="who-tag" data-i18n="who.out">KORIDOR ile</p>
+              <p data-i18n="who2.o">Yönetici özeti ve kaynaklı şirket kartlarıyla, ekip içinde paylaşılabilir bir pazara giriş ve doğrulama raporu.</p>
+            </div>
           </article>
           <article class="who-card">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.5 5.3 3.5 8.5s-1.1 6.1-3.5 8.5c-2.4-2.4-3.5-5.3-3.5-8.5s1.1-6.1 3.5-8.5Z"/></svg>
-            <h3 data-i18n="who3.t">Dış ticaret şirketleri ve ihracat ekipleri</h3>
-            <p data-i18n="who3.d">Birden fazla ürün ya da müşteri için Rusya pazarını araştıran ve bulgularını kaynaklı bir raporla yönetime sunmak isteyen ekipler.</p>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4"/><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M7 9h10M7 12h6"/></svg>
+            <h3 data-i18n="who3.t">Dış ticaret danışmanları</h3>
+            <div class="who-row who-pain">
+              <p class="who-tag" data-i18n="who.pain">Zorluk</p>
+              <p data-i18n="who3.p">Birden fazla müşterisi için Rusya pazarını araştırıyor; dağınık kaynakları ve Rusça sicilleri tek tek taramak zaman alıyor.</p>
+            </div>
+            <div class="who-row who-out">
+              <p class="who-tag" data-i18n="who.out">KORIDOR ile</p>
+              <p data-i18n="who3.o">Türkçe, İngilizce ve Rusça hazırlanan, her bulgusu kaynak bağlantılı ve müşterisine sunulabilir raporlar.</p>
+            </div>
           </article>
         </div>
       </div>
@@ -230,6 +260,34 @@
             </ul>
           </div>
           <p class="rep-format" data-i18n-html="rep.format"><strong>Teslim formatı:</strong> Yönetici özeti + kaynaklı şirket kartları · Türkçe, İngilizce ve Rusça; ekibinizle kolayca paylaşılabilir yapı.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEDEN KORIDOR -->
+    <section class="section section-alt" id="neden">
+      <div class="container">
+        <p class="eyebrow" data-i18n="why.eyebrow">Neden KORIDOR?</p>
+        <h2 class="section-title" data-i18n="why.title">Dağınık araştırma yerine kaynaklı tek bir rapor</h2>
+        <div class="why-grid">
+          <div class="why-col why-old">
+            <p class="why-head" data-i18n="why.old">Geleneksel yöntem</p>
+            <ul class="why-list">
+                <li data-i18n="why.o1">Doğrulanmamış rehber ve fuar listeleri</li>
+                <li data-i18n="why.o2">Rusça ticaret sicilini okumak ve ortaklık yapısını takip etmek için ayrı uğraş</li>
+                <li data-i18n="why.o3">Dağınık yaptırım listelerinde dolaylı bağlantıların gözden kaçma riski</li>
+                <li data-i18n="why.o4">Uyum soruları ancak teklif ya da ödeme aşamasında ortaya çıkıyor</li>
+            </ul>
+          </div>
+          <div class="why-col why-new">
+            <p class="why-head" data-i18n="why.new">KORIDOR yaklaşımı</p>
+            <ul class="why-list">
+                <li data-i18n="why.n1">Ürün gamınıza uygun, kaydı aktif şirketlerden oluşan kısa liste</li>
+                <li data-i18n="why.n2">Resmi sicil bilgileri ve kamuya açık kayıtlardan izlenebildiği ölçüde ortaklık zinciri</li>
+                <li data-i18n="why.n3">AB, Birleşik Krallık, ABD ve BM listelerinde tarama; olası eşleşmeler açıkça işaretlenir</li>
+                <li data-i18n="why.n4">Her bulgunun yanında resmi kaynak bağlantısı ve kontrol tarihi; bulgular ilk görüşmeden önce elinizde</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -338,24 +396,24 @@
         </div>
         <div class="faq">
           <details class="faq-item">
-            <summary data-i18n="faq1.q">KORIDOR şu anda kullanıma açık mı?</summary>
-            <p data-i18n="faq1.a">Henüz değil; platform geliştirme aşamasında. Erken erişim döneminde ilk başvurulara yönelik raporları ekibimiz hazırlıyor. Böylece ürünü gerçek ihtiyaçlarınıza göre şekillendiriyoruz.</p>
+            <summary data-i18n="faq1.q">Bilgiler nereden geliyor?</summary>
+            <p data-i18n="faq1.a">Şirket bilgileri resmi ticaret sicillerinden (Rusya için EGRUL), yaptırım bilgileri AB, Birleşik Krallık (OFSI), ABD (OFAC) ve BM listelerinden gelir. Pazar ve talep analizi için ayna dış ticaret verisi kullanırız: Rusya'nın ithalatını, ihracatçı ülkelerin kayıtlarından (TÜİK, UN Comtrade) okuruz. Raporda her bilginin kaynağı ve kontrol tarihi yer alır.</p>
           </details>
           <details class="faq-item">
-            <summary data-i18n="faq3.q">Yaptırım kapsamındaki şirketlerle iş yapmanıza yardımcı olur musunuz?</summary>
-            <p data-i18n="faq3.a">Hayır. Yaptırım listelerinde yer alan ya da incelenmesi gereken şirketleri raporda açıkça işaretleriz ve bu bulguları gizlemeyiz. Alıcı ile satıcı arasındaki ödemelere, para transferine, lojistik veya gümrük işlemlerine aracılık etmeyiz; yaptırımların aşılmasına yardımcı olabilecek hiçbir hizmet sunmayız.</p>
+            <summary data-i18n="faq2.q">Yaptırım listesinde olan ya da ortaklık yapısı gizli şirketleri nasıl ele alıyorsunuz?</summary>
+            <p data-i18n="faq2.a">Gizlemeden işaretleriz. Yaptırım listelerinde olası eşleşmesi olan şirketler “manuel inceleme gerekli” notuyla açıkça gösterilir. Ortaklık bilgisi kamuya açık kayıtlarda görünmeyen şirketleri de ayrı bir dikkat işareti olarak belirtiriz.</p>
           </details>
           <details class="faq-item">
-            <summary data-i18n="faq4.q">Yaptırım taraması hukuki görüş yerine geçer mi?</summary>
-            <p data-i18n="faq4.a">Hayır. Rapor, resmi sicil kayıtlarını ve yaptırım listelerini kaynak ve tarih bilgisiyle sunar; ancak hukuki görüş değildir. Listeler sık güncellenir ve her işlemin koşulları farklıdır. Sözleşme veya sevkiyat kararından önce bulguları hukuk danışmanınızla değerlendirmenizi öneririz.</p>
+            <summary data-i18n="faq3.q">KORIDOR neleri yapmaz?</summary>
+            <p data-i18n="faq3.a">Alıcı ile satıcı arasındaki ödemelere, para transferine, lojistik veya gümrük işlemlerine aracılık etmez ve yaptırımların aşılmasına yardımcı olabilecek hiçbir hizmet sunmaz. Raporlar hukuki görüş değildir: listeler sık güncellenir ve her işlem farklıdır. Sözleşme veya sevkiyat kararından önce bulguları hukuk danışmanınızla değerlendirmenizi öneririz.</p>
           </details>
           <details class="faq-item">
-            <summary data-i18n="faq5.q">Bilgiler nereden geliyor?</summary>
-            <p data-i18n="faq5.a">Resmi ticaret sicillerinden, resmi yaptırım listelerinden, kamuya açık şirket bilgilerinden ve uluslararası ticaret istatistiklerinden. Raporda her bilginin kaynağı ve kontrol tarihi belirtilir.</p>
+            <summary data-i18n="faq4.q">İlk ön rapor süreci nasıl işliyor?</summary>
+            <p data-i18n="faq4.a">Formu doldurduktan sonra başvurunuzu inceler, ürününüzü ve hedefinizi netleştirmek için sizinle e-postayla iletişime geçeriz. Ön raporu ekibimiz, her bilginin kaynağını belirterek hazırlar ve sizinle paylaşır. Teslim süresini başvurunuzu inceledikten sonra bildiririz.</p>
           </details>
           <details class="faq-item">
-            <summary data-i18n="faq6.q">Paylaştığım bilgiler nasıl kullanılıyor?</summary>
-            <p data-i18n-html="faq6.a">Formda paylaştığınız bilgileri yalnızca sizinle iletişim kurmak ve talep ettiğiniz raporu hazırlamak için kullanırız. Ayrıntılar <a href="privacy.html">Gizlilik Bildirimi</a>'nde yer alır.</p>
+            <summary data-i18n="faq5.q">Paylaştığım bilgiler nasıl kullanılıyor?</summary>
+            <p data-i18n-html="faq5.a">Formda paylaştığınız bilgileri yalnızca sizinle iletişim kurmak ve talep ettiğiniz raporu hazırlamak için kullanırız. Ayrıntılar <a href="privacy.html">Gizlilik Bildirimi</a>'nde yer alır.</p>
           </details>
         </div>
       </div>
@@ -368,6 +426,11 @@
           <p class="eyebrow" data-i18n="contact.eyebrow">İletişim</p>
           <h2 class="section-title" data-i18n="contact.title">Erken erişim listesine katılın</h2>
           <p class="section-intro" data-i18n="contact.text">KORIDOR şu anda geliştirme aşamasında. İlk kullanıcılarımızdan biri olmak ya da bizimle iletişime geçmek için formu doldurun.</p>
+          <aside class="pilot" aria-labelledby="pilot-title">
+            <span class="pilot-badge" data-i18n="pilot.badge">Pilot program</span>
+            <p class="pilot-title" id="pilot-title" data-i18n="pilot.title">İlk 10 şirkete ücretsiz ön rapor</p>
+            <p class="pilot-text" data-i18n="pilot.text">Erken erişim programı kapsamında, başvuran ilk 10 şirket için ilk ön raporu ekibimiz ücretsiz hazırlar. Ön rapor herhangi bir satın alma yükümlülüğü doğurmaz ve sizden ödeme bilgisi istenmez.</p>
+          </aside>
         </div>
 
         <form name="erken-erisim" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="form" id="contact-form">
@@ -400,7 +463,6 @@
             <span data-i18n="form.message">Mesajınız (isteğe bağlı)</span>
             <textarea name="mesaj" rows="4"></textarea>
           </label>
-          <p class="form-note" data-i18n="form.concierge">Erken erişim döneminde ilk raporlar, başvurunuza özel olarak ekibimiz tarafından hazırlanır. Başvurunuzu inceledikten sonra sizinle iletişime geçeriz.</p>
           <label class="consent">
             <input type="checkbox" name="onay" required>
             <span data-i18n-html="form.consent">Kişisel verilerimin <a href="privacy.html">Gizlilik Bildirimi</a> kapsamında işlenmesini kabul ediyorum.</span>
