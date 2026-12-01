@@ -73,22 +73,50 @@
     });
   }
 
-  /* Kaydırırken menüde aktif bölümü vurgula */
-  const links = Array.from(document.querySelectorAll(".nav-link"));
-  const sections = links
-    .map(function (l) { return document.querySelector(l.getAttribute("href")); })
-    .filter(Boolean);
-  if ("IntersectionObserver" in window && sections.length) {
-    const io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          const id = "#" + entry.target.id;
-          links.forEach(function (l) { l.classList.toggle("active", l.getAttribute("href") === id); });
-        }
-      });
-    }, { rootMargin: "-45% 0px -50% 0px" });
-    sections.forEach(function (s) { io.observe(s); });
+  /* Çok sayfalı görünüm: URL hash'ine göre yalnızca ilgili sayfayı göster */
+  const pages = Array.from(document.querySelectorAll(".page"));
+  const navLinks = Array.from(document.querySelectorAll(".nav-link"));
+  const ALIASES = { "": "ana-sayfa", "top": "ana-sayfa", "vizyon": "vizyonumuz", "hedefler": "hedeflerimiz" };
+  const pageIds = pages.map(function (p) { return p.id; });
+
+  function resolve(hash) {
+    let id = decodeURIComponent((hash || "").replace(/^#/, ""));
+    if (ALIASES[id] !== undefined) id = ALIASES[id];
+    if (pageIds.includes(id)) return { page: id, target: null };
+    const el = id && document.getElementById(id);
+    const owner = el && el.closest(".page");
+    if (owner) return { page: owner.id, target: el };
+    return { page: "ana-sayfa", target: null };
   }
+
+  function showPage(initial) {
+    if (!pages.length) return;
+    const r = resolve(location.hash);
+    pages.forEach(function (p) {
+      const on = p.id === r.page;
+      p.classList.toggle("active", on);
+      p.hidden = !on;
+    });
+    navLinks.forEach(function (l) {
+      const on = l.getAttribute("href") === "#" + r.page;
+      l.classList.toggle("active", on);
+      if (on) l.setAttribute("aria-current", "page"); else l.removeAttribute("aria-current");
+    });
+    if (r.target) {
+      r.target.scrollIntoView({ block: "start" });
+    } else {
+      window.scrollTo(0, 0);
+    }
+    if (!initial) {
+      const heading = document.querySelector("#" + r.page + " h1, #" + r.page + " h2");
+      if (heading) {
+        heading.setAttribute("tabindex", "-1");
+        heading.focus({ preventScroll: true });
+      }
+    }
+  }
+  window.addEventListener("hashchange", function () { showPage(false); });
+  showPage(true);
 
   /* Header: kaydırınca arka plan */
   const header = document.querySelector(".site-header");
