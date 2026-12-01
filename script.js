@@ -49,6 +49,7 @@
 
     storeLang(lang);
     window.__koridorLang = lang;
+    document.dispatchEvent(new CustomEvent("koridor:lang", { detail: lang }));
   }
 
   document.querySelectorAll(".lang-switch button").forEach(function (b) {
@@ -119,12 +120,142 @@
           form.reset();
           const formLang = document.getElementById("form-lang");
           if (formLang) formLang.value = window.__koridorLang;
+          const formSector = document.getElementById("form-sector");
+          if (formSector) formSector.value = "";
         })
         .catch(function () {
           status.className = "form-status err";
           status.textContent = dict["form.error"];
         })
         .finally(function () { if (btn) btn.disabled = false; });
+    });
+  }
+
+  /* Ürün önizlemesi: sektör seç → tarama animasyonu → temsili şirket kartları */
+  const demoBody = document.getElementById("demo-body");
+  const chips = Array.from(document.querySelectorAll(".demo-chips .chip"));
+  const demoCta = document.getElementById("demo-cta");
+  const SECTOR_VALUE = { otel: "otel-mobilyasi", ambalaj: "endustriyel-ambalaj", kimya: "yapi-kimyasallari" };
+  const STEP_MS = 520;
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let demoSector = null;
+  let demoRun = 0;
+
+  function t(key) {
+    const dict = I18N[window.__koridorLang] || I18N.tr;
+    return dict[key] !== undefined ? dict[key] : (I18N.tr[key] || "");
+  }
+  function el(tag, cls, text) {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+
+  function renderScan(doneCount) {
+    demoBody.replaceChildren();
+    const wrap = el("div", "demo-scan");
+    const bar = el("div", "demo-progress");
+    const fill = el("span");
+    fill.style.width = Math.round((doneCount / 5) * 100) + "%";
+    bar.appendChild(fill);
+    wrap.appendChild(bar);
+    const list = el("ol", "demo-steps");
+    for (let i = 1; i <= 5; i++) {
+      const state = i <= doneCount ? "done" : (i === doneCount + 1 ? "active" : "");
+      const li = el("li", state);
+      li.appendChild(el("span", "dot"));
+      li.appendChild(el("span", "", t("demo.scan." + i)));
+      list.appendChild(li);
+    }
+    wrap.appendChild(list);
+    demoBody.appendChild(wrap);
+  }
+
+  function updateSummary() {
+    const out = document.getElementById("demo-summary");
+    if (!out) return;
+    out.textContent = demoSector
+      ? t("demo.bar.sector") + ": " + t("demo.s." + demoSector) + " · " + t("demo.bar.count")
+      : t("demo.bar.none");
+  }
+
+  function pill(item) {
+    return el("span", "dpill" + (item.flag ? " flag" : ""), item.text);
+  }
+
+  function renderResults() {
+    const data = (typeof DEMO_DATA !== "undefined") && (DEMO_DATA[window.__koridorLang] || DEMO_DATA.tr);
+    if (!data || !data[demoSector]) return;
+    const sector = data[demoSector];
+    demoBody.replaceChildren();
+
+    const band = el("div", "demo-band");
+    band.appendChild(el("p", "demo-band-label", t("demo.band")));
+    band.appendChild(el("p", "demo-band-text", sector.band));
+    demoBody.appendChild(band);
+
+    const grid = el("div", "demo-cards");
+    sector.companies.forEach(function (c) {
+      const review = c.reg.flag || c.sanc.flag;
+      const card = el("article", "dcard" + (review ? " review" : ""));
+
+      const head = el("header", "dcard-head");
+      const title = el("h3", "", c.name);
+      title.appendChild(el("span", "dcard-code", " · " + c.code));
+      head.appendChild(title);
+      head.appendChild(el("p", "dcard-meta", c.city + " · " + t("demo.founded") + " " + c.year));
+      card.appendChild(head);
+
+      const fit = el("div", "dcard-fit");
+      fit.appendChild(el("p", "dcard-label", t("demo.fit")));
+      fit.appendChild(el("p", "dcard-why", c.fit));
+      card.appendChild(fit);
+
+      const pills = el("div", "dcard-pills");
+      pills.appendChild(pill(c.reg));
+      pills.appendChild(pill(c.sanc));
+      card.appendChild(pills);
+
+      card.appendChild(el("p", "dcard-source", t("demo.src") + " · " + c.date));
+      grid.appendChild(card);
+    });
+    demoBody.appendChild(grid);
+  }
+
+  function runDemo(sector) {
+    demoSector = sector;
+    const run = ++demoRun;
+    chips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.sector === sector ? "true" : "false"); });
+    updateSummary();
+    if (reduceMotion) { renderResults(); return; }
+    demoBody.setAttribute("aria-busy", "true");
+    let done = 0;
+    renderScan(done);
+    (function tick() {
+      setTimeout(function () {
+        if (run !== demoRun) return;
+        done++;
+        if (done < 5) { renderScan(done); tick(); }
+        else { demoBody.removeAttribute("aria-busy"); renderResults(); }
+      }, STEP_MS);
+    })();
+  }
+
+  if (demoBody && chips.length) {
+    chips.forEach(function (c) { c.addEventListener("click", function () { runDemo(c.dataset.sector); }); });
+    document.addEventListener("koridor:lang", function () {
+      updateSummary();
+      if (demoSector && !demoBody.hasAttribute("aria-busy")) renderResults();
+    });
+    updateSummary();
+  }
+  if (demoCta) {
+    demoCta.addEventListener("click", function () {
+      const formSector = document.getElementById("form-sector");
+      if (formSector && demoSector) formSector.value = SECTOR_VALUE[demoSector] || "";
+      const first = document.querySelector('#contact-form input[name="ad-soyad"]');
+      if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 700);
     });
   }
 })();

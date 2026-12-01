@@ -94,7 +94,38 @@ const I18N = {
     "privacy.p3": "Form verileri, web sitemizin barındırma hizmeti olan Netlify'ın (ABD) sunucularında saklanır; bu nedenle verileriniz yurt dışına aktarılır. Verilerinizi, talebiniz sonuçlandıktan ya da erken erişim süreci sona erdikten sonra en geç 12 ay içinde sileriz.",
     "privacy.h4": "Haklarınız",
     "privacy.p4": "KVKK ve GDPR kapsamında verilerinize erişme, düzeltilmesini veya silinmesini isteme haklarına sahipsiniz. Talebinizi ana sayfadaki iletişim formu üzerinden bize iletebilirsiniz.",
-    "privacy.back": "← Ana sayfaya dön"
+    "privacy.back": "← Ana sayfaya dön",
+
+    /* Ürün önizlemesi */
+    "demo.eyebrow": "Ürün Önizlemesi",
+    "demo.title": "Bir sektör seçin, KORIDOR'un nasıl çalışacağını görün",
+    "demo.intro": "Rusya'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Bir sektör seçin; platformun alıcı adaylarını nasıl bulup doğrulayacağını temsili örnek verilerle gösterelim.",
+    "demo.bar.market": "Hedef pazar: Rusya",
+    "demo.bar.sector": "Sektör",
+    "demo.bar.none": "Sektör seçilmedi",
+    "demo.bar.count": "3 aday",
+    "demo.badge": "Temsili örnek çıktı",
+    "demo.pick": "Sektör seçin",
+    "demo.s.otel": "Otel mobilyası",
+    "demo.s.ambalaj": "Endüstriyel ambalaj",
+    "demo.s.kimya": "Yapı kimyasalları",
+    "demo.empty": "Başlamak için yukarıdan bir sektör seçin.",
+    "demo.scan.1": "Rusya'daki alıcı adayları taranıyor",
+    "demo.scan.2": "Ticaret sicili kayıtları kontrol ediliyor",
+    "demo.scan.3": "Sahiplik yapısı çıkarılıyor",
+    "demo.scan.4": "AB, Birleşik Krallık, ABD ve BM yaptırım listeleri kontrol ediliyor",
+    "demo.scan.5": "Kaynaklar ve kontrol tarihleri ekleniyor",
+    "demo.band": "Pazar ve talep özeti",
+    "demo.founded": "Kuruluş",
+    "demo.fit": "Şirketinize neden uygun?",
+    "demo.src": "Kaynak: ticaret sicili, sahiplik kayıtları ve resmi yaptırım listeleri",
+    "demo.full.title": "Tam KORIDOR raporunda ayrıca yer alacak:",
+    "demo.full.1": "Bölgesel pazar büyüklüğü analizi",
+    "demo.full.2": "Dağıtım kanalı haritası",
+    "demo.full.3": "Şirketlerin resmi iletişim bilgileri",
+    "demo.full.4": "Kaynaklı doğrulama ve risk özeti",
+    "demo.cta": "Kendi sektörünüz için ilk raporu talep edin",
+    "demo.note": "Bu önizleme, geliştirilmekte olan ürünün nasıl çalışacağını göstermek için hazırlanmış kurgusal bir örnektir. Gösterilen şirketler ve kontrol sonuçları gerçek değildir."
   },
 
   en: {
@@ -189,7 +220,38 @@ const I18N = {
     "privacy.p3": "Form submissions are stored on the servers of Netlify (USA), our website hosting provider, which means your data is transferred abroad. We delete your data within 12 months after your request is resolved or the early access programme ends.",
     "privacy.h4": "Your rights",
     "privacy.p4": "Under KVKK and the GDPR you have the right to access your data and to ask for it to be corrected or deleted. You can send your request through the contact form on our home page.",
-    "privacy.back": "← Back to home"
+    "privacy.back": "← Back to home",
+
+    /* Ürün önizlemesi */
+    "demo.eyebrow": "Product Preview",
+    "demo.title": "Pick a sector and see how KORIDOR will work",
+    "demo.intro": "Imagine you are a Turkish manufacturer looking for buyers in Russia. Pick a sector and we will show, with representative sample data, how the platform will find and verify potential buyers.",
+    "demo.bar.market": "Target market: Russia",
+    "demo.bar.sector": "Sector",
+    "demo.bar.none": "No sector selected",
+    "demo.bar.count": "3 candidates",
+    "demo.badge": "Representative sample output",
+    "demo.pick": "Choose a sector",
+    "demo.s.otel": "Hotel furniture",
+    "demo.s.ambalaj": "Industrial packaging",
+    "demo.s.kimya": "Construction chemicals",
+    "demo.empty": "Pick a sector above to start.",
+    "demo.scan.1": "Searching for potential buyers in Russia",
+    "demo.scan.2": "Checking trade registry records",
+    "demo.scan.3": "Mapping the ownership structure",
+    "demo.scan.4": "Screening against EU, UK, US and UN sanctions lists",
+    "demo.scan.5": "Adding sources and check dates",
+    "demo.band": "Market & demand summary",
+    "demo.founded": "Est.",
+    "demo.fit": "Why it fits your company",
+    "demo.src": "Source: trade registry, ownership records and official sanctions lists",
+    "demo.full.title": "The full KORIDOR report will also include:",
+    "demo.full.1": "Regional market size analysis",
+    "demo.full.2": "Distribution channel map",
+    "demo.full.3": "Official company contact details",
+    "demo.full.4": "Sourced verification and risk summary",
+    "demo.cta": "Request the first report for your sector",
+    "demo.note": "This preview is a fictional example showing how the product, which is in development, will work. The companies and check results shown are not real."
   },
 
   ru: {
@@ -284,6 +346,524 @@ const I18N = {
     "privacy.p3": "Данные формы хранятся на серверах Netlify (США) — хостинг-провайдера нашего сайта, поэтому ваши данные передаются за рубеж. Мы удаляем ваши данные не позднее чем через 12 месяцев после выполнения запроса или окончания программы раннего доступа.",
     "privacy.h4": "Ваши права",
     "privacy.p4": "В соответствии с KVKK и GDPR вы имеете право на доступ к своим данным, их исправление или удаление. Отправить запрос можно через форму обратной связи на главной странице.",
-    "privacy.back": "← Вернуться на главную"
+    "privacy.back": "← Вернуться на главную",
+
+    /* Ürün önizlemesi */
+    "demo.eyebrow": "Предпросмотр продукта",
+    "demo.title": "Выберите отрасль и посмотрите, как будет работать KORIDOR",
+    "demo.intro": "Представьте, что вы турецкий производитель и ищете покупателей в России. Выберите отрасль, и мы на условных данных покажем, как платформа будет находить и проверять потенциальных покупателей.",
+    "demo.bar.market": "Целевой рынок: Россия",
+    "demo.bar.sector": "Отрасль",
+    "demo.bar.none": "Отрасль не выбрана",
+    "demo.bar.count": "3 кандидата",
+    "demo.badge": "Условный пример отчёта",
+    "demo.pick": "Выберите отрасль",
+    "demo.s.otel": "Гостиничная мебель",
+    "demo.s.ambalaj": "Промышленная упаковка",
+    "demo.s.kimya": "Строительная химия",
+    "demo.empty": "Чтобы начать, выберите отрасль выше.",
+    "demo.scan.1": "Поиск потенциальных покупателей в России",
+    "demo.scan.2": "Проверка данных торгового реестра",
+    "demo.scan.3": "Анализ структуры собственности",
+    "demo.scan.4": "Проверка по санкционным спискам ЕС, Великобритании, США и ООН",
+    "demo.scan.5": "Добавление источников и дат проверки",
+    "demo.band": "Сводка по рынку и спросу",
+    "demo.founded": "Основана в",
+    "demo.fit": "Почему подходит вашей компании",
+    "demo.src": "Источник: торговый реестр, сведения о собственниках и официальные санкционные списки",
+    "demo.full.title": "Полный отчёт KORIDOR также будет включать:",
+    "demo.full.1": "Анализ объёма регионального рынка",
+    "demo.full.2": "Карта каналов дистрибуции",
+    "demo.full.3": "Официальные контактные данные компаний",
+    "demo.full.4": "Сводка проверки и рисков со ссылками на источники",
+    "demo.cta": "Запросить первый отчёт для вашей отрасли",
+    "demo.note": "Этот предпросмотр — вымышленный пример, показывающий, как будет работать продукт, который сейчас находится в разработке. Показанные компании и результаты проверок не являются реальными."
+  }
+};
+
+/* Ürün önizlemesi için temsili örnek veri (kurgusal şirketler; gerçek değildir) */
+const DEMO_DATA = {
+  "tr": {
+    "otel": {
+      "band": "Örnek taramada adaylar Moskova, Soçi ve Kazan'da yoğunlaşıyor; öne çıkan kanallar otel projeleri, yenileme yüklenicileri ve HoReCa dağıtımı.",
+      "companies": [
+        {
+          "name": "Moskova Otel Mobilyası İthalatçısı",
+          "code": "Örnek A",
+          "city": "Moskova",
+          "year": 2012,
+          "fit": "Otel zincirleri ve müteahhitler için ithal sabit mobilya tedarik ediyor; otel ve konut projelerine üretim yapan bir ihracatçı için doğrudan kanal.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Soçi Otel Yenileme Yüklenicisi",
+          "code": "Örnek B",
+          "city": "Soçi",
+          "year": 2016,
+          "fit": "Kıyı bölgesindeki otel yenileme projelerinde ana yüklenici; mobilya ve dekorasyon alımını proje bazında doğrudan yapıyor.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Üst grup incelemesi gerekli",
+            "flag": true
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Kazan Mobilya Distribütörü",
+          "code": "Örnek C",
+          "city": "Kazan",
+          "year": 2019,
+          "fit": "Bölgedeki otel ve restoranlara bayi ağı üzerinden mobilya dağıtıyor ve yeni tedarikçi arıyor; HoReCa ürün gamı için uygun bir dağıtım ortağı.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        }
+      ]
+    },
+    "ambalaj": {
+      "band": "Örnek taramada adaylar Krasnodar, St. Petersburg ve Novosibirsk'te; öne çıkan kanallar doğrudan üretici alımı, toptan dağıtım ve sözleşmeli paketleme.",
+      "companies": [
+        {
+          "name": "Krasnodar Gıda Üreticisi",
+          "code": "Örnek A",
+          "city": "Krasnodar",
+          "year": 2009,
+          "fit": "Kendi üretim hattı için düzenli olarak oluklu koli ve streç film alan bir son kullanıcı; aracısız ve tekrarlayan sipariş potansiyeli.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "29.11.2026"
+        },
+        {
+          "name": "St. Petersburg Ambalaj Distribütörü",
+          "code": "Örnek B",
+          "city": "St. Petersburg",
+          "year": 2017,
+          "fit": "Kuzeybatı bölgesindeki gıda ve kozmetik üreticilerine toptan esnek ve kâğıt ambalaj satıyor; geniş bir müşteri tabanına tek noktadan erişim.",
+          "reg": {
+            "text": "Sicil: Adres değişikliği incelenmeli",
+            "flag": true
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Novosibirsk Paketleme ve Depolama Şirketi",
+          "code": "Örnek C",
+          "city": "Novosibirsk",
+          "year": 2014,
+          "fit": "Sibirya'da müşterileri adına depolama ve paketleme yapıyor; ambalaj malzemesini toplu satın alıyor.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "27.11.2026"
+        }
+      ]
+    },
+    "kimya": {
+      "band": "Örnek taramada adaylar Yekaterinburg, Moskova bölgesi ve Nijniy Novgorod'da; öne çıkan kanallar müteahhit satışı, konut projeleri ve yapı market perakendesi.",
+      "companies": [
+        {
+          "name": "Ural Bölgesi Yapı Distribütörü",
+          "code": "Örnek A",
+          "city": "Yekaterinburg",
+          "year": 2011,
+          "fit": "Ural bölgesindeki müteahhitlere depo ve saha satışıyla su yalıtımı ve yapıştırıcı dağıtıyor; ürün gamını genişletiyor.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "29.11.2026"
+        },
+        {
+          "name": "Moskova Bölgesi Konut Yüklenicisi",
+          "code": "Örnek B",
+          "city": "Moskova bölgesi",
+          "year": 2015,
+          "fit": "Toplu konut projelerinde beton katkısı ve harç kullanıyor; proje bazında doğrudan alım yapan bir son kullanıcı.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Üst grup incelemesi gerekli",
+            "flag": true
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Nijniy Novgorod Yapı Market Tedarikçisi",
+          "code": "Örnek C",
+          "city": "Nijniy Novgorod",
+          "year": 2018,
+          "fit": "Bölgesel yapı market zincirlerine özel markalı ürün tedarik ediyor; private label üretimi yapan ihracatçılar için bir kanal.",
+          "reg": {
+            "text": "Sicil: Aktif",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Yaptırım: Eşleşme yok",
+            "flag": false
+          },
+          "date": "27.11.2026"
+        }
+      ]
+    }
+  },
+  "en": {
+    "otel": {
+      "band": "In this sample, candidates cluster in Moscow, Sochi and Kazan; the leading channels are hotel projects, renovation contractors and HoReCa distribution.",
+      "companies": [
+        {
+          "name": "Moscow Hotel Furniture Importer",
+          "code": "Sample A",
+          "city": "Moscow",
+          "year": 2012,
+          "fit": "Supplies imported fitted furniture to hotel chains and contractors; a direct channel for exporters producing for hotel and residential projects.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "28 Nov 2026"
+        },
+        {
+          "name": "Sochi Hotel Renovation Contractor",
+          "code": "Sample B",
+          "city": "Sochi",
+          "year": 2016,
+          "fit": "Main contractor on coastal hotel renovations, buying furniture and fit-out directly on a project basis.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Parent group review needed",
+            "flag": true
+          },
+          "date": "27 Nov 2026"
+        },
+        {
+          "name": "Kazan Furniture Distributor",
+          "code": "Sample C",
+          "city": "Kazan",
+          "year": 2019,
+          "fit": "Distributes furniture to hotels and restaurants through a dealer network and is looking for new suppliers; a fitting distribution partner for HoReCa ranges.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "28 Nov 2026"
+        }
+      ]
+    },
+    "ambalaj": {
+      "band": "In this sample, candidates are in Krasnodar, St Petersburg and Novosibirsk; the leading channels are direct manufacturer purchasing, wholesale distribution and contract packing.",
+      "companies": [
+        {
+          "name": "Krasnodar Food Manufacturer",
+          "code": "Sample A",
+          "city": "Krasnodar",
+          "year": 2009,
+          "fit": "An end user that regularly buys corrugated boxes and stretch film for its own production line; potential for direct, repeat orders.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "29 Nov 2026"
+        },
+        {
+          "name": "St Petersburg Packaging Distributor",
+          "code": "Sample B",
+          "city": "St Petersburg",
+          "year": 2017,
+          "fit": "Sells flexible and paper packaging wholesale to food and cosmetics producers in the North-West; one point of access to a broad customer base.",
+          "reg": {
+            "text": "Registry: Address changes to review",
+            "flag": true
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "28 Nov 2026"
+        },
+        {
+          "name": "Novosibirsk Packing & Warehousing Company",
+          "code": "Sample C",
+          "city": "Novosibirsk",
+          "year": 2014,
+          "fit": "Provides warehousing and packing for clients in Siberia and buys packaging materials in bulk.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "27 Nov 2026"
+        }
+      ]
+    },
+    "kimya": {
+      "band": "In this sample, candidates are in Yekaterinburg, the Moscow Region and Nizhny Novgorod; the leading channels are contractor sales, housing projects and DIY retail.",
+      "companies": [
+        {
+          "name": "Urals Building Materials Distributor",
+          "code": "Sample A",
+          "city": "Yekaterinburg",
+          "year": 2011,
+          "fit": "Distributes waterproofing and adhesives to contractors in the Urals through warehouse and site sales, and is expanding its range.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "29 Nov 2026"
+        },
+        {
+          "name": "Moscow Region Residential Contractor",
+          "code": "Sample B",
+          "city": "Moscow Region",
+          "year": 2015,
+          "fit": "Uses concrete admixtures and mortars in large housing projects; an end user buying directly per project.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Parent group review needed",
+            "flag": true
+          },
+          "date": "28 Nov 2026"
+        },
+        {
+          "name": "Nizhny Novgorod DIY Retail Supplier",
+          "code": "Sample C",
+          "city": "Nizhny Novgorod",
+          "year": 2018,
+          "fit": "Supplies private-label products to regional DIY chains; a channel for exporters that manufacture private label.",
+          "reg": {
+            "text": "Registry: Active",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Sanctions: No match",
+            "flag": false
+          },
+          "date": "27 Nov 2026"
+        }
+      ]
+    }
+  },
+  "ru": {
+    "otel": {
+      "band": "В этом примере кандидаты сосредоточены в Москве, Сочи и Казани; основные каналы — гостиничные проекты, подрядчики по реновации и дистрибуция HoReCa.",
+      "companies": [
+        {
+          "name": "Московский импортёр гостиничной мебели",
+          "code": "Пример А",
+          "city": "Москва",
+          "year": 2012,
+          "fit": "Поставляет импортную встроенную мебель гостиничным сетям и подрядчикам; прямой канал для экспортёров, работающих на гостиничные и жилые проекты.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Сочинский подрядчик по реновации гостиниц",
+          "code": "Пример Б",
+          "city": "Сочи",
+          "year": 2016,
+          "fit": "Генеральный подрядчик в проектах реновации гостиниц на побережье; закупает мебель и отделку напрямую под каждый проект.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Нужна проверка материнской группы",
+            "flag": true
+          },
+          "date": "27.11.2026"
+        },
+        {
+          "name": "Казанский дистрибьютор мебели",
+          "code": "Пример В",
+          "city": "Казань",
+          "year": 2019,
+          "fit": "Поставляет мебель гостиницам и ресторанам региона через дилерскую сеть и ищет новых поставщиков; подходящий дистрибьютор для линеек HoReCa.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        }
+      ]
+    },
+    "ambalaj": {
+      "band": "В этом примере кандидаты находятся в Краснодаре, Санкт-Петербурге и Новосибирске; основные каналы — прямые закупки производителей, оптовая дистрибуция и контрактная фасовка.",
+      "companies": [
+        {
+          "name": "Краснодарский производитель продуктов питания",
+          "code": "Пример А",
+          "city": "Краснодар",
+          "year": 2009,
+          "fit": "Конечный потребитель, регулярно закупающий гофрокоробы и стретч-плёнку для собственной линии; потенциал прямых повторных заказов.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "29.11.2026"
+        },
+        {
+          "name": "Петербургский дистрибьютор упаковки",
+          "code": "Пример Б",
+          "city": "Санкт-Петербург",
+          "year": 2017,
+          "fit": "Оптом продаёт гибкую и бумажную упаковку производителям продуктов питания и косметики Северо-Запада; единая точка доступа к широкой клиентской базе.",
+          "reg": {
+            "text": "Реестр: проверить смену адреса",
+            "flag": true
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Новосибирская компания по фасовке и хранению",
+          "code": "Пример В",
+          "city": "Новосибирск",
+          "year": 2014,
+          "fit": "Оказывает услуги хранения и фасовки для клиентов в Сибири и закупает упаковочные материалы оптом.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "27.11.2026"
+        }
+      ]
+    },
+    "kimya": {
+      "band": "В этом примере кандидаты находятся в Екатеринбурге, Московской области и Нижнем Новгороде; основные каналы — продажи подрядчикам, жилищные проекты и строительная розница.",
+      "companies": [
+        {
+          "name": "Уральский дистрибьютор стройматериалов",
+          "code": "Пример А",
+          "city": "Екатеринбург",
+          "year": 2011,
+          "fit": "Поставляет гидроизоляцию и клеевые составы подрядчикам Урала через склад и прямые продажи на объекты; расширяет ассортимент.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "29.11.2026"
+        },
+        {
+          "name": "Подмосковный застройщик жилья",
+          "code": "Пример Б",
+          "city": "Московская область",
+          "year": 2015,
+          "fit": "Использует добавки для бетона и растворы в проектах массовой жилой застройки; конечный потребитель с прямыми закупками под проект.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Нужна проверка материнской группы",
+            "flag": true
+          },
+          "date": "28.11.2026"
+        },
+        {
+          "name": "Нижегородский поставщик строительной розницы",
+          "code": "Пример В",
+          "city": "Нижний Новгород",
+          "year": 2018,
+          "fit": "Поставляет продукцию под собственной торговой маркой в региональные сети строительных магазинов; канал для экспортёров, производящих private label.",
+          "reg": {
+            "text": "Реестр: действующая",
+            "flag": false
+          },
+          "sanc": {
+            "text": "Санкции: совпадений нет",
+            "flag": false
+          },
+          "date": "27.11.2026"
+        }
+      ]
+    }
   }
 };
