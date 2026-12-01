@@ -49,6 +49,7 @@
 
     storeLang(lang);
     window.__koridorLang = lang;
+    document.dispatchEvent(new CustomEvent("koridor:lang", { detail: lang }));
   }
 
   document.querySelectorAll(".lang-switch button").forEach(function (b) {
@@ -119,12 +120,124 @@
           form.reset();
           const formLang = document.getElementById("form-lang");
           if (formLang) formLang.value = window.__koridorLang;
+          const formSector = document.getElementById("form-sector");
+          if (formSector) formSector.value = "";
         })
         .catch(function () {
           status.className = "form-status err";
           status.textContent = dict["form.error"];
         })
         .finally(function () { if (btn) btn.disabled = false; });
+    });
+  }
+
+  /* Ürün önizlemesi: sektör seç → tarama animasyonu → temsili şirket kartları */
+  const demoBody = document.getElementById("demo-body");
+  const chips = Array.from(document.querySelectorAll(".demo-chips .chip"));
+  const demoCta = document.getElementById("demo-cta");
+  const SECTOR_VALUE = { otel: "otel-mobilyasi", ambalaj: "endustriyel-ambalaj", kimya: "yapi-kimyasallari" };
+  const STEP_MS = 520;
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let demoSector = null;
+  let demoRun = 0;
+
+  function t(key) {
+    const dict = I18N[window.__koridorLang] || I18N.tr;
+    return dict[key] !== undefined ? dict[key] : (I18N.tr[key] || "");
+  }
+  function el(tag, cls, text) {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+
+  function renderScan(doneCount) {
+    demoBody.replaceChildren();
+    const wrap = el("div", "demo-scan");
+    const bar = el("div", "demo-progress");
+    const fill = el("span");
+    fill.style.width = Math.round((doneCount / 5) * 100) + "%";
+    bar.appendChild(fill);
+    wrap.appendChild(bar);
+    const list = el("ol", "demo-steps");
+    for (let i = 1; i <= 5; i++) {
+      const state = i <= doneCount ? "done" : (i === doneCount + 1 ? "active" : "");
+      const li = el("li", state);
+      li.appendChild(el("span", "dot"));
+      li.appendChild(el("span", "", t("demo.scan." + i)));
+      list.appendChild(li);
+    }
+    wrap.appendChild(list);
+    demoBody.appendChild(wrap);
+  }
+
+  function row(dl, label, value, flag) {
+    const d = el("div", flag ? "flag" : "");
+    d.appendChild(el("dt", "", label));
+    d.appendChild(el("dd", "", value));
+    dl.appendChild(d);
+  }
+
+  function renderResults() {
+    const data = (typeof DEMO_DATA !== "undefined") && (DEMO_DATA[window.__koridorLang] || DEMO_DATA.tr);
+    if (!data || !data[demoSector]) return;
+    demoBody.replaceChildren();
+    demoBody.appendChild(el("p", "demo-results-title", t("demo.results") + " · " + t("demo.s." + demoSector)));
+    const grid = el("div", "demo-cards");
+    data[demoSector].forEach(function (c) {
+      const review = c.regFlag || c.sancFlag;
+      const card = el("article", "dcard");
+      const head = el("header", "dcard-head");
+      const titles = el("div");
+      titles.appendChild(el("h3", "", c.name));
+      titles.appendChild(el("p", "dcard-type", c.type));
+      head.appendChild(titles);
+      head.appendChild(el("span", "dcard-badge", t("demo.badge")));
+      card.appendChild(head);
+      const dl = el("dl", "dcard-rows");
+      row(dl, t("demo.f.why"), c.why);
+      row(dl, t("demo.f.reg"), c.reg, c.regFlag);
+      row(dl, t("demo.f.own"), c.own);
+      row(dl, t("demo.f.sanc"), c.sanc, c.sancFlag);
+      row(dl, t("demo.f.src"), t("demo.src") + " · " + c.date);
+      card.appendChild(dl);
+      card.appendChild(el("p", "dcard-status " + (review ? "review" : "ok"), t(review ? "demo.st.review" : "demo.st.ok")));
+      grid.appendChild(card);
+    });
+    demoBody.appendChild(grid);
+  }
+
+  function runDemo(sector) {
+    demoSector = sector;
+    const run = ++demoRun;
+    chips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.sector === sector ? "true" : "false"); });
+    if (reduceMotion) { renderResults(); return; }
+    demoBody.setAttribute("aria-busy", "true");
+    let done = 0;
+    renderScan(done);
+    (function tick() {
+      setTimeout(function () {
+        if (run !== demoRun) return;
+        done++;
+        if (done < 5) { renderScan(done); tick(); }
+        else { demoBody.removeAttribute("aria-busy"); renderResults(); }
+      }, STEP_MS);
+    })();
+  }
+
+  if (demoBody && chips.length) {
+    chips.forEach(function (c) { c.addEventListener("click", function () { runDemo(c.dataset.sector); }); });
+    document.addEventListener("koridor:lang", function () {
+      if (demoSector && !demoBody.hasAttribute("aria-busy")) renderResults();
+    });
+  }
+  if (demoCta) {
+    demoCta.addEventListener("click", function () {
+      const formSector = document.getElementById("form-sector");
+      if (formSector && demoSector) formSector.value = SECTOR_VALUE[demoSector] || "";
+      const first = document.querySelector('#contact-form input[name="ad-soyad"]');
+      if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 700);
     });
   }
 })();

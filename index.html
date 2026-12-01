@@ -110,7 +110,42 @@
       </div>
     </section>
 
-    <!-- 2. HAKKIMIZDA -->
+    <!-- 2. ÜRÜN ÖNİZLEMESİ (temsili örnek veri) -->
+    <section class="section demo" id="onizleme">
+      <div class="container">
+        <p class="eyebrow" data-i18n="demo.eyebrow">Ürün Önizlemesi</p>
+        <h2 class="section-title" data-i18n="demo.title">Bir sektör seçin, KORIDOR'un nasıl çalışacağını görün</h2>
+        <p class="section-intro" data-i18n="demo.intro">Rusya'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Bir sektör seçin; platformun alıcı adaylarını nasıl bulup doğrulayacağını temsili örnek verilerle gösterelim.</p>
+
+        <div class="demo-box">
+          <div class="demo-head">
+            <div class="demo-pick">
+              <p class="demo-label" id="demo-pick-label" data-i18n="demo.pick">Sektör seçin</p>
+              <div class="demo-chips" role="group" aria-labelledby="demo-pick-label">
+                <button type="button" class="chip" data-sector="otel" aria-pressed="false" data-i18n="demo.s.otel">Otel mobilyası</button>
+                <button type="button" class="chip" data-sector="ambalaj" aria-pressed="false" data-i18n="demo.s.ambalaj">Endüstriyel ambalaj</button>
+                <button type="button" class="chip" data-sector="kimya" aria-pressed="false" data-i18n="demo.s.kimya">Yapı kimyasalları</button>
+              </div>
+            </div>
+            <span class="demo-badge" data-i18n="demo.badge">Temsili örnek veri</span>
+          </div>
+
+          <div class="demo-body" id="demo-body" aria-live="polite">
+            <p class="demo-empty" data-i18n="demo.empty">Başlamak için yukarıdan bir sektör seçin.</p>
+          </div>
+
+          <div class="demo-foot">
+            <a href="#iletisim" class="btn btn-solid" id="demo-cta">
+              <span data-i18n="demo.cta">Kendi sektörünüz için erken erişim talep edin</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <p class="demo-note" data-i18n="demo.note">Bu önizleme, geliştirilmekte olan ürünün nasıl çalışacağını göstermek için hazırlanmış kurgusal bir örnektir. Gösterilen şirketler ve kontrol sonuçları gerçek değildir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HAKKIMIZDA -->
     <section class="section" id="hakkimizda">
       <div class="container two-col">
         <div>
@@ -146,7 +181,7 @@
       </div>
     </section>
 
-    <!-- 3. VİZYONUMUZ (MİSYON + VİZYON) -->
+    <!-- 4. VİZYONUMUZ (MİSYON + VİZYON) -->
     <section class="section section-alt" id="vizyon">
       <div class="container">
         <p class="eyebrow" data-i18n="vision.eyebrow">Vizyonumuz</p>
@@ -164,7 +199,7 @@
       </div>
     </section>
 
-    <!-- 4. HEDEFLERİMİZ -->
+    <!-- 5. HEDEFLERİMİZ -->
     <section class="section" id="hedefler">
       <div class="container">
         <p class="eyebrow" data-i18n="goals.eyebrow">Hedeflerimiz</p>
@@ -204,7 +239,7 @@
       </div>
     </section>
 
-    <!-- 5. İLETİŞİM / ERKEN ERİŞİM FORMU -->
+    <!-- 6. İLETİŞİM / ERKEN ERİŞİM FORMU -->
     <section class="section section-alt" id="iletisim">
       <div class="container two-col">
         <div>
@@ -216,6 +251,7 @@
         <form name="erken-erisim" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="form" id="contact-form">
           <input type="hidden" name="form-name" value="erken-erisim">
           <input type="hidden" name="dil" id="form-lang" value="tr">
+          <input type="hidden" name="ornek-sektor" id="form-sector" value="">
           <p class="hidden-field"><label>Bu alanı boş bırakın: <input name="bot-field"></label></p>
 
           <label class="field">

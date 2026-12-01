@@ -94,7 +94,34 @@ const I18N = {
     "privacy.p3": "Form verileri, web sitemizin barındırma hizmeti olan Netlify'ın (ABD) sunucularında saklanır; bu nedenle verileriniz yurt dışına aktarılır. Verilerinizi, talebiniz sonuçlandıktan ya da erken erişim süreci sona erdikten sonra en geç 12 ay içinde sileriz.",
     "privacy.h4": "Haklarınız",
     "privacy.p4": "KVKK ve GDPR kapsamında verilerinize erişme, düzeltilmesini veya silinmesini isteme haklarına sahipsiniz. Talebinizi ana sayfadaki iletişim formu üzerinden bize iletebilirsiniz.",
-    "privacy.back": "← Ana sayfaya dön"
+    "privacy.back": "← Ana sayfaya dön",
+
+    /* Ürün önizlemesi */
+    "demo.eyebrow": "Ürün Önizlemesi",
+    "demo.title": "Bir sektör seçin, KORIDOR'un nasıl çalışacağını görün",
+    "demo.intro": "Rusya'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Bir sektör seçin; platformun alıcı adaylarını nasıl bulup doğrulayacağını temsili örnek verilerle gösterelim.",
+    "demo.pick": "Sektör seçin",
+    "demo.s.otel": "Otel mobilyası",
+    "demo.s.ambalaj": "Endüstriyel ambalaj",
+    "demo.s.kimya": "Yapı kimyasalları",
+    "demo.empty": "Başlamak için yukarıdan bir sektör seçin.",
+    "demo.scan.1": "Rusya'daki alıcı adayları taranıyor",
+    "demo.scan.2": "Ticaret sicili kayıtları kontrol ediliyor",
+    "demo.scan.3": "Sahiplik yapısı çıkarılıyor",
+    "demo.scan.4": "AB, Birleşik Krallık, ABD ve BM yaptırım listeleri kontrol ediliyor",
+    "demo.scan.5": "Kaynaklar ve kontrol tarihleri ekleniyor",
+    "demo.results": "Örnek sonuç: 3 alıcı adayı",
+    "demo.badge": "Temsili örnek veri",
+    "demo.f.why": "Neden aday?",
+    "demo.f.reg": "Kayıt durumu",
+    "demo.f.own": "Sahiplik özeti",
+    "demo.f.sanc": "Yaptırım kontrolü",
+    "demo.f.src": "Kaynak ve tarih",
+    "demo.src": "Ticaret sicili ve resmi yaptırım listeleri",
+    "demo.st.ok": "Belirgin risk bulunmadı",
+    "demo.st.review": "Manuel inceleme gerekli",
+    "demo.cta": "Kendi sektörünüz için erken erişim talep edin",
+    "demo.note": "Bu önizleme, geliştirilmekte olan ürünün nasıl çalışacağını göstermek için hazırlanmış kurgusal bir örnektir. Gösterilen şirketler ve kontrol sonuçları gerçek değildir."
   },
 
   en: {
@@ -189,7 +216,34 @@ const I18N = {
     "privacy.p3": "Form submissions are stored on the servers of Netlify (USA), our website hosting provider, which means your data is transferred abroad. We delete your data within 12 months after your request is resolved or the early access programme ends.",
     "privacy.h4": "Your rights",
     "privacy.p4": "Under KVKK and the GDPR you have the right to access your data and to ask for it to be corrected or deleted. You can send your request through the contact form on our home page.",
-    "privacy.back": "← Back to home"
+    "privacy.back": "← Back to home",
+
+    /* Ürün önizlemesi */
+    "demo.eyebrow": "Product Preview",
+    "demo.title": "Pick a sector and see how KORIDOR will work",
+    "demo.intro": "Imagine you are a Turkish manufacturer looking for buyers in Russia. Pick a sector and we will show, with representative sample data, how the platform will find and verify potential buyers.",
+    "demo.pick": "Choose a sector",
+    "demo.s.otel": "Hotel furniture",
+    "demo.s.ambalaj": "Industrial packaging",
+    "demo.s.kimya": "Construction chemicals",
+    "demo.empty": "Pick a sector above to start.",
+    "demo.scan.1": "Searching for potential buyers in Russia",
+    "demo.scan.2": "Checking trade registry records",
+    "demo.scan.3": "Mapping the ownership structure",
+    "demo.scan.4": "Screening against EU, UK, US and UN sanctions lists",
+    "demo.scan.5": "Adding sources and check dates",
+    "demo.results": "Sample result: 3 potential buyers",
+    "demo.badge": "Representative sample data",
+    "demo.f.why": "Why a candidate?",
+    "demo.f.reg": "Registration status",
+    "demo.f.own": "Ownership summary",
+    "demo.f.sanc": "Sanctions check",
+    "demo.f.src": "Source and date",
+    "demo.src": "Trade registry and official sanctions lists",
+    "demo.st.ok": "No significant risk found",
+    "demo.st.review": "Manual review required",
+    "demo.cta": "Request early access for your sector",
+    "demo.note": "This preview is a fictional example showing how the product, which is in development, will work. The companies and check results shown are not real."
   },
 
   ru: {
@@ -284,6 +338,358 @@ const I18N = {
     "privacy.p3": "Данные формы хранятся на серверах Netlify (США) — хостинг-провайдера нашего сайта, поэтому ваши данные передаются за рубеж. Мы удаляем ваши данные не позднее чем через 12 месяцев после выполнения запроса или окончания программы раннего доступа.",
     "privacy.h4": "Ваши права",
     "privacy.p4": "В соответствии с KVKK и GDPR вы имеете право на доступ к своим данным, их исправление или удаление. Отправить запрос можно через форму обратной связи на главной странице.",
-    "privacy.back": "← Вернуться на главную"
+    "privacy.back": "← Вернуться на главную",
+
+    /* Ürün önizlemesi */
+    "demo.eyebrow": "Предпросмотр продукта",
+    "demo.title": "Выберите отрасль и посмотрите, как будет работать KORIDOR",
+    "demo.intro": "Представьте, что вы турецкий производитель и ищете покупателей в России. Выберите отрасль, и мы на условных данных покажем, как платформа будет находить и проверять потенциальных покупателей.",
+    "demo.pick": "Выберите отрасль",
+    "demo.s.otel": "Гостиничная мебель",
+    "demo.s.ambalaj": "Промышленная упаковка",
+    "demo.s.kimya": "Строительная химия",
+    "demo.empty": "Чтобы начать, выберите отрасль выше.",
+    "demo.scan.1": "Поиск потенциальных покупателей в России",
+    "demo.scan.2": "Проверка данных торгового реестра",
+    "demo.scan.3": "Анализ структуры собственности",
+    "demo.scan.4": "Проверка по санкционным спискам ЕС, Великобритании, США и ООН",
+    "demo.scan.5": "Добавление источников и дат проверки",
+    "demo.results": "Пример результата: 3 потенциальных покупателя",
+    "demo.badge": "Условные данные",
+    "demo.f.why": "Почему в списке?",
+    "demo.f.reg": "Статус регистрации",
+    "demo.f.own": "Собственники",
+    "demo.f.sanc": "Санкционная проверка",
+    "demo.f.src": "Источник и дата",
+    "demo.src": "Торговый реестр и официальные санкционные списки",
+    "demo.st.ok": "Явных рисков не выявлено",
+    "demo.st.review": "Требуется ручная проверка",
+    "demo.cta": "Запросить ранний доступ для вашей отрасли",
+    "demo.note": "Этот предпросмотр — вымышленный пример, показывающий, как будет работать продукт, который сейчас находится в разработке. Показанные компании и результаты проверок не являются реальными."
+  }
+};
+
+/* Ürün önizlemesi için temsili örnek veri (kurgusal şirketler; gerçek değildir) */
+const DEMO_DATA = {
+  "tr": {
+    "otel": [
+      {
+        "name": "Örnek Şirket A",
+        "type": "Otel projeleri için mobilya ithalatçısı · Moskova",
+        "why": "Otel ve konut projelerine sabit mobilya tedarik ediyor.",
+        "reg": "Aktif · 2012'den beri kayıtlı",
+        "regFlag": false,
+        "own": "İki gerçek kişi ortak",
+        "sanc": "Şirket ve ortakları için eşleşme yok",
+        "sancFlag": false,
+        "date": "28.11.2026"
+      },
+      {
+        "name": "Örnek Şirket B",
+        "type": "Otel yenileme yüklenicisi · Soçi",
+        "why": "Kıyı bölgesindeki otel yenileme projelerinde ana yüklenici.",
+        "reg": "Aktif · 2016'dan beri kayıtlı",
+        "regFlag": false,
+        "own": "Bir holding şirketinin %100 iştiraki",
+        "sanc": "Holding ortaklarından biri için olası isim benzerliği",
+        "sancFlag": true,
+        "date": "27.11.2026"
+      },
+      {
+        "name": "Örnek Şirket C",
+        "type": "Mobilya distribütörü · Kazan",
+        "why": "Bölgedeki otel ve restoranlara mobilya dağıtıyor.",
+        "reg": "Aktif · 2019'dan beri kayıtlı",
+        "regFlag": false,
+        "own": "Tek ortak, gerçek kişi",
+        "sanc": "Şirket ve ortakları için eşleşme yok",
+        "sancFlag": false,
+        "date": "28.11.2026"
+      }
+    ],
+    "ambalaj": [
+      {
+        "name": "Örnek Şirket A",
+        "type": "Gıda üreticisi · Krasnodar",
+        "why": "Kendi üretim hattı için oluklu koli ve streç film satın alıyor.",
+        "reg": "Aktif · 2009'dan beri kayıtlı",
+        "regFlag": false,
+        "own": "Üç gerçek kişi ortak",
+        "sanc": "Şirket ve ortakları için eşleşme yok",
+        "sancFlag": false,
+        "date": "29.11.2026"
+      },
+      {
+        "name": "Örnek Şirket B",
+        "type": "Ambalaj malzemeleri distribütörü · St. Petersburg",
+        "why": "Kuzeybatı bölgesindeki gıda ve kozmetik üreticilerine ambalaj satıyor.",
+        "reg": "Aktif · kayıtlı adres son 12 ayda 3 kez değişti",
+        "regFlag": true,
+        "own": "Tek ortak; aynı zamanda genel müdür",
+        "sanc": "Şirket ve ortakları için eşleşme yok",
+        "sancFlag": false,
+        "date": "28.11.2026"
+      },
+      {
+        "name": "Örnek Şirket C",
+        "type": "Sözleşmeli paketleme ve depolama şirketi · Novosibirsk",
+        "why": "Müşterileri adına ürün paketleme hizmeti veriyor.",
+        "reg": "Aktif · 2014'ten beri kayıtlı",
+        "regFlag": false,
+        "own": "Yabancı bir şirket %51 ortak; sahiplik zinciri izlendi",
+        "sanc": "Şirket ve ortakları için eşleşme yok",
+        "sancFlag": false,
+        "date": "27.11.2026"
+      }
+    ],
+    "kimya": [
+      {
+        "name": "Örnek Şirket A",
+        "type": "İnşaat malzemeleri distribütörü · Yekaterinburg",
+        "why": "Ural bölgesindeki müteahhitlere su yalıtımı ve yapıştırıcı ürünleri dağıtıyor.",
+        "reg": "Aktif · 2011'den beri kayıtlı",
+        "regFlag": false,
+        "own": "İki gerçek kişi ortak",
+        "sanc": "Şirket ve ortakları için eşleşme yok",
+        "sancFlag": false,
+        "date": "29.11.2026"
+      },
+      {
+        "name": "Örnek Şirket B",
+        "type": "Konut projesi yüklenicisi · Moskova bölgesi",
+        "why": "Toplu konut projelerinde beton katkısı ve harç kullanıyor.",
+        "reg": "Aktif · 2015'ten beri kayıtlı",
+        "regFlag": false,
+        "own": "Bir holding şirketinin iştiraki",
+        "sanc": "Ana şirket yöneticilerinden biri için kısmi isim eşleşmesi",
+        "sancFlag": true,
+        "date": "28.11.2026"
+      },
+      {
+        "name": "Örnek Şirket C",
+        "type": "Yapı market zincirine tedarikçi · Nijniy Novgorod",
+        "why": "Bölgesel yapı marketlere özel markalı ürün tedarik ediyor.",
+        "reg": "Aktif · 2018'den beri kayıtlı",
+        "regFlag": false,
+        "own": "Tek ortak, gerçek kişi",
+        "sanc": "Şirket ve ortakları için eşleşme yok",
+        "sancFlag": false,
+        "date": "27.11.2026"
+      }
+    ]
+  },
+  "en": {
+    "otel": [
+      {
+        "name": "Sample Company A",
+        "type": "Furniture importer for hotel projects · Moscow",
+        "why": "Supplies fitted furniture to hotel and residential projects.",
+        "reg": "Active · registered since 2012",
+        "regFlag": false,
+        "own": "Two individual shareholders",
+        "sanc": "No match for the company or its owners",
+        "sancFlag": false,
+        "date": "28 Nov 2026"
+      },
+      {
+        "name": "Sample Company B",
+        "type": "Hotel renovation contractor · Sochi",
+        "why": "Main contractor on coastal hotel renovation projects.",
+        "reg": "Active · registered since 2016",
+        "regFlag": false,
+        "own": "100% subsidiary of a holding company",
+        "sanc": "Possible name similarity for one of the holding's owners",
+        "sancFlag": true,
+        "date": "27 Nov 2026"
+      },
+      {
+        "name": "Sample Company C",
+        "type": "Furniture distributor · Kazan",
+        "why": "Distributes furniture to hotels and restaurants in the region.",
+        "reg": "Active · registered since 2019",
+        "regFlag": false,
+        "own": "Single owner, an individual",
+        "sanc": "No match for the company or its owners",
+        "sancFlag": false,
+        "date": "28 Nov 2026"
+      }
+    ],
+    "ambalaj": [
+      {
+        "name": "Sample Company A",
+        "type": "Food manufacturer · Krasnodar",
+        "why": "Buys corrugated boxes and stretch film for its own production line.",
+        "reg": "Active · registered since 2009",
+        "regFlag": false,
+        "own": "Three individual shareholders",
+        "sanc": "No match for the company or its owners",
+        "sancFlag": false,
+        "date": "29 Nov 2026"
+      },
+      {
+        "name": "Sample Company B",
+        "type": "Packaging materials distributor · St Petersburg",
+        "why": "Sells packaging to food and cosmetics producers in the North-West.",
+        "reg": "Active · registered address changed 3 times in the last 12 months",
+        "regFlag": true,
+        "own": "Single owner who is also the general director",
+        "sanc": "No match for the company or its owners",
+        "sancFlag": false,
+        "date": "28 Nov 2026"
+      },
+      {
+        "name": "Sample Company C",
+        "type": "Contract packaging and warehousing company · Novosibirsk",
+        "why": "Packs products on behalf of its clients.",
+        "reg": "Active · registered since 2014",
+        "regFlag": false,
+        "own": "A foreign company owns 51%; ownership chain traced",
+        "sanc": "No match for the company or its owners",
+        "sancFlag": false,
+        "date": "27 Nov 2026"
+      }
+    ],
+    "kimya": [
+      {
+        "name": "Sample Company A",
+        "type": "Building materials distributor · Yekaterinburg",
+        "why": "Distributes waterproofing and adhesive products to contractors in the Urals.",
+        "reg": "Active · registered since 2011",
+        "regFlag": false,
+        "own": "Two individual shareholders",
+        "sanc": "No match for the company or its owners",
+        "sancFlag": false,
+        "date": "29 Nov 2026"
+      },
+      {
+        "name": "Sample Company B",
+        "type": "Residential developer · Moscow Region",
+        "why": "Uses concrete admixtures and mortars in large housing projects.",
+        "reg": "Active · registered since 2015",
+        "regFlag": false,
+        "own": "Subsidiary of a holding company",
+        "sanc": "Partial name match for one of the parent company's directors",
+        "sancFlag": true,
+        "date": "28 Nov 2026"
+      },
+      {
+        "name": "Sample Company C",
+        "type": "Supplier to a DIY store chain · Nizhny Novgorod",
+        "why": "Supplies private-label products to regional DIY stores.",
+        "reg": "Active · registered since 2018",
+        "regFlag": false,
+        "own": "Single owner, an individual",
+        "sanc": "No match for the company or its owners",
+        "sancFlag": false,
+        "date": "27 Nov 2026"
+      }
+    ]
+  },
+  "ru": {
+    "otel": [
+      {
+        "name": "Условная компания А",
+        "type": "Импортёр мебели для гостиничных проектов · Москва",
+        "why": "Поставляет встроенную мебель для гостиничных и жилых проектов.",
+        "reg": "Действующая · зарегистрирована с 2012 года",
+        "regFlag": false,
+        "own": "Два физических лица",
+        "sanc": "Совпадений по компании и собственникам нет",
+        "sancFlag": false,
+        "date": "28.11.2026"
+      },
+      {
+        "name": "Условная компания Б",
+        "type": "Подрядчик по реновации гостиниц · Сочи",
+        "why": "Генеральный подрядчик в проектах реновации гостиниц на побережье.",
+        "reg": "Действующая · зарегистрирована с 2016 года",
+        "regFlag": false,
+        "own": "100% дочерняя компания холдинга",
+        "sanc": "Возможное совпадение имени у одного из собственников холдинга",
+        "sancFlag": true,
+        "date": "27.11.2026"
+      },
+      {
+        "name": "Условная компания В",
+        "type": "Дистрибьютор мебели · Казань",
+        "why": "Поставляет мебель гостиницам и ресторанам региона.",
+        "reg": "Действующая · зарегистрирована с 2019 года",
+        "regFlag": false,
+        "own": "Единственный участник — физическое лицо",
+        "sanc": "Совпадений по компании и собственникам нет",
+        "sancFlag": false,
+        "date": "28.11.2026"
+      }
+    ],
+    "ambalaj": [
+      {
+        "name": "Условная компания А",
+        "type": "Производитель продуктов питания · Краснодар",
+        "why": "Закупает гофрокоробы и стретч-плёнку для собственной производственной линии.",
+        "reg": "Действующая · зарегистрирована с 2009 года",
+        "regFlag": false,
+        "own": "Три физических лица",
+        "sanc": "Совпадений по компании и собственникам нет",
+        "sancFlag": false,
+        "date": "29.11.2026"
+      },
+      {
+        "name": "Условная компания Б",
+        "type": "Дистрибьютор упаковочных материалов · Санкт-Петербург",
+        "why": "Продаёт упаковку производителям продуктов питания и косметики Северо-Запада.",
+        "reg": "Действующая · юридический адрес менялся 3 раза за последние 12 месяцев",
+        "regFlag": true,
+        "own": "Единственный участник, он же генеральный директор",
+        "sanc": "Совпадений по компании и собственникам нет",
+        "sancFlag": false,
+        "date": "28.11.2026"
+      },
+      {
+        "name": "Условная компания В",
+        "type": "Компания по контрактной упаковке и хранению · Новосибирск",
+        "why": "Оказывает услуги по упаковке продукции для своих клиентов.",
+        "reg": "Действующая · зарегистрирована с 2014 года",
+        "regFlag": false,
+        "own": "51% принадлежит иностранной компании; цепочка владения прослежена",
+        "sanc": "Совпадений по компании и собственникам нет",
+        "sancFlag": false,
+        "date": "27.11.2026"
+      }
+    ],
+    "kimya": [
+      {
+        "name": "Условная компания А",
+        "type": "Дистрибьютор стройматериалов · Екатеринбург",
+        "why": "Поставляет гидроизоляцию и клеевые составы подрядчикам Урала.",
+        "reg": "Действующая · зарегистрирована с 2011 года",
+        "regFlag": false,
+        "own": "Два физических лица",
+        "sanc": "Совпадений по компании и собственникам нет",
+        "sancFlag": false,
+        "date": "29.11.2026"
+      },
+      {
+        "name": "Условная компания Б",
+        "type": "Застройщик жилых проектов · Московская область",
+        "why": "Использует добавки для бетона и растворы в проектах массовой жилой застройки.",
+        "reg": "Действующая · зарегистрирована с 2015 года",
+        "regFlag": false,
+        "own": "Дочерняя компания холдинга",
+        "sanc": "Частичное совпадение имени у одного из руководителей материнской компании",
+        "sancFlag": true,
+        "date": "28.11.2026"
+      },
+      {
+        "name": "Условная компания В",
+        "type": "Поставщик сети строительных магазинов · Нижний Новгород",
+        "why": "Поставляет продукцию под собственной торговой маркой в региональные строительные магазины.",
+        "reg": "Действующая · зарегистрирована с 2018 года",
+        "regFlag": false,
+        "own": "Единственный участник — физическое лицо",
+        "sanc": "Совпадений по компании и собственникам нет",
+        "sancFlag": false,
+        "date": "27.11.2026"
+      }
+    ]
   }
 };
