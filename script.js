@@ -102,8 +102,12 @@
       l.classList.toggle("active", on);
       if (on) l.setAttribute("aria-current", "page"); else l.removeAttribute("aria-current");
     });
-    if (r.target) {
-      r.target.scrollIntoView({ block: "start" });
+    const summary = document.getElementById("ornek-ozet");
+    const wantSummary = summary && r.target === summary;
+    if (summary && summary.open && !wantSummary) summary.close();
+    const scrollTarget = wantSummary ? document.getElementById("rapor") : r.target;
+    if (scrollTarget) {
+      scrollTarget.scrollIntoView({ block: "start" });
     } else {
       window.scrollTo(0, 0);
     }
@@ -114,8 +118,30 @@
         heading.focus({ preventScroll: true });
       }
     }
+    if (wantSummary && !summary.open && typeof summary.showModal === "function") summary.showModal();
   }
   window.addEventListener("hashchange", function () { showPage(false); });
+
+  /* Örnek yönetici özeti penceresi: kapatınca adres Hakkımızda'ya döner */
+  const summaryDlg = document.getElementById("ornek-ozet");
+  if (summaryDlg) {
+    summaryDlg.addEventListener("close", function () {
+      if (location.hash === "#ornek-ozet") history.replaceState(null, "", "#hakkimizda");
+    });
+    summaryDlg.addEventListener("click", function (e) { if (e.target === summaryDlg) summaryDlg.close(); });
+    const closeBtn = document.getElementById("close-summary");
+    if (closeBtn) closeBtn.addEventListener("click", function () { summaryDlg.close(); });
+  }
+
+  /* "Size nasıl yardımcı olabiliriz?" kartları: formdaki ihtiyaç alanını önceden seç */
+  document.querySelectorAll(".help-card[data-need]").forEach(function (card) {
+    card.addEventListener("click", function () {
+      const need = document.getElementById("form-need");
+      if (need) need.value = card.dataset.need;
+      const first = document.querySelector('#contact-form input[name="ad-soyad"]');
+      if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 300);
+    });
+  });
   showPage(true);
 
   /* Header: kaydırınca arka plan */

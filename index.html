@@ -167,6 +167,38 @@
       </div>
     </section>
 
+    <!-- SİZE NASIL YARDIMCI OLABİLİRİZ? -->
+    <section class="section section-alt" id="yardim">
+      <div class="container">
+        <div class="two-col ed-head">
+          <div class="ed-left">
+            <p class="eyebrow" data-i18n="help.eyebrow">Nereden başlamalı?</p>
+            <h2 class="section-title" data-i18n="help.title">Size nasıl yardımcı olabiliriz?</h2>
+          </div>
+        </div>
+        <div class="help-grid">
+          <a class="help-card" href="#iletisim" data-need="yeni-alici">
+            <span class="help-num">01</span>
+            <h3 data-i18n="help1.t">Yeni alıcı veya distribütör adayları arıyorum</h3>
+            <p data-i18n="help1.d">Ürününüze uygun, kaydı aktif şirketlerden oluşan kaynaklı bir kısa liste.</p>
+            <span class="help-action"><span data-i18n="help1.a">Başvuru formuna geç</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="help-card" href="#iletisim" data-need="sirket-dogrulama">
+            <span class="help-num">02</span>
+            <h3 data-i18n="help2.t">Görüştüğüm şirketin sicil, ortaklık ve yaptırım durumunu kontrol etmek istiyorum</h3>
+            <p data-i18n="help2.d">Tek bir şirket için resmi kaynaklara dayanan doğrulama.</p>
+            <span class="help-action"><span data-i18n="help2.a">Doğrulama talep et</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="help-card" href="#ornek-ozet">
+            <span class="help-num">03</span>
+            <h3 data-i18n="help3.t">Örnek yönetici özeti yapısını incelemek istiyorum</h3>
+            <p data-i18n="help3.d">Bir KORIDOR raporunun ilk sayfasının nasıl kurgulandığını görün.</p>
+            <span class="help-action"><span data-i18n="help3.a">Örneği incele</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     </div>
 
     <div class="page" id="hakkimizda" data-page="hakkimizda">
@@ -344,8 +376,68 @@
           <p class="rep-format" data-i18n-html="rep.format"><strong>Teslim formatı:</strong> Yönetici özeti + kaynaklı şirket kartları · Türkçe, İngilizce ve Rusça; ekibinizle kolayca paylaşılabilir yapı.</p>
           </div>
         </div>
+        <div class="rep-sample">
+          <a href="#ornek-ozet" class="btn btn-outline" id="open-summary">
+            <span data-i18n="rep.sample">Örnek yönetici özeti yapısını incele</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
       </div>
     </section>
+
+    <!-- ÖRNEK YÖNETİCİ ÖZETİ (temsili yapı) -->
+    <dialog class="summary" id="ornek-ozet" aria-labelledby="sum-title">
+      <div class="summary-doc">
+        <div class="summary-top">
+          <span class="summary-badge" data-i18n="sum.badge">Temsili örnek yapıdır</span>
+          <button type="button" class="summary-close" id="close-summary"><span data-i18n="sum.close">Kapat</span> ✕</button>
+        </div>
+        <h2 class="summary-title" id="sum-title" data-i18n="sum.title">Yönetici Özeti</h2>
+        <p class="summary-meta" data-i18n="sum.meta">Sektör: Yapı kimyasalları · Hedef pazar: Rusya · Hazırlayan: KORIDOR</p>
+        <p class="summary-note" data-i18n="sum.note">Rakam alanları bilerek boş bırakılmıştır; gerçek raporda kaynaklı değerler yer alır.</p>
+
+        <h3 class="summary-h" data-i18n="sum.s1">1. Pazar: ayna veri özeti</h3>
+        <dl class="summary-metrics">
+          <div><dt data-i18n="sum.m1.l">Türkiye'nin Rusya'ya ihracatı (ürün grubu, son 3 yıl)</dt><dd><span class="ph">XX,X</span> mn $ <sup>[1]</sup></dd></div>
+          <div><dt data-i18n="sum.m2.l">Rusya'nın ithalatı, ortak ülke beyanlarından (ayna veri)</dt><dd><span class="ph">XX,X</span> mn $ <sup>[2]</sup></dd></div>
+          <div><dt data-i18n="sum.m3.l">Başlıca tedarikçi ülkeler</dt><dd><span class="ph" data-i18n="sum.m3.v">Ülke A · Ülke B · Ülke C</span> <sup>[2]</sup></dd></div>
+        </dl>
+
+        <h3 class="summary-h" data-i18n="sum.s2">2. Aday değerlendirme matrisi</h3>
+        <div class="summary-table-wrap">
+          <table class="summary-table">
+            <thead><tr><th data-i18n="sum.h.cand">Aday</th><th data-i18n="sum.h.fit">Ürün uygunluğu</th><th data-i18n="sum.h.chan">Satış kanalı</th><th><span data-i18n="sum.h.reg">Sicil</span> <sup>[3]</sup></th><th><span data-i18n="sum.h.sanc">Yaptırım</span> <sup>[4]</sup></th><th data-i18n="sum.h.next">Önerilen adım</th></tr></thead>
+            <tbody>
+              <tr><td class="cand" data-i18n="sum.a.name">Ural Bölgesi Yapı Distribütörü · Örnek A</td><td data-i18n="sum.a.fit">Yüksek</td><td data-i18n="sum.a.chan">Müteahhit satışı ve depo</td><td class="ok" data-i18n="sum.a.reg">Aktif</td><td class="ok" data-i18n="sum.a.sanc">Eşleşme yok</td><td data-i18n="sum.a.next">Kısa listeye al, ilk görüşmeyi planla</td></tr>
+              <tr class="flag"><td class="cand" data-i18n="sum.b.name">Moskova Bölgesi Konut Yüklenicisi · Örnek B</td><td data-i18n="sum.b.fit">Orta</td><td data-i18n="sum.b.chan">Doğrudan proje alımı</td><td class="ok" data-i18n="sum.b.reg">Aktif</td><td class="warn" data-i18n="sum.b.sanc">Üst grup incelemesi gerekli</td><td data-i18n="sum.b.next">İnceleme tamamlanmadan ticari görüşmeyi ilerletme</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="summary-h" data-i18n="sum.s3">3. Temel bulgular</h3>
+        <ul class="summary-findings">
+          <li data-i18n="sum.f1">Örnek A ürün gamınızla doğrudan örtüşüyor; sicil ve yaptırım kontrollerinde belirgin risk bulunmadı.</li>
+          <li class="warn" data-i18n="sum.f2">Örnek B'nin ana şirket yöneticilerinden birinde kısmi isim eşleşmesi var; bulgu gizlenmedi ve manuel inceleme gerekiyor.</li>
+          <li data-i18n="sum.f3">Bulgular hukuki görüş değildir; sözleşme öncesinde hukuk danışmanınızla değerlendirin.</li>
+        </ul>
+
+        <h3 class="summary-h" data-i18n="sum.s4">Kaynak izlenebilirliği</h3>
+        <ol class="summary-sources">
+          <li data-i18n="sum.src1">TÜİK dış ticaret istatistikleri · dönem ve erişim tarihi</li>
+          <li data-i18n="sum.src2">UN Comtrade, ortak ülke beyanları · dönem ve erişim tarihi</li>
+          <li data-i18n="sum.src3">Rusya ticaret sicili (EGRUL) kayıtları · kontrol: 29.11.2026</li>
+          <li data-i18n="sum.src4">AB, Birleşik Krallık (OFSI), ABD (OFAC) ve BM yaptırım listeleri · kontrol: 28.11.2026</li>
+        </ol>
+
+        <div class="summary-foot">
+          <p data-i18n="sum.disclaimer">Kurgusal örnektir; gösterilen şirketler ve bulgular gerçek değildir.</p>
+          <a href="#iletisim" class="btn btn-solid" id="summary-cta">
+            <span data-i18n="sum.cta">Kendi sektörünüz için ilk ön raporu talep edin</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </dialog>
 
     </div>
 
@@ -455,6 +547,10 @@
                         <p class="pilot-title" id="pilot-title" data-i18n="pilot.title">İlk 10 şirkete ücretsiz ön rapor</p>
                         <p class="pilot-text" data-i18n="pilot.text">Erken erişim programı kapsamında, başvuran ilk 10 şirket için ilk ön raporu ekibimiz ücretsiz hazırlar. Ön rapor herhangi bir satın alma yükümlülüğü doğurmaz ve sizden ödeme bilgisi istenmez.</p>
                       </aside>
+            <aside class="scope accent-line" aria-labelledby="scope-title">
+              <p class="scope-title" id="scope-title" data-i18n="scope.title">Kapsam sınırlarımız</p>
+              <p class="scope-text" data-i18n="scope.text">KORIDOR, yaptırım listelerindeki şirketlerle ticaret yolu arayan veya yaptırımları aşmaya yönelik danışmanlık bekleyen talepleri kabul etmez. Yalnızca yürürlükteki mevzuata uygun ve şeffaf ticaret yapmayı amaçlayan şirketlerle çalışırız.</p>
+            </aside>
             <div class="faq-block" id="sss">
               <p class="eyebrow" data-i18n="faq.eyebrow">Sık Sorulan Sorular</p>
               <h3 class="faq-heading" data-i18n="faq.title">Merak edilenler</h3>
@@ -510,6 +606,15 @@
                 </select>
               </label>
               <label class="field">
+                <span data-i18n="form.need">Öncelikli ihtiyacınız nedir?</span>
+                <select name="oncelikli-ihtiyac" id="form-need" required>
+                  <option value="" disabled selected data-i18n="form.need.ph">Seçin</option>
+                  <option value="yeni-alici" data-i18n="form.need.alici">Yeni alıcı veya distribütör adayları bulmak</option>
+                  <option value="sirket-dogrulama" data-i18n="form.need.dogrulama">Görüştüğüm bir şirketi doğrulamak (sicil, ortaklık, yaptırım)</option>
+                  <option value="pazar-arastirmasi" data-i18n="form.need.pazar">Pazar araştırması yapmak</option>
+                </select>
+              </label>
+              <label class="field">
                 <span data-i18n="form.message">Mesajınız (isteğe bağlı)</span>
                 <textarea name="mesaj" rows="4"></textarea>
               </label>
@@ -533,15 +638,34 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="container footer-grid">
       <div class="footer-brand">
         <img src="assets/logo.png" alt="KORIDOR" class="footer-logo">
         <p data-i18n="footer.tag">Türkiye ile Rusya arasında ticaretin güvenilir koridoru.</p>
       </div>
-      <div class="footer-meta">
-        <a href="privacy.html" data-i18n="footer.privacy">Gizlilik Bildirimi</a>
-        <p data-i18n="footer.rights">© 2026 KORIDOR. Tüm hakları saklıdır.</p>
+      <nav class="footer-col" aria-labelledby="footer-pages">
+        <p class="footer-head" id="footer-pages" data-i18n="footer.pages">Sayfalar</p>
+        <ul class="footer-links">
+            <li><a href="#ana-sayfa" data-i18n="nav.home">Ana Sayfa</a></li>
+            <li><a href="#hakkimizda" data-i18n="nav.about">Hakkımızda</a></li>
+            <li><a href="#vizyonumuz" data-i18n="nav.vision">Vizyonumuz</a></li>
+            <li><a href="#hedeflerimiz" data-i18n="nav.goals">Hedeflerimiz</a></li>
+            <li><a href="#iletisim" data-i18n="nav.contact">İletişim</a></li>
+            <li><a href="privacy.html" data-i18n="footer.privacy">Gizlilik Bildirimi</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <p class="footer-head" data-i18n="footer.lang">Dil</p>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="tr">TR</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ru">RU</button>
+        </div>
       </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-disclaimer" data-i18n="footer.disclaimer">KORIDOR bir pazar araştırması ve şirket doğrulama hizmetidir; hukuki danışmanlık, finansal aracılık veya lojistik hizmeti sunmaz. Raporlar karar desteği amaçlıdır ve hukuki görüş yerine geçmez.</p>
+      <p class="footer-rights" data-i18n="footer.rights">© 2026 KORIDOR. Tüm hakları saklıdır.</p>
     </div>
   </footer>
 
