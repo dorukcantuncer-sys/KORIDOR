@@ -153,18 +153,9 @@ const I18N = {
     "rep4.i3": "<strong>Denetlenebilir kaynaklar:</strong> Her bulgunun yanında resmi kaynak bağlantısı ve kontrol tarihi; ekibinizle ve hukuk danışmanınızla kolayca paylaşılabilir",
     "rep.format": "<strong>Teslim formatı:</strong> Yönetici özeti + kaynaklı şirket kartları · Türkçe, İngilizce ve Rusça; ekibinizle kolayca paylaşılabilir yapı.",
 
-    /* Kaynak şeridi, Kimler için, Neden KORIDOR, SSS, pilot program */
-    "src.label": "Raporlarda kullanılan resmi kaynaklar",
-    "src.1": "TÜİK",
-    "src.2": "UN Comtrade",
-    "src.3": "Resmi ticaret sicilleri (EGRUL dahil)",
-    "src.4": "AB yaptırım listesi",
-    "src.5": "UK OFSI",
-    "src.6": "US OFAC",
-    "src.7": "BM Güvenlik Konseyi yaptırım listesi",
-    "src.note": "Bağımsız kamu kaynaklarıdır; KORIDOR bu kurumlarla bağlantılı değildir ve onlar tarafından onaylanmamıştır.",
+    /* Kimler için, Neden KORIDOR, SSS, pilot program */
     "who.eyebrow": "Kimler İçin?",
-    "who.title": "Türkiye–Rusya ticaretinde doğru ortağı arayan şirketler için",
+    "who.title": "Türkiye ile Rusya arasındaki ticarette doğru ortağı arayan şirketler için",
     "who.pain": "Zorluk",
     "who.out": "KORIDOR ile",
     "who1.t": "Üreticiler ve ihracatçılar",
@@ -356,18 +347,9 @@ const I18N = {
     "rep4.i3": "<strong>Auditable sources:</strong> An official source link and check date next to every finding, easy to share with your team and legal adviser",
     "rep.format": "<strong>Delivery format:</strong> Executive summary + sourced company cards · in Turkish, English and Russian, easy to share with your team.",
 
-    /* Kaynak şeridi, Kimler için, Neden KORIDOR, SSS, pilot program */
-    "src.label": "Official sources used in our reports",
-    "src.1": "TurkStat (TÜİK)",
-    "src.2": "UN Comtrade",
-    "src.3": "Official trade registries (incl. EGRUL)",
-    "src.4": "EU sanctions list",
-    "src.5": "UK OFSI",
-    "src.6": "US OFAC",
-    "src.7": "UN Security Council sanctions list",
-    "src.note": "These are independent public sources; KORIDOR is not affiliated with or endorsed by these institutions.",
+    /* Kimler için, Neden KORIDOR, SSS, pilot program */
     "who.eyebrow": "Who It's For",
-    "who.title": "For companies looking for the right partner in Türkiye–Russia trade",
+    "who.title": "For companies looking for the right partner in trade between Türkiye and Russia",
     "who.pain": "Challenge",
     "who.out": "With KORIDOR",
     "who1.t": "Manufacturers and exporters",
@@ -559,16 +541,7 @@ const I18N = {
     "rep4.i3": "<strong>Проверяемые источники:</strong> ссылка на официальный источник и дата проверки для каждого результата; удобно передать команде и юристу",
     "rep.format": "<strong>Формат отчёта:</strong> резюме для руководства + карточки компаний со ссылками на источники · на турецком, английском и русском языках, удобно передать команде.",
 
-    /* Kaynak şeridi, Kimler için, Neden KORIDOR, SSS, pilot program */
-    "src.label": "Официальные источники, используемые в отчётах",
-    "src.1": "TÜİK (Турецкий статистический институт)",
-    "src.2": "UN Comtrade",
-    "src.3": "Официальные торговые реестры (включая ЕГРЮЛ)",
-    "src.4": "Санкционный список ЕС",
-    "src.5": "UK OFSI",
-    "src.6": "US OFAC",
-    "src.7": "Санкционный список Совета Безопасности ООН",
-    "src.note": "Это независимые открытые источники; KORIDOR не связан с этими организациями и не одобрен ими.",
+    /* Kimler için, Neden KORIDOR, SSS, pilot program */
     "who.eyebrow": "Для кого",
     "who.title": "Для компаний, которые ищут надёжного партнёра в торговле между Турцией и Россией",
     "who.pain": "Задача",

@@ -235,7 +235,6 @@ img { display: block; max-width: 100%; }
   .demo-head, .demo-body { padding-left: 16px; padding-right: 16px; }
   .demo-band { flex-direction: column; gap: 6px; }
   .why-col { padding: 22px 20px; }
-  .sources-list li + li::before { margin: 0 10px; }
   .demo-full { margin: 0 16px; padding: 18px; }
   .demo-full .btn { width: 100%; justify-content: center; }
   .demo-note { padding: 16px 16px 20px; }
@@ -301,15 +300,6 @@ img { display: block; max-width: 100%; }
   .rep-panel { padding: 26px 22px; }
   .rep-format { margin: 0 22px 24px; }
 }
-
-/* ---------- Resmi kaynak şeridi ---------- */
-.sources { border-top: 1px solid var(--line); background: rgba(255,255,255,0.012); }
-.sources-inner { padding-top: 26px; padding-bottom: 24px; display: grid; gap: 12px; }
-.sources-label { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--text-faint); }
-.sources-list { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; }
-.sources-list li { font-size: 14px; font-weight: 500; letter-spacing: .01em; color: #c3cbe0; }
-.sources-list li + li::before { content: "·"; margin: 0 14px; color: var(--text-faint); font-weight: 400; }
-.sources-note { font-size: 11.5px; color: var(--text-faint); }
 
 /* ---------- Neden KORIDOR ---------- */
 .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 16px; }
