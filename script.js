@@ -367,11 +367,6 @@
     const sector = data[demoSector];
     demoBody.replaceChildren();
 
-    const band = el("div", "demo-band");
-    band.appendChild(el("p", "demo-band-label", t("demo.band")));
-    band.appendChild(el("p", "demo-band-text", sector.band));
-    demoBody.appendChild(band);
-
     const grid = el("div", "demo-cards");
     sector.companies.forEach(function (c) {
       const review = c.reg.flag || c.sanc.flag;
