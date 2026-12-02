@@ -146,7 +146,7 @@ img { display: block; max-width: 100%; }
 .stat { padding: 32px 28px; display: flex; flex-direction: column; gap: 8px; }
 .stat:first-child { padding-left: 0; }
 .stat + .stat { border-left: 1px solid var(--line); }
-.stat-value { font-family: var(--serif); font-size: clamp(44px, 5vw, 64px); font-weight: 400; line-height: 1.05; letter-spacing: -0.01em; padding-left: 18px; border-left: 2px solid var(--accent); }
+.stat-value { font-family: "Inter", system-ui, sans-serif; font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1; font-size: clamp(40px, 4.6vw, 58px); font-weight: 300; line-height: 1.05; letter-spacing: -0.025em; padding-left: 18px; border-left: 2px solid var(--accent); }
 .stat-label { font-size: 14px; color: var(--text-dim); padding-left: 20px; }
 .source-note { font-size: 12px; color: var(--text-faint); margin-top: 12px; }
 
@@ -191,9 +191,6 @@ img { display: block; max-width: 100%; }
 .demo-steps li.done .dot::after { content: ""; position: absolute; left: 4px; top: 1px; width: 3px; height: 7px; border: solid #050a24; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 @keyframes demo-spin { to { transform: rotate(360deg); } }
 
-.demo-band { display: flex; align-items: baseline; gap: 16px; padding: 14px 18px; margin-bottom: 18px; border-radius: 2px; border: 1px solid rgba(142,166,236,0.22); background: linear-gradient(90deg, rgba(36,87,214,0.14), rgba(36,87,214,0.03)); animation: demo-in .3s ease both; }
-.demo-band-label { flex-shrink: 0; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #aebff2; }
-.demo-band-text { font-size: 14px; color: #e6eaf5; line-height: 1.5; }
 
 .demo-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .dcard { border: 1px solid rgba(255,255,255,0.09); border-radius: 2px; background: rgba(5,10,36,0.6); padding: 22px; display: flex; flex-direction: column; gap: 18px; animation: demo-in .35s ease both; transition: border-color .2s; }
@@ -236,14 +233,13 @@ img { display: block; max-width: 100%; }
   .app-summary { order: 3; flex-basis: 100%; white-space: normal; }
   .app-dots { margin-right: auto; }
   .demo-head, .demo-body { padding-left: 16px; padding-right: 16px; }
-  .demo-band { flex-direction: column; gap: 6px; }
   .why-col { padding: 22px 20px; }
   .demo-full { margin: 0 16px; padding: 18px; }
   .demo-full .btn { width: 100%; justify-content: center; }
   .demo-note { padding: 16px 16px 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .dcard, .demo-band, .demo-steps li.active .dot { animation: none; }
+  .dcard, .demo-steps li.active .dot { animation: none; }
 }
 
 /* ---------- Kimler için ---------- */
