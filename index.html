@@ -165,62 +165,44 @@
             <h2 class="section-title" data-i18n="demo.title">Bir sektör seçin, KORIDOR'un nasıl çalışacağını görün</h2>
           </div>
           <div class="ed-right">
-            <p class="section-intro" data-i18n="demo.intro">Rusya veya Azerbaycan'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Akış kendiliğinden oynar; dilediğiniz an bir pazar, sektör veya şirket seçerek kontrolü alabilirsiniz.</p>
+            <p class="section-intro" data-i18n="demo.intro">Rusya veya Azerbaycan'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Bir pazar ve sektör seçin; aday şirketlerin özetini soldaki listeden inceleyin.</p>
           </div>
         </div>
 
-        <div class="demo-box app-frame" id="demo-app">
-          <div class="app-bar">
-            <span class="app-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <p class="app-summary"><span id="demo-market">Hedef pazar: Rusya</span><span class="sep" aria-hidden="true">/</span><span id="demo-summary">Sektör seçilmedi</span></p>
-            <button type="button" class="demo-replay" id="demo-replay" data-i18n="demo.replay">Tekrar oynat ↻</button>
-            <span class="demo-badge" data-i18n="demo.badge">Temsili örnek çıktı</span>
-          </div>
-
-          <div class="demo-head demo-head-market">
-            <p class="demo-label" id="demo-market-label" data-i18n="demo.market">Hedef pazar</p>
-            <div class="demo-chips demo-markets" role="group" aria-labelledby="demo-market-label">
-              <button type="button" class="chip" data-market="ru" aria-pressed="true" data-i18n="demo.mk.ru">Rusya</button>
-              <button type="button" class="chip" data-market="az" aria-pressed="false" data-i18n="demo.mk.az">Azerbaycan</button>
+        <div class="sim" id="demo-app">
+          <div class="sim-top">
+            <div class="sim-controls">
+              <div class="sim-group">
+                <p class="sim-label" id="demo-market-label" data-i18n="demo.market">Hedef pazar</p>
+                <div class="sim-tabs demo-markets" role="group" aria-labelledby="demo-market-label">
+                  <button type="button" class="sim-tab" data-market="ru" aria-pressed="true" data-i18n="demo.mk.ru">Rusya</button>
+                  <button type="button" class="sim-tab" data-market="az" aria-pressed="false" data-i18n="demo.mk.az">Azerbaycan</button>
+                </div>
+              </div>
+              <div class="sim-group">
+                <p class="sim-label" id="demo-pick-label" data-i18n="demo.pick">Sektör</p>
+                <div class="sim-tabs demo-sectors" role="group" aria-labelledby="demo-pick-label">
+                  <button type="button" class="sim-tab" data-sector="otel" aria-pressed="false" data-i18n="demo.s.otel">Otel mobilyası</button>
+                  <button type="button" class="sim-tab" data-sector="ambalaj" aria-pressed="false" data-i18n="demo.s.ambalaj">Endüstriyel ambalaj</button>
+                  <button type="button" class="sim-tab" data-sector="kimya" aria-pressed="true" data-i18n="demo.s.kimya">Yapı kimyasalları</button>
+                </div>
+              </div>
             </div>
+            <p class="sim-badge"><span class="sim-dot" aria-hidden="true"></span><span data-i18n="demo.badge">Temsili örnek çıktı</span></p>
           </div>
 
-          <div class="demo-head">
-            <p class="demo-label" id="demo-pick-label" data-i18n="demo.pick">Sektör seçin</p>
-            <div class="demo-chips" role="group" aria-labelledby="demo-pick-label">
-              <button type="button" class="chip" data-sector="otel" aria-pressed="false" data-i18n="demo.s.otel">Otel mobilyası</button>
-              <button type="button" class="chip" data-sector="ambalaj" aria-pressed="false" data-i18n="demo.s.ambalaj">Endüstriyel ambalaj</button>
-              <button type="button" class="chip" data-sector="kimya" aria-pressed="false" data-i18n="demo.s.kimya">Yapı kimyasalları</button>
-            </div>
+          <div class="sim-body" id="demo-body" aria-live="polite">
+            <p class="sim-empty" data-i18n="demo.empty">Başlamak için yukarıdan bir sektör seçin.</p>
           </div>
 
-          <div class="demo-query">
-            <span class="demo-query-label" data-i18n="demo.query.label">Sorgu</span>
-            <p class="demo-query-text" id="demo-query"><span class="demo-caret" aria-hidden="true"></span></p>
-          </div>
-          <p class="demo-auto" id="demo-auto" hidden data-i18n="demo.autoplay">Otomatik gösterim · kontrolü almak için herhangi bir seçeneğe tıklayın</p>
-
-          <div class="demo-body" id="demo-body" aria-live="polite">
-            <p class="demo-empty" data-i18n="demo.empty">Başlamak için yukarıdan bir sektör seçin.</p>
-          </div>
-
-          <div class="demo-full">
-            <div class="demo-full-info">
-              <p class="demo-full-title" data-i18n="demo.full.title">Tam KORIDOR raporunda ayrıca yer alacak:</p>
-              <ul class="demo-full-list">
-                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="demo.full.1">Bölgesel pazar büyüklüğü analizi</span></li>
-                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="demo.full.2">Dağıtım kanalı haritası</span></li>
-                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="demo.full.3">Şirketlerin resmi iletişim bilgileri</span></li>
-                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="demo.full.4">Kaynaklı doğrulama ve risk özeti</span></li>
-              </ul>
-            </div>
-            <a href="#iletisim" class="btn btn-solid demo-cta" id="demo-cta">
+          <div class="sim-foot">
+            <p class="sim-more"><span class="sim-more-title" data-i18n="demo.full.title">Tam KORIDOR raporunda ayrıca yer alacak:</span> <span data-i18n="demo.full.1">Bölgesel pazar büyüklüğü analizi</span> · <span data-i18n="demo.full.2">Dağıtım kanalı haritası</span> · <span data-i18n="demo.full.3">Şirketlerin resmi iletişim bilgileri</span> · <span data-i18n="demo.full.4">Kaynaklı doğrulama ve risk özeti</span></p>
+            <a href="#iletisim" class="btn btn-outline demo-cta" id="demo-cta">
               <span data-i18n="demo.cta">Kendi sektörünüz için ilk raporu talep edin</span>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
           </div>
-
-          <p class="demo-note" data-i18n="demo.note">Bu önizleme, geliştirilmekte olan ürünün nasıl çalışacağını göstermek için hazırlanmış kurgusal bir örnektir. Gösterilen şirketler ve kontrol sonuçları gerçek değildir.</p>
+          <p class="sim-note" data-i18n="demo.note">Bu önizleme, geliştirilmekte olan ürünün nasıl çalışacağını göstermek için hazırlanmış kurgusal bir örnektir. Gösterilen şirketler ve kontrol sonuçları gerçek değildir.</p>
         </div>
       </div>
     </section>
@@ -246,12 +228,6 @@
             <h3 data-i18n="help2.t">Görüştüğüm şirketin sicil, ortaklık ve yaptırım durumunu kontrol etmek istiyorum</h3>
             <p data-i18n="help2.d">Tek bir şirket için resmi kaynaklara dayanan doğrulama.</p>
             <span class="help-action"><span data-i18n="help2.a">Doğrulama talep et</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </a>
-          <a class="help-card" href="#ornek-ozet">
-            <span class="help-num">03</span>
-            <h3 data-i18n="help3.t">Örnek yönetici özeti yapısını incelemek istiyorum</h3>
-            <p data-i18n="help3.d">Bir KORIDOR raporunun ilk sayfasının nasıl kurgulandığını görün.</p>
-            <span class="help-action"><span data-i18n="help3.a">Örneği incele</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </a>
         </div>
       </div>
@@ -565,70 +541,9 @@
           <p class="rep-format" data-i18n-html="rep.format"><strong>Teslim formatı:</strong> Yönetici özeti + kaynaklı şirket kartları · Türkçe, İngilizce ve Rusça; ekibinizle kolayca paylaşılabilir yapı.</p>
           </div>
         </div>
-        <div class="rep-sample">
-          <a href="#ornek-ozet" class="btn btn-outline" id="open-summary">
-            <span data-i18n="rep.sample">Örnek yönetici özeti yapısını incele</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </div>
       </div>
     </section>
 
-    <!-- ÖRNEK YÖNETİCİ ÖZETİ (temsili yapı) -->
-    <dialog class="summary" id="ornek-ozet" aria-labelledby="sum-title">
-      <div class="summary-doc">
-        <div class="summary-top">
-          <span class="summary-badge" data-i18n="sum.badge">Temsili örnek yapıdır</span>
-          <button type="button" class="summary-close" id="close-summary"><span data-i18n="sum.close">Kapat</span> ✕</button>
-        </div>
-        <h2 class="summary-title" id="sum-title" data-i18n="sum.title">Yönetici Özeti</h2>
-        <p class="summary-meta" data-i18n="sum.meta">Sektör: Yapı kimyasalları · Hedef pazar: Rusya · Hazırlayan: KORIDOR</p>
-        <p class="summary-note" data-i18n="sum.note">Rakam alanları bilerek boş bırakılmıştır; gerçek raporda kaynaklı değerler yer alır.</p>
-
-        <h3 class="summary-h" data-i18n="sum.s1">1. Pazar: ayna veri özeti</h3>
-        <dl class="summary-metrics">
-          <div><dt data-i18n="sum.m1.l">Türkiye'nin Rusya'ya ihracatı (ürün grubu, son 3 yıl)</dt><dd><span class="ph">XX,X</span> mn $ <sup>[1]</sup></dd></div>
-          <div><dt data-i18n="sum.m2.l">Rusya'nın ithalatı, ortak ülke beyanlarından (ayna veri)</dt><dd><span class="ph">XX,X</span> mn $ <sup>[2]</sup></dd></div>
-          <div><dt data-i18n="sum.m3.l">Başlıca tedarikçi ülkeler</dt><dd><span class="ph" data-i18n="sum.m3.v">Ülke A · Ülke B · Ülke C</span> <sup>[2]</sup></dd></div>
-        </dl>
-
-        <h3 class="summary-h" data-i18n="sum.s2">2. Karar matrisi</h3>
-        <div class="summary-table-wrap">
-          <table class="summary-table">
-            <thead><tr><th data-i18n="sum.h.cand">Aday</th><th data-i18n="sum.h.chan">Kanal</th><th><span data-i18n="sum.h.reg">Sicil</span> <sup>[3]</sup></th><th><span data-i18n="sum.h.own">Ortaklık</span> <sup>[3]</sup></th><th><span data-i18n="sum.h.sanc">Yaptırım</span> <sup>[4]</sup></th><th data-i18n="sum.h.assess">Ön değerlendirme</th></tr></thead>
-            <tbody>
-              <tr><td class="cand" data-i18n="sum.a.name">Ural Bölgesi Yapı Distribütörü · Örnek A</td><td data-i18n="sum.a.chan">Bölgesel distribütör</td><td class="ok" data-i18n="sum.a.reg">Aktif</td><td class="ok" data-i18n="sum.a.own">Kamuya açık, değişiklik yok</td><td class="ok" data-i18n="sum.a.sanc">Eşleşme yok</td><td class="ok" data-i18n="sum.a.assess">Görüşmeye uygun</td></tr>
-              <tr class="flag"><td class="cand" data-i18n="sum.b.name">Moskova Bölgesi Konut Yüklenicisi · Örnek B</td><td data-i18n="sum.b.chan">Doğrudan proje alımı</td><td class="ok" data-i18n="sum.b.reg">Aktif</td><td data-i18n="sum.b.own">Holding grubuna bağlı</td><td class="warn" data-i18n="sum.b.sanc">Üst grup incelemesi gerekli</td><td class="warn" data-i18n="sum.b.assess">Sözleşme öncesi hukuki teyit</td></tr>
-              <tr class="flag"><td class="cand" data-i18n="sum.c.name">Volga Bölgesi Yapı Market Tedarikçisi · Örnek C</td><td data-i18n="sum.c.chan">Zincir perakende</td><td class="ok" data-i18n="sum.c.reg">Aktif</td><td class="warn" data-i18n="sum.c.own">Kamuya kapalı</td><td class="ok" data-i18n="sum.c.sanc">Doğrudan eşleşme yok</td><td class="warn" data-i18n="sum.c.assess">Ortaklık belgeleri talep edilmeli</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h3 class="summary-h" data-i18n="sum.s3">3. Temel bulgular</h3>
-        <ul class="summary-findings">
-          <li data-i18n="sum.f1">Örnek A ürün gamınızla doğrudan örtüşüyor; sicil ve yaptırım kontrollerinde belirgin risk bulunmadı.</li>
-          <li class="warn" data-i18n="sum.f2">Örnek B'nin ana şirket yöneticilerinden birinde kısmi isim eşleşmesi var; bulgu gizlenmedi ve manuel inceleme gerekiyor.</li>
-          <li class="warn" data-i18n="sum.f4">Örnek C'nin ortaklık bilgisi kamuya kapalı; bu tek başına olumsuz bir bulgu değildir, ancak %50 kuralının değerlendirilebilmesi için ortaklık belgeleri talep edilmelidir.</li>
-          <li data-i18n="sum.f3">Bulgular hukuki görüş değildir; sözleşme öncesinde hukuk danışmanınızla değerlendirin.</li>
-        </ul>
-
-        <h3 class="summary-h" data-i18n="sum.s4">Kaynak izlenebilirliği</h3>
-        <ol class="summary-sources">
-          <li data-i18n="sum.src1">TÜİK dış ticaret istatistikleri · dönem ve erişim tarihi</li>
-          <li data-i18n="sum.src2">UN Comtrade, ortak ülke beyanları · dönem ve erişim tarihi</li>
-          <li data-i18n="sum.src3">Rusya ticaret sicili (EGRUL) kayıtları · kontrol: 29.11.2026</li>
-          <li data-i18n="sum.src4">AB, Birleşik Krallık (OFSI), ABD (OFAC) ve BM yaptırım listeleri · kontrol: 28.11.2026</li>
-        </ol>
-
-        <div class="summary-foot">
-          <p data-i18n="sum.disclaimer">Kurgusal örnektir; gösterilen şirketler ve bulgular gerçek değildir.</p>
-          <a href="#iletisim" class="btn btn-solid" id="summary-cta">
-            <span data-i18n="sum.cta">Kendi sektörünüz için ilk ön raporu talep edin</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </div>
-      </div>
-    </dialog>
 
     </div>
 

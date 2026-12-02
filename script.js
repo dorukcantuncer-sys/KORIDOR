@@ -145,12 +145,8 @@
     });
     closeMenus(null);
     if (r.page === "sektor") renderSector(r.sector);
-    const summary = document.getElementById("ornek-ozet");
-    const wantSummary = summary && r.target === summary;
-    if (summary && summary.open && !wantSummary) summary.close();
-    const scrollTarget = wantSummary ? document.getElementById("rapor") : r.target;
-    if (scrollTarget) {
-      scrollTarget.scrollIntoView({ block: "start" });
+    if (r.target) {
+      r.target.scrollIntoView({ block: "start" });
     } else {
       window.scrollTo(0, 0);
     }
@@ -161,20 +157,8 @@
         heading.focus({ preventScroll: true });
       }
     }
-    if (wantSummary && !summary.open && typeof summary.showModal === "function") summary.showModal();
   }
   window.addEventListener("hashchange", function () { showPage(false); });
-
-  /* Örnek yönetici özeti penceresi: kapatınca adres Hakkımızda'ya döner */
-  const summaryDlg = document.getElementById("ornek-ozet");
-  if (summaryDlg) {
-    summaryDlg.addEventListener("close", function () {
-      if (location.hash === "#ornek-ozet") history.replaceState(null, "", "#hakkimizda");
-    });
-    summaryDlg.addEventListener("click", function (e) { if (e.target === summaryDlg) summaryDlg.close(); });
-    const closeBtn = document.getElementById("close-summary");
-    if (closeBtn) closeBtn.addEventListener("click", function () { summaryDlg.close(); });
-  }
 
   /* Sektör giriş dosyası: tek şablon, SECTORS verisinden doldurulur */
   let sfSector = SECTOR_SLUGS[0];
@@ -303,22 +287,16 @@
     });
   }
 
-  /* Ürün simülasyonu: sorgu → üç adımlı tarama → bölünmüş ekranda aday listesi ve inceleme dosyası.
-     Görünür olunca kendiliğinden oynar; kullanıcı herhangi bir seçeneğe tıklayınca kontrol ona geçer. */
+  /* Ürün önizlemesi: sakin ve sabit açılır; pazar, sektör veya aday seçilince sağ panel yumuşak bir geçişle güncellenir */
   const demoApp = document.getElementById("demo-app");
   const demoBody = document.getElementById("demo-body");
-  const demoQuery = document.getElementById("demo-query");
-  const demoAuto = document.getElementById("demo-auto");
-  const demoReplay = document.getElementById("demo-replay");
-  const chips = Array.from(document.querySelectorAll(".demo-chips .chip[data-sector]"));
-  const marketChips = Array.from(document.querySelectorAll(".demo-markets .chip"));
+  const sectorTabs = Array.from(document.querySelectorAll("#demo-app [data-sector]"));
+  const marketTabs = Array.from(document.querySelectorAll("#demo-app [data-market]"));
   const demoCta = document.getElementById("demo-cta");
   const SECTOR_VALUE = { otel: "otel-mobilyasi", ambalaj: "endustriyel-ambalaj", kimya: "yapi-kimyasallari" };
-  const AUTO_STEP_MS = 1500;
-  const USER_STEP_MS = 550;
   const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const demo = { market: "ru", sector: null, selected: 0, auto: false, busy: false, played: false, touched: false };
-  let timers = [];
+  const demo = { market: "ru", sector: "kimya", selected: 0, picked: false };
+  let swapTimer = null;
 
   function t(key) {
     const dict = I18N[window.__koridorLang] || I18N.tr;
@@ -330,9 +308,6 @@
     if (text !== undefined) n.textContent = text;
     return n;
   }
-  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
-  function clearTimers() { timers.forEach(clearTimeout); timers = []; }
-
   function companies() {
     const src = demo.market === "az" ? (typeof DEMO_DATA_AZ !== "undefined" && DEMO_DATA_AZ) : (typeof DEMO_DATA !== "undefined" && DEMO_DATA);
     const data = src && (src[window.__koridorLang] || src.tr);
@@ -344,229 +319,115 @@
     if (c.reg.flag) return demo.market === "az" ? "owner" : "change";
     return "ok";
   }
-  function queryText() {
-    return [t("demo.mk." + demo.market), t("demo.s." + demo.sector), t("demo.hs." + demo.sector), t("demo.chpl")].join(" · ");
+  function syncTabs() {
+    sectorTabs.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.sector === demo.sector ? "true" : "false"); });
+    marketTabs.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.market === demo.market ? "true" : "false"); });
   }
 
-  function syncChips() {
-    chips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.sector === demo.sector ? "true" : "false"); });
-    marketChips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.market === demo.market ? "true" : "false"); });
-  }
-  function updateSummary() {
-    const mk = document.getElementById("demo-market");
-    if (mk) mk.textContent = t("demo.bar.market." + demo.market);
-    const out = document.getElementById("demo-summary");
-    if (out) out.textContent = demo.sector
-      ? t("demo.bar.sector") + ": " + t("demo.s." + demo.sector) + " · " + t("demo.bar.count")
-      : t("demo.bar.none");
-  }
-  function setQuery(text, typing, done) {
-    demoQuery.replaceChildren();
-    const span = el("span", "demo-query-value");
-    demoQuery.appendChild(span);
-    demoQuery.appendChild(el("span", "demo-caret"));
-    if (!typing) { span.textContent = text; if (done) done(); return; }
-    const per = Math.max(12, Math.min(28, 1100 / text.length));
-    let i = 0;
-    (function step() {
-      i = Math.min(text.length, i + 2);
-      span.textContent = text.slice(0, i);
-      if (i < text.length) later(step, per * 2); else if (done) later(done, 350);
-    })();
-  }
-
-  function renderScan(doneCount) {
-    demoBody.replaceChildren();
-    const wrap = el("div", "demo-scan");
-    const bar = el("div", "demo-progress");
-    const fill = el("span");
-    fill.style.width = Math.round((doneCount / 3) * 100) + "%";
-    bar.appendChild(fill);
-    wrap.appendChild(bar);
-    const list = el("ol", "demo-steps");
-    for (let i = 1; i <= 3; i++) {
-      const li = el("li", i <= doneCount ? "done" : (i === doneCount + 1 ? "active" : ""));
-      li.appendChild(el("span", "dot"));
-      li.appendChild(el("span", "", t("demo.step." + i)));
-      list.appendChild(li);
-    }
-    wrap.appendChild(list);
-    demoBody.appendChild(wrap);
-  }
-  function scan(stepMs, done) {
-    demo.busy = true;
-    demoBody.setAttribute("aria-busy", "true");
-    let n = 0;
-    renderScan(0);
-    (function tick() {
-      later(function () {
-        n++;
-        if (n < 3) { renderScan(n); tick(); }
-        else { renderScan(3); later(function () { demo.busy = false; demoBody.removeAttribute("aria-busy"); done(); }, 260); }
-      }, stepMs);
-    })();
-  }
-
-  function section(label, body) {
-    const s = el("section", "df-sec");
-    s.appendChild(el("p", "df-label", label));
-    if (typeof body === "string") s.appendChild(el("p", "df-text", body)); else s.appendChild(body);
-    return s;
-  }
-  function renderFile(c) {
+  function panel(c) {
     const k = kind(c);
-    const file = el("article", "demo-file" + (k === "ok" ? "" : " review"));
-    file.setAttribute("aria-label", t("demo.file") + ": " + c.name);
-    const head = el("header", "df-head");
-    const titles = el("div");
-    titles.appendChild(el("p", "df-kicker", t("demo.file")));
-    const h3 = el("h3", "", c.name);
-    h3.appendChild(el("span", "dcard-code", " · " + c.code));
-    titles.appendChild(h3);
-    titles.appendChild(el("p", "dcard-meta", c.city + " · " + t("demo.founded") + " " + c.year));
-    head.appendChild(titles);
-    const draft = el("a", "demo-draft", t("demo.draft"));
-    draft.href = "#ornek-ozet";
-    head.appendChild(draft);
-    file.appendChild(head);
+    const art = el("article", "sim-panel");
+    const head = el("header", "sim-head");
+    const h3 = el("h3", "sim-name", c.name);
+    h3.appendChild(el("span", "sim-code", " · " + c.code));
+    head.appendChild(h3);
+    head.appendChild(el("p", "sim-meta", c.city + " · " + t("demo.founded") + " " + c.year));
+    art.appendChild(head);
 
-    file.appendChild(section(t("demo.fit"), c.fit));
-    file.appendChild(section(t("demo.h.reg"), t("demo.reg." + k)));
-    const sanc = el("div");
-    const lists = el("ul", "df-lists");
-    ["EU", "UK OFSI", "US OFAC", "UN"].forEach(function (name, i) {
-      const warn = k === "group" && i === 0;
-      const li = el("li", warn ? "warn" : "ok");
-      li.appendChild(el("span", "df-list-name", name));
-      li.appendChild(el("span", "df-list-state", warn ? t("demo.review") : t("demo.nomatch")));
-      lists.appendChild(li);
-    });
-    sanc.appendChild(lists);
-    sanc.appendChild(el("p", "df-text", t("demo.sanc." + k)));
-    file.appendChild(section(t("demo.h.sanc"), sanc));
-    const note = el("div", "df-note" + (k === "ok" ? " ok" : " warn"));
-    note.appendChild(el("p", "df-label", t("demo.h.note")));
-    note.appendChild(el("p", "df-note-text", t("demo.note." + k)));
-    file.appendChild(note);
-    file.appendChild(el("p", "df-stamp", t("demo.stamp." + demo.market) + " · " + t("demo.stamp.scan") + ": EU / UK OFSI / US OFAC / UN · " + c.date));
-    return file;
+    const fit = el("section", "sim-sec");
+    fit.appendChild(el("p", "sim-label", t("demo.h.fit")));
+    fit.appendChild(el("p", "sim-text", c.fit));
+    art.appendChild(fit);
+
+    const risk = el("section", "sim-sec");
+    risk.appendChild(el("p", "sim-label", t("demo.h.risk")));
+    const line = el("p", "sim-text sim-risk");
+    line.appendChild(el("span", "sim-dot " + (k === "ok" ? "ok" : "warn"), ""));
+    line.lastChild.setAttribute("aria-hidden", "true");
+    line.appendChild(document.createTextNode(t("demo.risk." + k)));
+    risk.appendChild(line);
+    risk.appendChild(el("p", "sim-stamp", t("demo.stamp." + demo.market) + " · " + t("demo.stamp.scan") + " · " + c.date));
+    art.appendChild(risk);
+    return art;
   }
-  function renderResults() {
+
+  function render() {
     const list = companies();
-    if (!list.length) return;
-    const flagged = list.find(function (c) { return kind(c) !== "ok"; });
+    if (!list.length || !demoBody) return;
+    syncTabs();
     demoBody.replaceChildren();
-
-    const band = el("div", "demo-band");
-    band.appendChild(el("p", "demo-band-label", t("demo.sig.label")));
-    band.appendChild(el("p", "demo-band-text", t("demo.sig.lead") + t("demo.sig.ch." + demo.market + "." + demo.sector) + ". " + (flagged ? t("demo.sig.find." + kind(flagged)) : "")));
-    demoBody.appendChild(band);
-
-    const split = el("div", "demo-split");
-    const side = el("div", "demo-list");
-    side.appendChild(el("p", "df-label", t("demo.list")));
+    const grid = el("div", "sim-grid");
+    const ul = el("ul", "sim-list");
     list.forEach(function (c, i) {
       const k = kind(c);
-      const b = el("button", "dl-item" + (k === "ok" ? "" : " review"));
+      const li = el("li");
+      const b = el("button", "sim-item");
       b.type = "button";
       b.setAttribute("aria-pressed", i === demo.selected ? "true" : "false");
-      const name = el("span", "dl-name", c.name);
-      name.appendChild(el("span", "dcard-code", " · " + c.code));
-      b.appendChild(name);
-      b.appendChild(el("span", "dl-meta", c.city + " · " + t("demo.founded") + " " + c.year));
-      b.appendChild(el("span", "dl-badge " + (k === "ok" ? "ok" : "warn"), k === "ok" ? t("demo.st.ok") : t("demo.st.flag")));
-      b.addEventListener("click", function () { takeControl(); demo.selected = i; renderResults(); });
-      side.appendChild(b);
+      const dot = el("span", "sim-dot " + (k === "ok" ? "ok" : "warn"));
+      dot.setAttribute("aria-hidden", "true");
+      b.appendChild(dot);
+      const txt = el("span", "sim-item-text");
+      const name = el("span", "sim-item-name", c.name);
+      name.appendChild(el("span", "sim-code", " · " + c.code));
+      txt.appendChild(name);
+      txt.appendChild(el("span", "sim-item-meta", c.city + " · " + t("demo.founded") + " " + c.year));
+      txt.appendChild(el("span", "sim-item-status " + (k === "ok" ? "ok" : "warn"), k === "ok" ? t("demo.st.ok") : t("demo.st.flag")));
+      b.appendChild(txt);
+      b.addEventListener("click", function () { select(i); });
+      li.appendChild(b);
+      ul.appendChild(li);
     });
-    split.appendChild(side);
-    split.appendChild(renderFile(list[demo.selected] || list[0]));
-    demoBody.appendChild(split);
+    grid.appendChild(ul);
+    const slot = el("div", "sim-slot");
+    slot.appendChild(panel(list[demo.selected] || list[0]));
+    grid.appendChild(slot);
+    demoBody.appendChild(grid);
   }
-
-  function run(stepMs, typing, after) {
-    clearTimers();
-    syncChips();
-    updateSummary();
-    demo.selected = 0;
-    setQuery(queryText(), typing, function () {
-      scan(stepMs, function () { renderResults(); if (after) after(); });
-    });
+  /* Yumuşak geçiş: içerik kısa bir solma ile değişir (hareket azaltma tercihinde anında) */
+  function swap(update) {
+    if (reduceMotion || !demoBody.firstChild || demoBody.querySelector(".sim-empty")) { update(); return; }
+    clearTimeout(swapTimer);
+    demoApp.classList.add("is-swapping");
+    swapTimer = setTimeout(function () { update(); demoApp.classList.remove("is-swapping"); }, 180);
   }
-  function showAutoHint(on) { if (demoAuto) demoAuto.hidden = !on; demoApp.classList.toggle("is-auto", on); }
-  function takeControl() {
-    if (!demo.auto) return;
-    demo.auto = false;
-    clearTimers();
-    showAutoHint(false);
-    if (demo.busy) { demo.busy = false; demoBody.removeAttribute("aria-busy"); }
-  }
-  function finalState() {
-    demo.market = "ru"; demo.sector = "kimya"; demo.selected = 1;
-    syncChips(); updateSummary();
-    setQuery(queryText(), false);
-    renderResults();
-  }
-  function play() {
-    clearTimers();
-    demo.played = true;
-    if (reduceMotion) { finalState(); return; }
-    demo.auto = true;
-    showAutoHint(true);
-    demo.market = "ru";
-    demo.sector = "kimya";
-    run(AUTO_STEP_MS, true, function () {
-      later(function () {
-        if (!demo.auto) return;
-        demo.selected = 1;
-        renderResults();
-        const pick = demoBody.querySelector(".dl-item[aria-pressed='true']");
-        if (pick) pick.classList.add("pulse");
-        later(function () { demo.auto = false; showAutoHint(false); }, 1200);
-      }, 2600);
-    });
+  function select(i) {
+    if (i === demo.selected) return;
+    demo.selected = i;
+    const list = companies();
+    demoBody.querySelectorAll(".sim-item").forEach(function (b, j) { b.setAttribute("aria-pressed", j === i ? "true" : "false"); });
+    const slot = demoBody.querySelector(".sim-slot");
+    if (!slot) { render(); return; }
+    if (reduceMotion) { slot.replaceChildren(panel(list[i])); return; }
+    slot.classList.add("is-swapping");
+    clearTimeout(swapTimer);
+    swapTimer = setTimeout(function () { slot.replaceChildren(panel(list[i])); slot.classList.remove("is-swapping"); }, 160);
   }
 
   if (demoApp && demoBody) {
-    chips.forEach(function (c) {
-      c.addEventListener("click", function () {
-        demo.touched = true; takeControl();
-        demo.sector = c.dataset.sector;
-        run(USER_STEP_MS, false);
+    sectorTabs.forEach(function (b) {
+      b.addEventListener("click", function () {
+        demo.picked = true;
+        if (demo.sector === b.dataset.sector) return;
+        demo.sector = b.dataset.sector; demo.selected = 0; demo.picked = true; syncTabs();
+        swap(render);
       });
     });
-    marketChips.forEach(function (c) {
-      c.addEventListener("click", function () {
-        demo.touched = true; takeControl();
-        demo.market = c.dataset.market;
-        if (demo.sector) run(USER_STEP_MS, false); else { syncChips(); updateSummary(); }
+    marketTabs.forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (demo.market === b.dataset.market) return;
+        demo.market = b.dataset.market; demo.selected = 0; syncTabs();
+        swap(render);
       });
     });
-    /* Pencere içindeki her tıklama (Tekrar oynat hariç) otomatik oynatmayı durdurur */
-    demoApp.addEventListener("click", function (e) {
-      if (!e.target.closest("#demo-replay")) { demo.touched = true; takeControl(); }
-    }, true);
-    if (demoReplay) demoReplay.addEventListener("click", function () { demo.touched = true; demo.auto = false; play(); });
-    document.addEventListener("koridor:lang", function () {
-      updateSummary();
-      if (demo.sector) setQuery(queryText(), false);
-      if (demo.sector && !demo.busy) renderResults();
-    });
-    updateSummary();
-    if (reduceMotion) {
-      finalState();
-    } else if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting && !demo.played && !demo.touched) { play(); io.disconnect(); }
-        });
-      }, { threshold: 0.35 });
-      io.observe(demoApp);
-    }
+    document.addEventListener("koridor:lang", render);
+    render();
   }
   if (demoCta) {
     demoCta.addEventListener("click", function () {
       const formSector = document.getElementById("form-sector");
-      if (formSector && demo.sector) formSector.value = SECTOR_VALUE[demo.sector] || "";
+      /* Yalnızca ziyaretçi bir sektör seçtiyse kaydedilir; açılıştaki varsayılan sektör veri sayılmaz */
+      if (formSector && demo.picked) formSector.value = SECTOR_VALUE[demo.sector] || "";
       const first = document.querySelector('#contact-form input[name="ad-soyad"]');
       if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 700);
     });
