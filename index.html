@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KORIDOR — Türkiye–Rusya ve Türkiye–Azerbaycan pazar araştırması ve şirket doğrulama</title>
+  <title>KORIDOR · Türkiye ve Rusya ile Türkiye ve Azerbaycan için pazar araştırması ve şirket doğrulama</title>
   <meta name="description" content="KORIDOR, Türkiye'nin Rusya ve Azerbaycan ile ticaretinde doğru iş ortağını arayan şirketler için yapay zekâ destekli pazar araştırması ve şirket doğrulama platformudur.">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -165,14 +165,15 @@
             <h2 class="section-title" data-i18n="demo.title">Bir sektör seçin, KORIDOR'un nasıl çalışacağını görün</h2>
           </div>
           <div class="ed-right">
-            <p class="section-intro" data-i18n="demo.intro">Rusya veya Azerbaycan'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Hedef pazarı ve sektörü seçin; platformun alıcı adaylarını nasıl bulup doğrulayacağını temsili örnek verilerle gösterelim.</p>
+            <p class="section-intro" data-i18n="demo.intro">Rusya veya Azerbaycan'da alıcı arayan bir Türk üreticisi olduğunuzu düşünün. Akış kendiliğinden oynar; dilediğiniz an bir pazar, sektör veya şirket seçerek kontrolü alabilirsiniz.</p>
           </div>
         </div>
 
-        <div class="demo-box app-frame">
+        <div class="demo-box app-frame" id="demo-app">
           <div class="app-bar">
             <span class="app-dots" aria-hidden="true"><i></i><i></i><i></i></span>
             <p class="app-summary"><span id="demo-market">Hedef pazar: Rusya</span><span class="sep" aria-hidden="true">/</span><span id="demo-summary">Sektör seçilmedi</span></p>
+            <button type="button" class="demo-replay" id="demo-replay" data-i18n="demo.replay">Tekrar oynat ↻</button>
             <span class="demo-badge" data-i18n="demo.badge">Temsili örnek çıktı</span>
           </div>
 
@@ -192,6 +193,12 @@
               <button type="button" class="chip" data-sector="kimya" aria-pressed="false" data-i18n="demo.s.kimya">Yapı kimyasalları</button>
             </div>
           </div>
+
+          <div class="demo-query">
+            <span class="demo-query-label" data-i18n="demo.query.label">Sorgu</span>
+            <p class="demo-query-text" id="demo-query"><span class="demo-caret" aria-hidden="true"></span></p>
+          </div>
+          <p class="demo-auto" id="demo-auto" hidden data-i18n="demo.autoplay">Otomatik gösterim · kontrolü almak için herhangi bir seçeneğe tıklayın</p>
 
           <div class="demo-body" id="demo-body" aria-live="polite">
             <p class="demo-empty" data-i18n="demo.empty">Başlamak için yukarıdan bir sektör seçin.</p>
@@ -318,7 +325,7 @@
         </div>
         <div class="two-col dossier-row">
           <div class="ed-left"><p class="dossier-label"><span class="dossier-num">01</span><span data-i18n="cor.l1">Pazar dinamikleri</span></p></div>
-          <p class="dossier-text" data-i18n="cor.ru.t1">İthal ürünler Rusya'da çoğunlukla distribütörler, zincir perakende ve proje bazlı alımlar üzerinden pazara ulaşır. Talep merkezleri sektöre göre değişir; Moskova ve Sankt-Peterburg dışındaki bölgeler de ayrı ayrı incelenmelidir.</p>
+          <p class="dossier-text" data-i18n="cor.ru.t1">İthal ürünler Rusya'da çoğunlukla distribütörler, zincir perakende ve proje bazlı alımlar üzerinden pazara ulaşır. Talep merkezleri sektöre göre değişir; Moskova ve St. Petersburg dışındaki bölgeler de ayrı ayrı incelenmelidir.</p>
         </div>
         <div class="two-col dossier-row">
           <div class="ed-left"><p class="dossier-label"><span class="dossier-num">02</span><span data-i18n="cor.ru.l2">Ayna veri yaklaşımı</span></p></div>
@@ -362,7 +369,7 @@
         </div>
         <div class="two-col dossier-row">
           <div class="ed-left"><p class="dossier-label"><span class="dossier-num">02</span><span data-i18n="cor.az.l2">Çift taraflı veri karşılaştırması</span></p></div>
-          <p class="dossier-text" data-i18n="cor.az.t2">Türkiye–Azerbaycan ticaretini iki taraftan okuyoruz: TÜİK'in ihracat kayıtlarını Azerbaycan'ın resmi dış ticaret istatistikleri ve UN Comtrade verileriyle karşılaştırıyoruz. Kaynaklar arasındaki farkları raporda açıkça gösteriyoruz.</p>
+          <p class="dossier-text" data-i18n="cor.az.t2">Türkiye ile Azerbaycan arasındaki ticareti iki taraftan okuyoruz: TÜİK'in ihracat kayıtlarını Azerbaycan'ın resmi dış ticaret istatistikleri ve UN Comtrade verileriyle karşılaştırıyoruz. Kaynaklar arasındaki farkları raporda açıkça gösteriyoruz.</p>
         </div>
         <div class="two-col dossier-row">
           <div class="ed-left"><p class="dossier-label"><span class="dossier-num">03</span><span data-i18n="cor.l3">Doğrulama ve uyum</span></p></div>
@@ -393,7 +400,7 @@
           <h2 class="section-title" data-i18n="about.title">Biz Kimiz?</h2>
         </div>
         <div class="prose">
-          <p class="lead" data-i18n="about.p1">KORIDOR, Deniz Çakalel ve Dorukcan Tuncer tarafından kurulan, Türkiye ile Rusya arasında ticaret yapmak isteyen şirketler için yapay zekâ destekli bir pazar araştırması ve iş ortağı eşleştirme platformudur.</p>
+          <p class="lead" data-i18n="about.p1">KORIDOR, Deniz Çakalel ve Dorukcan Tuncer tarafından kurulan, Türkiye'nin Rusya ve Azerbaycan ile ticaretinde doğru iş ortağını arayan şirketler için yapay zekâ destekli bir pazar araştırması ve iş ortağı eşleştirme platformudur.</p>
           <p data-i18n="about.p2">Yeni bir pazara açılan şirketlerin en kritik soruları ortaktır: Talep nerede, kime satabilirim, doğru iş ortağım kim ve karşımdaki şirkete güvenebilir miyim?</p>
           <p data-i18n="about.p3">KORIDOR bu soruların yanıtlarını tek bir platformda birleştirir. Hedef pazarları analiz eder, potansiyel alıcı ve distribütörleri belirler; bu şirketleri resmi kayıtları, ortaklık yapıları, yaptırım ve risk durumlarıyla doğrular ve tüm bulguları kaynaklarıyla birlikte, karar almaya hazır bir pazara giriş raporunda sunar. Türkçe, İngilizce ve Rusça.</p>
         </div>
@@ -427,7 +434,7 @@
         <div class="two-col ed-head">
           <div class="ed-left">
             <p class="eyebrow" data-i18n="who.eyebrow">Kimler İçin?</p>
-            <h2 class="section-title" data-i18n="who.title">Türkiye ile Rusya arasındaki ticarette doğru ortağı arayan şirketler için</h2>
+            <h2 class="section-title" data-i18n="who.title">Türkiye'nin Rusya ve Azerbaycan ile ticaretinde doğru ortağı arayan şirketler için</h2>
           </div>
         </div>
         <div class="who-grid">
@@ -436,7 +443,7 @@
             <h3 data-i18n="who1.t">Üreticiler ve ihracatçılar</h3>
             <div class="who-row who-pain">
               <p class="who-tag" data-i18n="who.pain">Zorluk</p>
-              <p data-i18n="who1.p">Rusya'da kime satacağını bilmiyor ya da karşısındaki şirkete güvenip güvenemeyeceğinden emin değil.</p>
+              <p data-i18n="who1.p">Hedef pazarda kime satacağını bilmiyor ya da karşısındaki şirkete güvenip güvenemeyeceğinden emin değil.</p>
             </div>
             <div class="who-row who-out">
               <p class="who-tag" data-i18n="who.out">KORIDOR ile</p>
@@ -460,7 +467,7 @@
             <h3 data-i18n="who3.t">Dış ticaret danışmanları</h3>
             <div class="who-row who-pain">
               <p class="who-tag" data-i18n="who.pain">Zorluk</p>
-              <p data-i18n="who3.p">Birden fazla müşterisi için Rusya pazarını araştırıyor; dağınık kaynakları ve Rusça sicilleri tek tek taramak zaman alıyor.</p>
+              <p data-i18n="who3.p">Birden fazla müşterisi için Rusya veya Azerbaycan pazarını araştırıyor; dağınık kaynakları ve yabancı dildeki sicilleri tek tek taramak zaman alıyor.</p>
             </div>
             <div class="who-row who-out">
               <p class="who-tag" data-i18n="who.out">KORIDOR ile</p>
@@ -524,9 +531,9 @@
           </div>
           <div class="rep-content">
           <div class="rep-panel" role="tabpanel" id="rep-panel-1" aria-labelledby="rep-tab-1">
-            <p class="rep-desc" data-i18n="rep1.d">Ürününüz için Rusya'da gerçek bir ithalat talebi olup olmadığını ve hangi bölgelere odaklanmanız gerektiğini verilerle görün.</p>
+            <p class="rep-desc" data-i18n="rep1.d">Ürününüz için hedef pazarda gerçek bir ithalat talebi olup olmadığını ve hangi bölgelere odaklanmanız gerektiğini verilerle görün.</p>
             <ul class="rep-list">
-              <li data-i18n-html="rep1.i1"><strong>Ayna dış ticaret analizi:</strong> TÜİK ve UN Comtrade kayıtlarıyla ürün grubunuzun Rusya'ya ithalat hacmi ve eğilimi</li>
+              <li data-i18n-html="rep1.i1"><strong>Ayna dış ticaret analizi:</strong> TÜİK ve UN Comtrade kayıtlarıyla ürün grubunuzun hedef pazara ithalat hacmi ve eğilimi</li>
               <li data-i18n-html="rep1.i2"><strong>Bölgesel talep görünümü:</strong> Alıcı adaylarının yoğunlaştığı bölgeler ve ürününüze uygun dağıtım kanalları (distribütör, toptancı, proje bazlı alıcı)</li>
               <li data-i18n-html="rep1.i3"><strong>Rekabet ve konumlandırma özeti:</strong> Pazara hangi ülkelerden ve ne tür tedarikçilerin ürün sağladığı, öne çıkan giriş fırsatları</li>
             </ul>
@@ -585,13 +592,14 @@
           <div><dt data-i18n="sum.m3.l">Başlıca tedarikçi ülkeler</dt><dd><span class="ph" data-i18n="sum.m3.v">Ülke A · Ülke B · Ülke C</span> <sup>[2]</sup></dd></div>
         </dl>
 
-        <h3 class="summary-h" data-i18n="sum.s2">2. Aday değerlendirme matrisi</h3>
+        <h3 class="summary-h" data-i18n="sum.s2">2. Karar matrisi</h3>
         <div class="summary-table-wrap">
           <table class="summary-table">
-            <thead><tr><th data-i18n="sum.h.cand">Aday</th><th data-i18n="sum.h.fit">Ürün uygunluğu</th><th data-i18n="sum.h.chan">Satış kanalı</th><th><span data-i18n="sum.h.reg">Sicil</span> <sup>[3]</sup></th><th><span data-i18n="sum.h.sanc">Yaptırım</span> <sup>[4]</sup></th><th data-i18n="sum.h.next">Önerilen adım</th></tr></thead>
+            <thead><tr><th data-i18n="sum.h.cand">Aday</th><th data-i18n="sum.h.chan">Kanal</th><th><span data-i18n="sum.h.reg">Sicil</span> <sup>[3]</sup></th><th><span data-i18n="sum.h.own">Ortaklık</span> <sup>[3]</sup></th><th><span data-i18n="sum.h.sanc">Yaptırım</span> <sup>[4]</sup></th><th data-i18n="sum.h.assess">Ön değerlendirme</th></tr></thead>
             <tbody>
-              <tr><td class="cand" data-i18n="sum.a.name">Ural Bölgesi Yapı Distribütörü · Örnek A</td><td data-i18n="sum.a.fit">Yüksek</td><td data-i18n="sum.a.chan">Müteahhit satışı ve depo</td><td class="ok" data-i18n="sum.a.reg">Aktif</td><td class="ok" data-i18n="sum.a.sanc">Eşleşme yok</td><td data-i18n="sum.a.next">Kısa listeye al, ilk görüşmeyi planla</td></tr>
-              <tr class="flag"><td class="cand" data-i18n="sum.b.name">Moskova Bölgesi Konut Yüklenicisi · Örnek B</td><td data-i18n="sum.b.fit">Orta</td><td data-i18n="sum.b.chan">Doğrudan proje alımı</td><td class="ok" data-i18n="sum.b.reg">Aktif</td><td class="warn" data-i18n="sum.b.sanc">Üst grup incelemesi gerekli</td><td data-i18n="sum.b.next">İnceleme tamamlanmadan ticari görüşmeyi ilerletme</td></tr>
+              <tr><td class="cand" data-i18n="sum.a.name">Ural Bölgesi Yapı Distribütörü · Örnek A</td><td data-i18n="sum.a.chan">Bölgesel distribütör</td><td class="ok" data-i18n="sum.a.reg">Aktif</td><td class="ok" data-i18n="sum.a.own">Kamuya açık, değişiklik yok</td><td class="ok" data-i18n="sum.a.sanc">Eşleşme yok</td><td class="ok" data-i18n="sum.a.assess">Görüşmeye uygun</td></tr>
+              <tr class="flag"><td class="cand" data-i18n="sum.b.name">Moskova Bölgesi Konut Yüklenicisi · Örnek B</td><td data-i18n="sum.b.chan">Doğrudan proje alımı</td><td class="ok" data-i18n="sum.b.reg">Aktif</td><td data-i18n="sum.b.own">Holding grubuna bağlı</td><td class="warn" data-i18n="sum.b.sanc">Üst grup incelemesi gerekli</td><td class="warn" data-i18n="sum.b.assess">Sözleşme öncesi hukuki teyit</td></tr>
+              <tr class="flag"><td class="cand" data-i18n="sum.c.name">Volga Bölgesi Yapı Market Tedarikçisi · Örnek C</td><td data-i18n="sum.c.chan">Zincir perakende</td><td class="ok" data-i18n="sum.c.reg">Aktif</td><td class="warn" data-i18n="sum.c.own">Kamuya kapalı</td><td class="ok" data-i18n="sum.c.sanc">Doğrudan eşleşme yok</td><td class="warn" data-i18n="sum.c.assess">Ortaklık belgeleri talep edilmeli</td></tr>
             </tbody>
           </table>
         </div>
@@ -600,6 +608,7 @@
         <ul class="summary-findings">
           <li data-i18n="sum.f1">Örnek A ürün gamınızla doğrudan örtüşüyor; sicil ve yaptırım kontrollerinde belirgin risk bulunmadı.</li>
           <li class="warn" data-i18n="sum.f2">Örnek B'nin ana şirket yöneticilerinden birinde kısmi isim eşleşmesi var; bulgu gizlenmedi ve manuel inceleme gerekiyor.</li>
+          <li class="warn" data-i18n="sum.f4">Örnek C'nin ortaklık bilgisi kamuya kapalı; bu tek başına olumsuz bir bulgu değildir, ancak %50 kuralının değerlendirilebilmesi için ortaklık belgeleri talep edilmelidir.</li>
           <li data-i18n="sum.f3">Bulgular hukuki görüş değildir; sözleşme öncesinde hukuk danışmanınızla değerlendirin.</li>
         </ul>
 
@@ -647,7 +656,7 @@
             <p class="statement-label" data-i18n="visionc.label">Vizyonumuz</p>
           </div>
           <blockquote class="accent-line">
-            <p class="statement-text" data-i18n="visionc.text">Türkiye–Rusya ve Türkiye–Azerbaycan ticaret koridorlarından başlayarak, şirketlerin yeni pazarlara açılırken güvendiği ve ilk adımı attığı küresel referans noktası olmak.</p>
+            <p class="statement-text" data-i18n="visionc.text">Türkiye ve Rusya ile Türkiye ve Azerbaycan ticaret koridorlarından başlayarak, şirketlerin yeni pazarlara açılırken güvendiği ve ilk adımı attığı küresel referans noktası olmak.</p>
           </blockquote>
         </div>
       </div>
@@ -663,25 +672,25 @@
         <div class="two-col ed-head">
           <div class="ed-left">
             <p class="eyebrow" data-i18n="goals.eyebrow">Hedeflerimiz</p>
-            <h2 class="section-title" data-i18n="goals.title">Büyük bir pazar, daha dikkatli kararlar</h2>
+            <h2 class="section-title" data-i18n="goals.title">Stratejik plan</h2>
           </div>
           <div class="ed-right">
-            <p class="section-intro" data-i18n="goals.intro">Türkiye ile Rusya arasındaki ticaret 2025'te yaklaşık 48 milyar dolar oldu; Türkiye 2024'te Rusya'nın üçüncü büyük ticaret ortağıydı. Ancak bu pazarda iş yapmak giderek daha fazla özen gerektiriyor: ödeme, bankacılık ve yaptırım kuralları her iş ortağının daha dikkatli incelenmesini zorunlu kılıyor. Yanlış alıcı, güvenilmez bir distribütör ya da riskli bir iş ortağı bir şirkete hem zaman hem para kaybettirebilir.</p>
+            <p class="section-intro" data-i18n="goals.intro">KORIDOR, sınır ötesi ticarette manuel araştırma ve uyum belirsizliğini azaltan ölçeklenebilir bir karar destek altyapısı inşa etmektedir.</p>
           </div>
         </div>
 
         <div class="stats">
           <div class="stat">
-            <span class="stat-value" data-i18n="stat1.v">~48 mlr $</span>
-            <span class="stat-label" data-i18n="stat1.l">2025 Türkiye–Rusya ticaret hacmi</span>
+            <span class="stat-value"><span class="stat-num">~48</span><span class="stat-unit" data-i18n="stat1.u">milyar $</span></span>
+            <span class="stat-label" data-i18n="stat1.l">Türkiye ve Rusya yıllık ticaret hacmi (2025, TÜİK)</span>
           </div>
           <div class="stat">
-            <span class="stat-value" data-i18n="stat2.v">3.</span>
-            <span class="stat-label" data-i18n="stat2.l">Türkiye'nin Rusya'nın ticaret ortakları arasındaki sırası (2024)</span>
+            <span class="stat-value"><span class="stat-num">2</span><span class="stat-unit" data-i18n="stat2.u">aktif koridor</span></span>
+            <span class="stat-label" data-i18n="stat2.l">Türkiye ve Rusya ile Türkiye ve Azerbaycan pazarları</span>
           </div>
           <div class="stat">
-            <span class="stat-value" data-i18n="stat3.v">3 dil</span>
-            <span class="stat-label" data-i18n="stat3.l">Türkçe, İngilizce ve Rusça</span>
+            <span class="stat-value"><span class="stat-num">4</span><span class="stat-unit" data-i18n="stat3.u">yaptırım rejimi</span></span>
+            <span class="stat-label" data-i18n="stat3.l">AB, UK OFSI, US OFAC ve BM listelerinde ön tarama</span>
           </div>
         </div>
         <p class="source-note" data-i18n="stats.source">Kaynak: TÜİK verileri, T.C. Moskova Büyükelçiliği.</p>
@@ -689,18 +698,18 @@
         <div class="goals">
           <article class="goal">
             <span class="goal-num">01</span>
-            <h3 data-i18n="goal1.t">Araştırmayı hızlandırmak</h3>
-            <p data-i18n="goal1.d">Bugün dağınık kaynaklarda haftalar sürebilen pazar ve şirket araştırmasını tek bir platformda toplamak.</p>
+            <h3 data-i18n="goal1.t">Aktif koridorlarda standartlaşma</h3>
+            <p data-i18n="goal1.d">Türkiye ve Rusya ile Türkiye ve Azerbaycan pazarlarında, seçili B2B sektörlerde doğrulanmış alıcı adaylarıyla eşleştirmenin ve ön risk raporlamasının derinleştirilmesi.</p>
           </article>
           <article class="goal">
             <span class="goal-num">02</span>
-            <h3 data-i18n="goal2.t">Güveni kanıta dayandırmak</h3>
-            <p data-i18n="goal2.d">Önerdiğimiz her şirketi resmi kayıtları, sahiplik yapısı, risk durumu, bilginin kaynağı ve kontrol tarihiyle birlikte sunmak.</p>
+            <h3 data-i18n="goal2.t">Canlı veri ve izleme yazılımı</h3>
+            <p data-i18n="goal2.d">Resmi ticaret sicili, ortaklık yapısı ve çoklu yaptırım listesi kontrollerinin tek bir yazılım panelinde birleştirilmesi ve sürekli değişiklik takibi.</p>
           </article>
           <article class="goal">
             <span class="goal-num">03</span>
-            <h3 data-i18n="goal3.t">Dil farkını kapatmak</h3>
-            <p data-i18n="goal3.d">Araştırmayı ve raporları Türkçe, İngilizce ve Rusça sunarak iki pazar arasındaki dil ve iş kültürü farkını azaltmak.</p>
+            <h3 data-i18n="goal3.t">Bölgesel ağ genişlemesi</h3>
+            <p data-i18n="goal3.d">Doğrulanan altyapının Orta Asya, Körfez ve Doğu Avrupa pazarlarına, her biri bağımsız bir hedef pazar olarak ölçeklenmesi ve KORIDOR'un çok koridorlu bir B2B ticaret platformuna dönüştürülmesi.</p>
           </article>
         </div>
       </div>
@@ -739,7 +748,7 @@
               <div class="faq">
                 <details class="faq-item">
                   <summary data-i18n="faq1.q">Bilgiler nereden geliyor?</summary>
-                  <p data-i18n="faq1.a">Şirket bilgileri resmi ticaret sicillerinden (Rusya için EGRUL), yaptırım bilgileri AB, Birleşik Krallık (OFSI), ABD (OFAC) ve BM listelerinden gelir. Pazar ve talep analizi için ayna dış ticaret verisi kullanırız: Rusya'nın ithalatını, ihracatçı ülkelerin kayıtlarından (TÜİK, UN Comtrade) okuruz. Raporda her bilginin kaynağı ve kontrol tarihi yer alır.</p>
+                  <p data-i18n="faq1.a">Şirket bilgileri resmi ticaret sicillerinden (Rusya için EGRUL, Azerbaycan için resmi tüzel kişi sicili), yaptırım bilgileri AB, Birleşik Krallık (OFSI), ABD (OFAC) ve BM listelerinden gelir. Pazar analizi için ayna dış ticaret verisi kullanırız: Rusya'nın ithalatını ihracatçı ülkelerin kayıtlarından (TÜİK, UN Comtrade) okur, Azerbaycan için TÜİK verisini Azerbaycan'ın resmi istatistikleriyle karşılaştırırız. Raporda her bilginin kaynağı ve kontrol tarihi yer alır.</p>
                 </details>
                 <details class="faq-item">
                   <summary data-i18n="faq2.q">Yaptırım listesinde olan ya da ortaklık yapısı gizli şirketleri nasıl ele alıyorsunuz?</summary>
@@ -751,7 +760,7 @@
                 </details>
                 <details class="faq-item">
                   <summary data-i18n="faq4.q">İlk ön rapor süreci nasıl işliyor?</summary>
-                  <p data-i18n="faq4.a">Formu doldurduktan sonra başvurunuzu inceler, ürününüzü ve hedefinizi netleştirmek için sizinle e-postayla iletişime geçeriz. Ön raporu ekibimiz, her bilginin kaynağını belirterek hazırlar ve sizinle paylaşır. Teslim süresini başvurunuzu inceledikten sonra bildiririz.</p>
+                  <p data-i18n="faq4.a">Formu doldurduktan sonra başvurunuzu inceler, ürününüzü ve hedefinizi netleştirmek için sizinle elektronik postayla iletişime geçeriz. Ön raporu ekibimiz, her bilginin kaynağını belirterek hazırlar ve sizinle paylaşır. Teslim süresini başvurunuzu inceledikten sonra bildiririz.</p>
                 </details>
                 <details class="faq-item">
                   <summary data-i18n="faq5.q">Paylaştığım bilgiler nasıl kullanılıyor?</summary>
@@ -776,7 +785,11 @@
                 <input type="text" name="sirket" required autocomplete="organization">
               </label>
               <label class="field">
-                <span data-i18n="form.email">E-posta</span>
+                <span data-i18n="form.web">Şirket web sitesi veya ticaret unvanı (isteğe bağlı)</span>
+                <input type="text" name="web-sitesi-unvan" autocomplete="url">
+              </label>
+              <label class="field">
+                <span data-i18n="form.email">Elektronik posta</span>
                 <input type="email" name="e-posta" required autocomplete="email">
               </label>
               <label class="field">
@@ -795,6 +808,15 @@
                   <option value="yeni-alici" data-i18n="form.need.alici">Yeni alıcı veya distribütör adayları bulmak</option>
                   <option value="sirket-dogrulama" data-i18n="form.need.dogrulama">Görüştüğüm bir şirketi doğrulamak (sicil, ortaklık, yaptırım)</option>
                   <option value="pazar-arastirmasi" data-i18n="form.need.pazar">Pazar araştırması yapmak</option>
+                </select>
+              </label>
+              <label class="field">
+                <span data-i18n="form.export">İhracat durumu (isteğe bağlı)</span>
+                <select name="ihracat-durumu" id="form-export">
+                  <option value="" selected data-i18n="form.export.ph">Seçin</option>
+                  <option value="ilk-kez" data-i18n="form.export.ilk">Hedef pazara ilk kez açılacağız</option>
+                  <option value="mevcut-ihracat" data-i18n="form.export.mevcut">Mevcut ihracatımız var ve yeni alıcı arıyoruz</option>
+                  <option value="alici-dogrulama" data-i18n="form.export.dogrulama">Mevcut bir alıcı adayını doğrulamak istiyoruz</option>
                 </select>
               </label>
               <label class="field">

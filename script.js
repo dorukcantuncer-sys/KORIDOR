@@ -303,17 +303,22 @@
     });
   }
 
-  /* Ürün önizlemesi: sektör seç → tarama animasyonu → temsili şirket kartları */
+  /* Ürün simülasyonu: sorgu → üç adımlı tarama → bölünmüş ekranda aday listesi ve inceleme dosyası.
+     Görünür olunca kendiliğinden oynar; kullanıcı herhangi bir seçeneğe tıklayınca kontrol ona geçer. */
+  const demoApp = document.getElementById("demo-app");
   const demoBody = document.getElementById("demo-body");
+  const demoQuery = document.getElementById("demo-query");
+  const demoAuto = document.getElementById("demo-auto");
+  const demoReplay = document.getElementById("demo-replay");
   const chips = Array.from(document.querySelectorAll(".demo-chips .chip[data-sector]"));
+  const marketChips = Array.from(document.querySelectorAll(".demo-markets .chip"));
   const demoCta = document.getElementById("demo-cta");
   const SECTOR_VALUE = { otel: "otel-mobilyasi", ambalaj: "endustriyel-ambalaj", kimya: "yapi-kimyasallari" };
-  const STEP_MS = 520;
+  const AUTO_STEP_MS = 1500;
+  const USER_STEP_MS = 550;
   const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let demoSector = null;
-  let demoMarket = "ru";
-  let demoRun = 0;
-  const marketChips = Array.from(document.querySelectorAll(".demo-markets .chip"));
+  const demo = { market: "ru", sector: null, selected: 0, auto: false, busy: false, played: false, touched: false };
+  let timers = [];
 
   function t(key) {
     const dict = I18N[window.__koridorLang] || I18N.tr;
@@ -325,119 +330,243 @@
     if (text !== undefined) n.textContent = text;
     return n;
   }
+  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+  function clearTimers() { timers.forEach(clearTimeout); timers = []; }
+
+  function companies() {
+    const src = demo.market === "az" ? (typeof DEMO_DATA_AZ !== "undefined" && DEMO_DATA_AZ) : (typeof DEMO_DATA !== "undefined" && DEMO_DATA);
+    const data = src && (src[window.__koridorLang] || src.tr);
+    return data && data[demo.sector] ? data[demo.sector].companies : [];
+  }
+  /* Bulgu türü: yaptırım işareti → üst grup; sicil işareti → Rusya'da sicil değişikliği, Azerbaycan'da eksik ortaklık bilgisi */
+  function kind(c) {
+    if (c.sanc.flag) return "group";
+    if (c.reg.flag) return demo.market === "az" ? "owner" : "change";
+    return "ok";
+  }
+  function queryText() {
+    return [t("demo.mk." + demo.market), t("demo.s." + demo.sector), t("demo.hs." + demo.sector), t("demo.chpl")].join(" · ");
+  }
+
+  function syncChips() {
+    chips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.sector === demo.sector ? "true" : "false"); });
+    marketChips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.market === demo.market ? "true" : "false"); });
+  }
+  function updateSummary() {
+    const mk = document.getElementById("demo-market");
+    if (mk) mk.textContent = t("demo.bar.market." + demo.market);
+    const out = document.getElementById("demo-summary");
+    if (out) out.textContent = demo.sector
+      ? t("demo.bar.sector") + ": " + t("demo.s." + demo.sector) + " · " + t("demo.bar.count")
+      : t("demo.bar.none");
+  }
+  function setQuery(text, typing, done) {
+    demoQuery.replaceChildren();
+    const span = el("span", "demo-query-value");
+    demoQuery.appendChild(span);
+    demoQuery.appendChild(el("span", "demo-caret"));
+    if (!typing) { span.textContent = text; if (done) done(); return; }
+    const per = Math.max(12, Math.min(28, 1100 / text.length));
+    let i = 0;
+    (function step() {
+      i = Math.min(text.length, i + 2);
+      span.textContent = text.slice(0, i);
+      if (i < text.length) later(step, per * 2); else if (done) later(done, 350);
+    })();
+  }
 
   function renderScan(doneCount) {
     demoBody.replaceChildren();
     const wrap = el("div", "demo-scan");
     const bar = el("div", "demo-progress");
     const fill = el("span");
-    fill.style.width = Math.round((doneCount / 5) * 100) + "%";
+    fill.style.width = Math.round((doneCount / 3) * 100) + "%";
     bar.appendChild(fill);
     wrap.appendChild(bar);
     const list = el("ol", "demo-steps");
-    for (let i = 1; i <= 5; i++) {
-      const state = i <= doneCount ? "done" : (i === doneCount + 1 ? "active" : "");
-      const li = el("li", state);
+    for (let i = 1; i <= 3; i++) {
+      const li = el("li", i <= doneCount ? "done" : (i === doneCount + 1 ? "active" : ""));
       li.appendChild(el("span", "dot"));
-      li.appendChild(el("span", "", t(i === 1 ? "demo.scan.1." + demoMarket : "demo.scan." + i)));
+      li.appendChild(el("span", "", t("demo.step." + i)));
       list.appendChild(li);
     }
     wrap.appendChild(list);
     demoBody.appendChild(wrap);
   }
-
-  function updateSummary() {
-    const mk = document.getElementById("demo-market");
-    if (mk) mk.textContent = t("demo.bar.market." + demoMarket);
-    const out = document.getElementById("demo-summary");
-    if (!out) return;
-    out.textContent = demoSector
-      ? t("demo.bar.sector") + ": " + t("demo.s." + demoSector) + " · " + t("demo.bar.count")
-      : t("demo.bar.none");
-  }
-
-  function pill(item) {
-    return el("span", "dpill" + (item.flag ? " flag" : ""), item.text);
-  }
-
-  function renderResults() {
-    const source = demoMarket === "az" ? (typeof DEMO_DATA_AZ !== "undefined" && DEMO_DATA_AZ) : (typeof DEMO_DATA !== "undefined" && DEMO_DATA);
-    const data = source && (source[window.__koridorLang] || source.tr);
-    if (!data || !data[demoSector]) return;
-    const sector = data[demoSector];
-    demoBody.replaceChildren();
-
-    const band = el("div", "demo-band");
-    band.appendChild(el("p", "demo-band-label", t("demo.band")));
-    band.appendChild(el("p", "demo-band-text", sector.band));
-    demoBody.appendChild(band);
-
-    const grid = el("div", "demo-cards");
-    sector.companies.forEach(function (c) {
-      const review = c.reg.flag || c.sanc.flag;
-      const card = el("article", "dcard" + (review ? " review" : ""));
-
-      const head = el("header", "dcard-head");
-      const title = el("h3", "", c.name);
-      title.appendChild(el("span", "dcard-code", " · " + c.code));
-      head.appendChild(title);
-      head.appendChild(el("p", "dcard-meta", c.city + " · " + t("demo.founded") + " " + c.year));
-      card.appendChild(head);
-
-      const fit = el("div", "dcard-fit");
-      fit.appendChild(el("p", "dcard-label", t("demo.fit")));
-      fit.appendChild(el("p", "dcard-why", c.fit));
-      card.appendChild(fit);
-
-      const pills = el("div", "dcard-pills");
-      pills.appendChild(pill(c.reg));
-      pills.appendChild(pill(c.sanc));
-      card.appendChild(pills);
-
-      card.appendChild(el("p", "dcard-source", t("demo.src") + " · " + c.date));
-      grid.appendChild(card);
-    });
-    demoBody.appendChild(grid);
-  }
-
-  function runDemo(sector) {
-    demoSector = sector;
-    const run = ++demoRun;
-    chips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.sector === sector ? "true" : "false"); });
-    updateSummary();
-    if (reduceMotion) { renderResults(); return; }
+  function scan(stepMs, done) {
+    demo.busy = true;
     demoBody.setAttribute("aria-busy", "true");
-    let done = 0;
-    renderScan(done);
+    let n = 0;
+    renderScan(0);
     (function tick() {
-      setTimeout(function () {
-        if (run !== demoRun) return;
-        done++;
-        if (done < 5) { renderScan(done); tick(); }
-        else { demoBody.removeAttribute("aria-busy"); renderResults(); }
-      }, STEP_MS);
+      later(function () {
+        n++;
+        if (n < 3) { renderScan(n); tick(); }
+        else { renderScan(3); later(function () { demo.busy = false; demoBody.removeAttribute("aria-busy"); done(); }, 260); }
+      }, stepMs);
     })();
   }
 
-  if (demoBody && chips.length) {
-    chips.forEach(function (c) { c.addEventListener("click", function () { runDemo(c.dataset.sector); }); });
-    marketChips.forEach(function (c) {
+  function section(label, body) {
+    const s = el("section", "df-sec");
+    s.appendChild(el("p", "df-label", label));
+    if (typeof body === "string") s.appendChild(el("p", "df-text", body)); else s.appendChild(body);
+    return s;
+  }
+  function renderFile(c) {
+    const k = kind(c);
+    const file = el("article", "demo-file" + (k === "ok" ? "" : " review"));
+    file.setAttribute("aria-label", t("demo.file") + ": " + c.name);
+    const head = el("header", "df-head");
+    const titles = el("div");
+    titles.appendChild(el("p", "df-kicker", t("demo.file")));
+    const h3 = el("h3", "", c.name);
+    h3.appendChild(el("span", "dcard-code", " · " + c.code));
+    titles.appendChild(h3);
+    titles.appendChild(el("p", "dcard-meta", c.city + " · " + t("demo.founded") + " " + c.year));
+    head.appendChild(titles);
+    const draft = el("a", "demo-draft", t("demo.draft"));
+    draft.href = "#ornek-ozet";
+    head.appendChild(draft);
+    file.appendChild(head);
+
+    file.appendChild(section(t("demo.fit"), c.fit));
+    file.appendChild(section(t("demo.h.reg"), t("demo.reg." + k)));
+    const sanc = el("div");
+    const lists = el("ul", "df-lists");
+    ["EU", "UK OFSI", "US OFAC", "UN"].forEach(function (name, i) {
+      const warn = k === "group" && i === 0;
+      const li = el("li", warn ? "warn" : "ok");
+      li.appendChild(el("span", "df-list-name", name));
+      li.appendChild(el("span", "df-list-state", warn ? t("demo.review") : t("demo.nomatch")));
+      lists.appendChild(li);
+    });
+    sanc.appendChild(lists);
+    sanc.appendChild(el("p", "df-text", t("demo.sanc." + k)));
+    file.appendChild(section(t("demo.h.sanc"), sanc));
+    const note = el("div", "df-note" + (k === "ok" ? " ok" : " warn"));
+    note.appendChild(el("p", "df-label", t("demo.h.note")));
+    note.appendChild(el("p", "df-note-text", t("demo.note." + k)));
+    file.appendChild(note);
+    file.appendChild(el("p", "df-stamp", t("demo.stamp." + demo.market) + " · " + t("demo.stamp.scan") + ": EU / UK OFSI / US OFAC / UN · " + c.date));
+    return file;
+  }
+  function renderResults() {
+    const list = companies();
+    if (!list.length) return;
+    const flagged = list.find(function (c) { return kind(c) !== "ok"; });
+    demoBody.replaceChildren();
+
+    const band = el("div", "demo-band");
+    band.appendChild(el("p", "demo-band-label", t("demo.sig.label")));
+    band.appendChild(el("p", "demo-band-text", t("demo.sig.lead") + t("demo.sig.ch." + demo.market + "." + demo.sector) + ". " + (flagged ? t("demo.sig.find." + kind(flagged)) : "")));
+    demoBody.appendChild(band);
+
+    const split = el("div", "demo-split");
+    const side = el("div", "demo-list");
+    side.appendChild(el("p", "df-label", t("demo.list")));
+    list.forEach(function (c, i) {
+      const k = kind(c);
+      const b = el("button", "dl-item" + (k === "ok" ? "" : " review"));
+      b.type = "button";
+      b.setAttribute("aria-pressed", i === demo.selected ? "true" : "false");
+      const name = el("span", "dl-name", c.name);
+      name.appendChild(el("span", "dcard-code", " · " + c.code));
+      b.appendChild(name);
+      b.appendChild(el("span", "dl-meta", c.city + " · " + t("demo.founded") + " " + c.year));
+      b.appendChild(el("span", "dl-badge " + (k === "ok" ? "ok" : "warn"), k === "ok" ? t("demo.st.ok") : t("demo.st.flag")));
+      b.addEventListener("click", function () { takeControl(); demo.selected = i; renderResults(); });
+      side.appendChild(b);
+    });
+    split.appendChild(side);
+    split.appendChild(renderFile(list[demo.selected] || list[0]));
+    demoBody.appendChild(split);
+  }
+
+  function run(stepMs, typing, after) {
+    clearTimers();
+    syncChips();
+    updateSummary();
+    demo.selected = 0;
+    setQuery(queryText(), typing, function () {
+      scan(stepMs, function () { renderResults(); if (after) after(); });
+    });
+  }
+  function showAutoHint(on) { if (demoAuto) demoAuto.hidden = !on; demoApp.classList.toggle("is-auto", on); }
+  function takeControl() {
+    if (!demo.auto) return;
+    demo.auto = false;
+    clearTimers();
+    showAutoHint(false);
+    if (demo.busy) { demo.busy = false; demoBody.removeAttribute("aria-busy"); }
+  }
+  function finalState() {
+    demo.market = "ru"; demo.sector = "kimya"; demo.selected = 1;
+    syncChips(); updateSummary();
+    setQuery(queryText(), false);
+    renderResults();
+  }
+  function play() {
+    clearTimers();
+    demo.played = true;
+    if (reduceMotion) { finalState(); return; }
+    demo.auto = true;
+    showAutoHint(true);
+    demo.market = "ru";
+    demo.sector = "kimya";
+    run(AUTO_STEP_MS, true, function () {
+      later(function () {
+        if (!demo.auto) return;
+        demo.selected = 1;
+        renderResults();
+        const pick = demoBody.querySelector(".dl-item[aria-pressed='true']");
+        if (pick) pick.classList.add("pulse");
+        later(function () { demo.auto = false; showAutoHint(false); }, 1200);
+      }, 2600);
+    });
+  }
+
+  if (demoApp && demoBody) {
+    chips.forEach(function (c) {
       c.addEventListener("click", function () {
-        demoMarket = c.dataset.market;
-        marketChips.forEach(function (m) { m.setAttribute("aria-pressed", m === c ? "true" : "false"); });
-        if (demoSector) runDemo(demoSector); else updateSummary();
+        demo.touched = true; takeControl();
+        demo.sector = c.dataset.sector;
+        run(USER_STEP_MS, false);
       });
     });
+    marketChips.forEach(function (c) {
+      c.addEventListener("click", function () {
+        demo.touched = true; takeControl();
+        demo.market = c.dataset.market;
+        if (demo.sector) run(USER_STEP_MS, false); else { syncChips(); updateSummary(); }
+      });
+    });
+    /* Pencere içindeki her tıklama (Tekrar oynat hariç) otomatik oynatmayı durdurur */
+    demoApp.addEventListener("click", function (e) {
+      if (!e.target.closest("#demo-replay")) { demo.touched = true; takeControl(); }
+    }, true);
+    if (demoReplay) demoReplay.addEventListener("click", function () { demo.touched = true; demo.auto = false; play(); });
     document.addEventListener("koridor:lang", function () {
       updateSummary();
-      if (demoSector && !demoBody.hasAttribute("aria-busy")) renderResults();
+      if (demo.sector) setQuery(queryText(), false);
+      if (demo.sector && !demo.busy) renderResults();
     });
     updateSummary();
+    if (reduceMotion) {
+      finalState();
+    } else if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting && !demo.played && !demo.touched) { play(); io.disconnect(); }
+        });
+      }, { threshold: 0.35 });
+      io.observe(demoApp);
+    }
   }
   if (demoCta) {
     demoCta.addEventListener("click", function () {
       const formSector = document.getElementById("form-sector");
-      if (formSector && demoSector) formSector.value = SECTOR_VALUE[demoSector] || "";
+      if (formSector && demo.sector) formSector.value = SECTOR_VALUE[demo.sector] || "";
       const first = document.querySelector('#contact-form input[name="ad-soyad"]');
       if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 700);
     });
