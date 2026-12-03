@@ -364,7 +364,6 @@ img { display: block; max-width: 100%; }
 .help-card:hover .help-action svg { transform: translateX(3px); }
 
 /* ---------- Örnek yönetici özeti ---------- */
-.rep-sample { margin-top: 28px; display: flex; justify-content: flex-end; }
 body:has(dialog[open]) { overflow: hidden; }
 .summary { margin: auto; width: min(920px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; border: 1px solid rgba(255,255,255,0.16); background: #f6f4ef; color: #14182b; box-shadow: 0 40px 120px rgba(0,0,0,0.6); }
 .summary::backdrop { background: rgba(3,6,22,0.78); backdrop-filter: blur(3px); }
@@ -419,8 +418,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .summary-title { font-size: 30px; }
   .summary-metrics { grid-template-columns: 1fr; }
   .summary-metrics > div + div { padding-left: 0; border-left: 0; border-top: 1px solid #d8d5cc; }
-  .rep-sample { justify-content: stretch; }
-  .rep-sample .btn { width: 100%; justify-content: center; }
   .footer-bottom { flex-direction: column; gap: 12px; }
 }
 
