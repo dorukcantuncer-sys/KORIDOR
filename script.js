@@ -239,7 +239,7 @@
       const field = document.getElementById(id);
       if (field && values[id]) field.value = values[id];
     });
-    const first = document.querySelector('#contact-form input[name="ad-soyad"]');
+    const first = document.querySelector('#contact-form input[name="ad"]');
     if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 300);
   }
   /* Sektör dosyası CTA'sı: ziyaretçi sektörünü kendisi seçtiği için sektör ve pazar alanları doldurulur */
@@ -256,7 +256,7 @@
     card.addEventListener("click", function () {
       const need = document.getElementById("form-need");
       if (need) need.value = card.dataset.need;
-      const first = document.querySelector('#contact-form input[name="ad-soyad"]');
+      const first = document.querySelector('#contact-form input[name="ad"]');
       if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 300);
     });
   });
@@ -272,9 +272,38 @@
   const form = document.getElementById("contact-form");
   const status = document.getElementById("form-status");
   if (form && status) {
+    /* Kullanıcı alanı düzeltince kırmızı işareti kaldır */
+    function clearInvalid(e) {
+      const el = e.target;
+      if (!el.classList || !el.classList.contains("invalid")) return;
+      const ok = el.type === "checkbox" ? el.checked : el.value.trim() !== "";
+      if (ok) { el.classList.remove("invalid"); el.setAttribute("aria-invalid", "false"); }
+    }
+    form.addEventListener("input", clearInvalid);
+    form.addEventListener("change", clearInvalid);
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       const dict = I18N[window.__koridorLang] || I18N.tr;
+
+      /* Zorunlu alan kontrolü: boş (veya sadece boşluk) alan varsa gönderme */
+      let firstBad = null;
+      let emailBad = false;
+      form.querySelectorAll("[required]").forEach(function (el) {
+        let bad;
+        if (el.type === "checkbox") bad = !el.checked;
+        else bad = el.value.trim() === "";
+        if (!bad && el.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim())) { bad = true; emailBad = true; }
+        el.classList.toggle("invalid", bad);
+        el.setAttribute("aria-invalid", bad ? "true" : "false");
+        if (bad && !firstBad) firstBad = el;
+      });
+      if (firstBad) {
+        status.className = "form-status err";
+        status.textContent = (emailBad && firstBad.type === "email") ? dict["form.invalidEmail"] : dict["form.required"];
+        firstBad.focus();
+        return;
+      }
+
       const btn = form.querySelector('button[type="submit"]');
       status.className = "form-status";
       status.textContent = dict["form.sending"];
@@ -433,7 +462,7 @@
     demoCta.addEventListener("click", function () {
       const formSector = document.getElementById("form-sector");
       if (formSector && demoSector) formSector.value = SECTOR_VALUE[demoSector] || "";
-      const first = document.querySelector('#contact-form input[name="ad-soyad"]');
+      const first = document.querySelector('#contact-form input[name="ad"]');
       if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 700);
     });
   }

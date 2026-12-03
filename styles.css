@@ -361,6 +361,8 @@ img { display: block; max-width: 100%; }
 .form-status { font-size: 14px; min-height: 20px; }
 .form-status.ok { color: #7fe0a8; }
 .form-status.err { color: #ff8f8f; }
+.field input.invalid, .field select.invalid, .field textarea.invalid { border-color: #ff8f8f; }
+.consent input.invalid { outline: 2px solid #ff8f8f; outline-offset: 2px; }
 .hidden-field { position: absolute; left: -9999px; }
 
 /* ---------- Size nasıl yardımcı olabiliriz? ---------- */
