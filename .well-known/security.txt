@@ -1,0 +1,5 @@
+# KORIDOR güvenlik açığı bildirimi / Security vulnerability reporting / Сообщения об уязвимостях
+Contact: https://koridorglobal.com/#iletisim
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: tr, en, ru
+Canonical: https://koridorglobal.com/.well-known/security.txt
