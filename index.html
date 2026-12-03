@@ -748,15 +748,19 @@
             </div>
           </div>
           <div class="contact-form">
-            <form name="erken-erisim" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="form" id="contact-form">
+            <form name="erken-erisim" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="form" id="contact-form" novalidate>
               <input type="hidden" name="form-name" value="erken-erisim">
               <input type="hidden" name="dil" id="form-lang" value="tr">
               <input type="hidden" name="ornek-sektor" id="form-sector" value="">
               <p class="hidden-field"><label>Bu alanı boş bırakın: <input name="bot-field"></label></p>
 
               <label class="field">
-                <span data-i18n="form.name">Ad Soyad</span>
-                <input type="text" name="ad-soyad" required autocomplete="name">
+                <span data-i18n="form.name">Ad</span>
+                <input type="text" name="ad" required autocomplete="given-name">
+              </label>
+              <label class="field">
+                <span data-i18n="form.surname">Soyad</span>
+                <input type="text" name="soyad" required autocomplete="family-name">
               </label>
               <label class="field">
                 <span data-i18n="form.company">Şirket</span>
