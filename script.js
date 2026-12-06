@@ -76,28 +76,12 @@
   /* Sektörler / Koridorlar açılır panelleri (tıklayınca açılır; Esc, dış tıklama ve sayfa değişiminde kapanır) */
   const triggers = Array.from(document.querySelectorAll(".nav-trigger"));
 
-  /* Koridorlar paneli içindeki "Yurtdışı Koridorlar" grubu: tıklayınca Rusya ve Azerbaycan kanallarını açar/kapatır */
-  const groupButtons = Array.from(document.querySelectorAll(".mega-group"));
-  function setGroup(btn, open) {
-    btn.setAttribute("aria-expanded", open ? "true" : "false");
-    const sub = document.getElementById(btn.getAttribute("aria-controls"));
-    if (sub) sub.hidden = !open;
-  }
-  groupButtons.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      setGroup(btn, btn.getAttribute("aria-expanded") !== "true");
-    });
-  });
-
   function closeMenus(except) {
     triggers.forEach(function (b) {
       if (b === except) return;
       b.setAttribute("aria-expanded", "false");
       const panel = document.getElementById(b.getAttribute("aria-controls"));
-      if (panel) {
-        panel.hidden = true;
-        panel.querySelectorAll(".mega-group").forEach(function (g) { setGroup(g, false); });
-      }
+      if (panel) panel.hidden = true;
     });
     document.body.classList.toggle("mega-open", !!except);
   }
@@ -107,16 +91,7 @@
       closeMenus(open ? b : null);
       b.setAttribute("aria-expanded", open ? "true" : "false");
       const panel = document.getElementById(b.getAttribute("aria-controls"));
-      if (panel) {
-        panel.hidden = !open;
-        /* Bir koridor sayfasındaysak ilgili grup açık gelsin */
-        if (open) {
-          panel.querySelectorAll(".mega-group").forEach(function (g) {
-            const sub = document.getElementById(g.getAttribute("aria-controls"));
-            if (sub && sub.querySelector('[aria-current="page"]')) setGroup(g, true);
-          });
-        }
-      }
+      if (panel) panel.hidden = !open;
     });
   });
   document.addEventListener("keydown", function (e) {
